@@ -1525,3 +1525,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## 2026-11-29 — Diagnóstico (sesión 183, 00:09 UTC)
 - Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy (el run de hoy aún no corre; cron 11:00 UTC). Actions (verificado vía `actions_list`, schedule total_count=186): Fetch Diario #186 (id 46176722014, 2026-11-28 18:35-18:43 UTC, success) terminó sin commit en `sources/` → 0 artículos nuevos el 2026-11-28. Ventanas GDELT: 108 (sin cambio). Días completos sin artículos nuevos: 1 (último con contenido: 2026-11-27). Diagnóstico de la sesión 155 (bloqueo 403/429 de RSS/GDELT) vigente; volumen muy bajo, se recomienda ampliar fuentes.
+
+## 2026-11-29 — Diagnóstico (sesión 184, 08:09 UTC)
+- Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy (el run de hoy aún no corre; cron 11:00 UTC). Actions (verificado vía `actions_list`, schedule total_count=186, sin cambio): último run #186 (2026-11-28, success) sin commit en `sources/`. Ventanas GDELT: 108 (sin cambio). Días completos sin artículos nuevos: 1 (último con contenido: 2026-11-27). Dependencias reinstaladas con `python -m pip install -r requirements.txt`. Diagnóstico de la sesión 155 (bloqueo 403/429 de RSS/GDELT) vigente.
