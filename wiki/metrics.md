@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-11-28 (sesión 182)
+last_updated: 2026-11-29 (sesión 183)
 ---
+
+> **Actualización 2026-11-29 (sesión 183, 00:09 UTC)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy en `sources/articles/`: 0 (el Fetch Diario de hoy aún no corre; cron 11:00 UTC, arranque habitual ~18:00-20:00 UTC). Verificado vía `actions_list` (schedule total_count=186): Fetch Diario #186 (id 46176722014, 2026-11-28 18:35-18:43 UTC, success) **no generó commit** en `sources/` → 0 artículos nuevos el 2026-11-28. Ventanas GDELT: 108 (sin cambio). Días completos sin artículos nuevos: 1 (último con contenido: 2026-11-27). Diagnóstico de la sesión 155 (bloqueo 403/429 de RSS/GDELT) sigue vigente; volumen muy bajo.
 
 > **Actualización 2026-11-28 (sesión 182, 08:10 UTC)**: **Ingesta: 1 artículo genuino** (MIDA, 2026-11-25 — extensión agropecuaria y acciones ante la temporada seca en Coclé; solo extracto). Falsos positivos: 0. Pendientes: 0 (73/73). Artículos nuevos hoy en `sources/articles/`: 0 (el Fetch Diario de hoy aún no corre; cron 11:00 UTC). El Fetch del 2026-11-27 sí trajo 1 artículo (commit 30fc79d, 19:51 UTC) → **días sin artículos nuevos: 0** (racha de 3 días rota). Ventanas GDELT: 108 (+1). Volumen sigue muy bajo (~1 artículo/run); diagnóstico de la sesión 155 (bloqueo 403/429 de RSS/GDELT) parcialmente vigente.
 
@@ -789,6 +791,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-11-19 (sesión 158) | 0 | 0 | Solo-diagnóstico. Run #176 (2026-11-18, éxito, commit `bffb300`, 0 artículos); ventanas GDELT 103; días sin nuevos: 4 (umbral superado). |
 | 2026-11-25 (sesión 174) | 0 | 0 | Solo-diagnóstico. Fetch #182 (2026-11-24) éxito sin commit; run de hoy aún no corre; ventanas GDELT 105; días sin nuevos: 2. |
 | 2026-11-27 (sesión 179) | 0 | 0 | Solo-diagnóstico. Run #184 (2026-11-26, éxito, commit `9c40397`, 0 artículos); ventanas GDELT 107; días sin nuevos: 3 (umbral alcanzado). |
+| 2026-11-29 (sesión 183) | 0 | 0 | Solo-diagnóstico. Run #186 (2026-11-28, éxito, sin commit, 0 artículos); ventanas GDELT 108; días sin nuevos: 1. |
 
 ---
 
