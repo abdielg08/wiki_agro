@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-01 (sesión 189)
+last_updated: 2026-12-01 (sesión 190)
 ---
+
+> **Actualización 2026-12-01 (sesión 190, 08:09 UTC)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy en `sources/articles/` (según `git log`): 0 — el Fetch Diario del 2026-12-01 aún no corre (cron 11:00 UTC). Verificado vía `gh api actions/runs`: último run schedule sigue siendo #188 (id 46539964041, 2026-11-30 23:49 UTC, success, sin commit en `sources/`). Último commit en `sources/articles/` con artículos: `30fc79d` (2026-11-27). Ventanas GDELT: 108 (sin cambio). **Días completos sin artículos nuevos: 3 (2026-11-28, -29, -30) → umbral de fallo sigue ALCANZADO.** Sin cambios vs. sesión 189; diagnóstico de la sesión 155 (bloqueo 403/429 RSS/GDELT) vigente. Requiere intervención humana en el fetcher.
 
 > **Actualización 2026-12-01 (sesión 189, 00:09 UTC)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy en `sources/articles/`: 0 (el Fetch Diario del 2026-12-01 aún no corre; cron 11:00 UTC). Verificado vía `gh api actions/runs`: Fetch Diario #188 (id 46539964041, 2026-11-30 23:49-23:56 UTC, success; paso "Fetch artículos nuevos" ~7 min, ciclo real) **sin commit en `sources/`** → 0 artículos el 2026-11-30. Último commit en `sources/articles/` con artículos: `30fc79d` (2026-11-27). Ventanas GDELT: 108 (sin cambio). **Días completos sin artículos nuevos: 3 (2026-11-28, -29, -30) → umbral de fallo de 3 días ALCANZADO.** El job corre y termina en success (no es fallo de arranque); la causa sigue siendo la del diagnóstico de la sesión 155 (bloqueo 403/429 de RSS/GDELT / rango de ventanas sin contenido nuevo). Requiere intervención humana en el fetcher (fuentes alternativas o expansión de consultas); la routine no puede resolverlo sin modificar `sources/`.
 
