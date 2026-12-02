@@ -1549,3 +1549,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## 2026-12-01 — Diagnóstico (sesión 191, 16:09 UTC)
 - Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy (el run de hoy aún no corre a las 16:09 UTC; cron 11:00 UTC). Actions (verificado vía `gh api`): último run schedule #188 (2026-11-30, success) sin commit en `sources/`. Ventanas GDELT: 108 (sin cambio). **Días completos sin artículos nuevos: 3 (último con contenido: 2026-11-27) — umbral de fallo sigue alcanzado.** Diagnóstico de la sesión 155 vigente; se requiere intervención humana en el fetcher. Dependencias reinstaladas con `python -m pip install`.
+
+## 2026-12-02 — Diagnóstico (sesión 192, 00:09 UTC)
+- Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Actions (verificado vía `gh api`): último run schedule #188 (2026-11-30, success) sin commit en `sources/`; no hubo run schedule el 2026-12-01. Ventanas GDELT: 108 (sin cambio). **Días completos sin artículos nuevos: 4 (último con contenido: 2026-11-27) — umbral de fallo alcanzado.** Diagnóstico de la sesión 155 vigente; se requiere intervención humana en el fetcher. Dependencias reinstaladas con `python -m pip install`.
