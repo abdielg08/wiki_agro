@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-03 (sesión 196)
+last_updated: 2026-12-03 (sesión 197)
 ---
+
+> **Actualización 2026-12-03 (sesión 197)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy en `sources/articles/`: 0. Verificado vía `gh api`: **el Fetch Diario #190 sí corrió hoy** (2026-12-03 13:00 UTC, success, commit `92ca57d` "0 artículos nuevos descargados", solo `processed.json`). Ventanas GDELT: 108→109 (avance de 1 ventana, sin artículos). Último commit con artículos en `sources/`: `30fc79d` (2026-11-27). Días completos sin artículos nuevos: 5 (2026-11-28 → 12-02), hoy también 0 → umbral SUPERADO. El cron corre pero no trae contenido; diagnóstico de bloqueo de fuentes (sesión 155) vigente. Requiere intervención humana en el fetcher.
 
 > **Actualización 2026-12-03 (sesión 196)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0. Verificado vía `gh api`: último Fetch Diario sigue siendo #189 (2026-12-02 08:21 UTC, success); sin run hoy. Último commit con artículos en `sources/`: `30fc79d` (2026-11-27). Ventanas GDELT: 108. Días completos sin artículos nuevos: 5 → umbral SUPERADO; requiere intervención humana en el fetcher.
 
@@ -819,6 +821,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-11-27 (sesión 179) | 0 | 0 | Solo-diagnóstico. Run #184 (2026-11-26, éxito, commit `9c40397`, 0 artículos); ventanas GDELT 107; días sin nuevos: 3 (umbral alcanzado). |
 | 2026-11-29 (sesión 183) | 0 | 0 | Solo-diagnóstico. Run #186 (2026-11-28, éxito, sin commit, 0 artículos); ventanas GDELT 108; días sin nuevos: 1. |
 | 2026-11-29 (sesión 184) | 0 | 0 | Solo-diagnóstico. Sin cambios vs. sesión 183 (último run #186, sin commit; cron de hoy aún no corre); ventanas GDELT 108; días sin nuevos: 1. |
+| 2026-12-03 (sesión 197) | 0 | 0 | Solo-diagnóstico. Run #190 (2026-12-03, éxito, commit `92ca57d`, 0 artículos); ventanas GDELT 109; días sin nuevos: 5 (umbral superado). |
 
 ---
 
