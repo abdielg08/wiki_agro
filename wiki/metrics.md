@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-02 (sesión 194)
+last_updated: 2026-12-03 (sesión 195)
 ---
+
+> **Actualización 2026-12-03 (sesión 195)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy en `sources/articles/`: 0. Verificado vía `gh api`: el último run del Fetch Diario sigue siendo #189 (2026-12-02 08:21 UTC, success, sin commit en `sources/`); aún no hay run de hoy. Último commit en `sources/` con artículos: `30fc79d` (2026-11-27). Ventanas GDELT: 108 (sin cambio). **Días completos sin artículos nuevos: 5 (2026-11-28 → 12-02) → umbral de fallo (3 días) SUPERADO.** Diagnóstico de la sesión 155 (bloqueo 403/429 RSS/GDELT) vigente. Requiere intervención humana en el fetcher.
 
 > **Actualización 2026-12-02 (sesión 194, 16:10 UTC)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy en `sources/articles/`: 0. Verificado vía `gh api actions/workflows/wiki_daily.yml/runs`: **el Fetch Diario #189 sí corrió hoy** (id 46840564035, 2026-12-02 08:21 UTC, success) pero no generó commit en `sources/` (0 artículos). Último commit en `sources/` con artículos: `30fc79d` (2026-11-27). Ventanas GDELT: 108 (sin cambio). **Días completos sin artículos nuevos: 4 (2026-11-28 → 12-01), hoy en curso también en 0 → umbral de fallo ALCANZADO.** El cron corre, pero el fetch no trae contenido: diagnóstico de la sesión 155 (bloqueo 403/429 RSS/GDELT) vigente. Requiere intervención humana en el fetcher.
 

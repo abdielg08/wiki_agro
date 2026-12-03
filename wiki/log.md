@@ -1558,3 +1558,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## 2026-12-02 — Diagnóstico (sesión 194, 16:10 UTC)
 - Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Actions (verificado vía `gh api`): Fetch Diario #189 corrió hoy (2026-12-02 08:21 UTC, success) sin commit en `sources/` (0 artículos). Ventanas GDELT: 108 (sin cambio). **Días completos sin artículos nuevos: 4 (último con contenido: 2026-11-27) — umbral de fallo alcanzado.** El cron funciona; el fetch no trae contenido (diagnóstico de la sesión 155 vigente). Se requiere intervención humana en el fetcher. Dependencias instaladas con `python -m pip install`.
+
+## 2026-12-03 — Diagnóstico (sesión 195)
+- Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Actions (verificado vía `gh api`): último Fetch Diario #189 (2026-12-02 08:21 UTC, success) sin commit en `sources/`; sin run hoy aún. Último commit con artículos en `sources/`: 30fc79d (2026-11-27). Ventanas GDELT: 108. 5 días completos sin artículos: umbral de fallo superado; requiere intervención humana en el fetcher (diagnóstico sesión 155 vigente).
