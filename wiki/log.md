@@ -1570,3 +1570,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## 2026-12-04 — Diagnóstico (sesión 198)
 - Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Último Fetch Diario #190 (2026-12-03 13:00 UTC, success, 0 artículos); sin run hoy aún (00:09 UTC). Ventanas GDELT: 109. Último artículo nuevo: 2026-11-27. Días completos sin artículos nuevos: 6 (umbral superado). Requiere intervención humana en el fetcher. Dependencias instaladas con `python -m pip install`.
+
+## 2026-12-04 — Diagnóstico (sesión 199)
+- Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Último Fetch Diario #190 (2026-12-03 13:00 UTC, success, 0 artículos); sin run hoy aún (08:09 UTC). Ventanas GDELT: 109. Último artículo nuevo: 2026-11-27. Días completos sin artículos nuevos: 6 (umbral superado). Requiere intervención humana en el fetcher.
