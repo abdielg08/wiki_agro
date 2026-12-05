@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-04 (sesión 200)
+last_updated: 2026-12-05 (sesión 201)
 ---
+
+> **Actualización 2026-12-05 (sesión 201, 00:08 UTC)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy en `sources/articles/`: 0 (hora temprana; el Fetch Diario de hoy aún no corre). Verificado vía `gh api actions/runs`: **el Fetch Diario #191 sí corrió el 2026-12-04** (19:30 UTC, success, commit `1a4e2a2` "0 artículos nuevos descargados", solo `processed.json`). Ventanas GDELT: 109→110 (avance de 1 ventana, sin artículos). Último commit con artículos en `sources/`: `30fc79d` (2026-11-27). **Días completos sin artículos nuevos: 7 (2026-11-28 → 12-04) → umbral de fallo (3) SUPERADO.** El cron corre pero no trae contenido; diagnóstico de bloqueo de fuentes (sesión 155) vigente. Requiere intervención humana en el fetcher (fuentes RSS/GDELT).
 
 > **Actualización 2026-12-04 (sesión 200, 16:09 UTC)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. Artículos nuevos hoy en `sources/articles/`: 0. Verificado vía `gh api actions/runs`: último Fetch Diario sigue siendo #190 (2026-12-03 13:00 UTC, success, 0 artículos); **aún no hay run del Fetch Diario hoy a las 16:09 UTC** (retraso del cron, ya ocurrió el 2026-12-01). Ventanas GDELT: 109 (sin cambio). Último commit con artículos en `sources/`: `30fc79d` (2026-11-27). **Días completos sin artículos nuevos: 6 (2026-11-28 → 12-03) → umbral de fallo (3) SUPERADO.** Diagnóstico de bloqueo de fuentes (sesión 155) vigente. Requiere intervención humana en el fetcher.
 
@@ -828,6 +830,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-11-29 (sesión 183) | 0 | 0 | Solo-diagnóstico. Run #186 (2026-11-28, éxito, sin commit, 0 artículos); ventanas GDELT 108; días sin nuevos: 1. |
 | 2026-11-29 (sesión 184) | 0 | 0 | Solo-diagnóstico. Sin cambios vs. sesión 183 (último run #186, sin commit; cron de hoy aún no corre); ventanas GDELT 108; días sin nuevos: 1. |
 | 2026-12-03 (sesión 197) | 0 | 0 | Solo-diagnóstico. Run #190 (2026-12-03, éxito, commit `92ca57d`, 0 artículos); ventanas GDELT 109; días sin nuevos: 5 (umbral superado). |
+| 2026-12-05 (sesión 201) | 0 | 0 | Solo-diagnóstico. Run #191 (2026-12-04, éxito, commit `1a4e2a2`, 0 artículos); ventanas GDELT 110; días sin nuevos: 7 (umbral superado). |
 
 ---
 
