@@ -1600,3 +1600,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## [2026-12-07] routine | Sesión 208 — solo diagnóstico
 - Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy (08:09 UTC). Último Fetch Diario #193 (2026-12-06 18:58 UTC, success, 0 artículos); el run de hoy aún no corre. Ventanas GDELT: 112. Último artículo nuevo: 2026-11-27. Días sin artículos nuevos: 10 (umbral superado). Requiere intervención humana en el fetcher (ampliar consultas/fuentes).
+
+## [2026-12-07] routine | Sesión 209 — solo diagnóstico
+- Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy (16:09 UTC). Último Fetch Diario #193 (2026-12-06 18:58 UTC, success, 0 artículos). Ventanas GDELT: 112. Último artículo nuevo: 2026-11-27. Días sin artículos nuevos: 10 (umbral superado). Requiere intervención humana en el fetcher (ampliar consultas/fuentes).
