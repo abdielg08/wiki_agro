@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-07 (sesión 209)
+last_updated: 2026-12-08 (sesión 210)
 ---
+
+> **Actualización 2026-12-08 (sesión 210)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Verificado vía `gh api actions/runs`: último Fetch Diario sigue siendo #193 (2026-12-06 18:58 UTC, success, 0 artículos); **no hubo run de Fetch Diario el 2026-12-07 (~19:00 UTC)** — posible cron omitido/deshabilitado. Último commit en `sources/`: 2026-12-06. Promover Wiki #131 (2026-12-07 16:10 UTC, success). Ventanas GDELT: 112 (sin cambio). Último artículo nuevo: 2026-11-27. Días sin artículos nuevos: 11 (umbral superado). Requiere intervención humana en el fetcher (revisar que el workflow programado siga activo; ampliar consultas/fuentes).
 
 > **Actualización 2026-12-07 (sesión 209, 16:09 UTC)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Último Fetch Diario #193 (2026-12-06 18:58 UTC, success, 0 artículos); el run de hoy aún no corre (~19:00 UTC). Promover Wiki #130 (08:09 UTC, success). Ventanas GDELT: 112 (sin cambio). Último artículo nuevo: 2026-11-27. Días sin artículos nuevos: 10 (umbral superado). Requiere intervención humana en el fetcher.
 
