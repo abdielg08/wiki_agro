@@ -1606,3 +1606,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## [2026-12-08] routine | Sesión 210 — solo diagnóstico
 - Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Último Fetch Diario #193 (2026-12-06 18:58 UTC); no corrió el Fetch Diario del 2026-12-07 (posible cron omitido/deshabilitado). Ventanas GDELT: 112. Último artículo nuevo: 2026-11-27. Días sin artículos nuevos: 11 (umbral superado). Requiere intervención humana en el fetcher.
+
+## [2026-12-08] routine | Sesión 211 — solo diagnóstico
+- Pendientes: 0 (73/73). Sin falsos positivos. 0 artículos nuevos hoy. Corrección: Fetch Diario #194 corrió 2026-12-08 00:13 UTC (success, 0 artículos); el cron sigue activo. Ventanas GDELT: 112. Último artículo nuevo: 2026-11-27 (11 días sin nuevos, umbral superado). Requiere intervención humana en el fetcher.
