@@ -868,6 +868,7 @@
     "title": "Panamá empieza exportación de piñas de La Chorrera al mercado chino",
     "date": "2019-10-01",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-10T08:09:18.637484"
   }
 }

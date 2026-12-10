@@ -2,11 +2,12 @@
 title: Comercio Exterior Agropecuario de Panamá
 type: topic
 tags: [comercio-exterior, exportaciones, trazabilidad, competitividad]
-last_updated: 2026-09-26
-article_count: 1
+last_updated: 2026-12-10
+article_count: 2
 sources:
+  - "https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html"
   - "https://www.prensa.com/impresa/economia/rol-trazabilidad-agricultura-moderna_0_5358214179.html"
-related: [topics/tecnologia_innovacion.md, topics/politicas_agropecuarias.md]
+related: [topics/tecnologia_innovacion.md, topics/politicas_agropecuarias.md, topics/frutas.md]
 ---
 
 # Comercio Exterior Agropecuario de Panamá
@@ -20,6 +21,7 @@ El acceso a mercados de exportación para productos agropecuarios panameños est
 - Las **tendencias de consumo** internacionales han girado hacia exigir **trazabilidad de los alimentos** como requisito de compra [La Prensa, 2019-07-26](https://www.prensa.com/impresa/economia/rol-trazabilidad-agricultura-moderna_0_5358214179.html)
 - El texto disponible menciona el caso panameño ("En Panamá el...") pero se corta antes de precisarlo — no hay datos verificables sobre el estado de adopción de la trazabilidad en el sector exportador nacional
 - La columna de opinión de 2026 sobre "agricultura de precisión exportadora" (ver [Tecnología e Innovación](tecnologia_innovacion.md)) plantea, en un contexto posterior, la orientación exportadora como salida estructural frente a la agricultura de subsistencia
+- **2019-10-01**: inicio de la exportación de **piña de La Chorrera a China** — primer contenedor embarcado, con un volumen inicial previsto de 12.5 contenedores semanales, según el [MIDA](../entities/mida.md) [La Prensa, 2019-10-01](https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html) (ver [Frutas](frutas.md))
 
 ## Retos
 
@@ -30,3 +32,4 @@ El acceso a mercados de exportación para productos agropecuarios panameños est
 
 - [Tecnología e Innovación](tecnologia_innovacion.md)
 - [Políticas Agropecuarias](politicas_agropecuarias.md)
+- [Frutas](frutas.md)

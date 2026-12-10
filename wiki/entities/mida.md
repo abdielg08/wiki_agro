@@ -2,8 +2,8 @@
 title: MIDA — Ministerio de Desarrollo Agropecuario
 type: entity
 tags: [gobierno, ministerio, politica-agropecuaria, plan-mulino, semillas, fitosanitario, subsidios, transicion-gobierno, avicultura, presupuesto, ima, iica, cooperacion-internacional, hortalizas, gobernanza]
-last_updated: 2026-11-28
-article_count: 29
+last_updated: 2026-12-10
+article_count: 30
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
@@ -95,6 +95,7 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 - **2025-06-05**: la regional del MIDA en Panamá Oeste anunció iniciativas de asistencia técnica y capacitación a productores locales (solo extracto, sin cifras) [MIDA, 2025-06-05](https://mida.gob.pa/2025/06/05/mida-impulsa-el-sector-agropecuario-en-panama-oeste-con-asistencia-tecnica-y-capacitaciones/)
 
 ### Planes de Contingencia Estacionales (Azuero, desde 2019)
+- **2019-10-01**: el MIDA informó el embarque del primer contenedor de piña de La Chorrera hacia China (12.5 contenedores semanales previstos) [La Prensa, 2019-10-01](https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html) — ver [Frutas](../topics/frutas.md)
 - **Octubre 2019**: el MIDA en Los Santos programó un plan de contingencia para el verano siguiente, con indicios de abastecimiento de agua para ganado; fuente truncada, sin detalle de alcance o presupuesto [La Prensa, 2019-10-15](https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html)
 
 ### Presupuesto y Subsidios (2020, 2022)
