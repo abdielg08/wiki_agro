@@ -1632,3 +1632,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - Ingestado: [Panamá empieza exportación de piñas de La Chorrera al mercado chino](summaries/20191001_prensacom_exportacion-pina-chorrera-china.md) (La Prensa, 2019-10-01; solo extracto). Verificado 100% agro panameño — 0 falsos positivos.
 - Página nueva: `topics/frutas.md` (estaba en la taxonomía pero no existía). Actualizadas: `topics/comercio_exterior.md`, `entities/mida.md`, `index.md`.
 - Diagnóstico: Fetch Diario #196 (2026-12-10 01:11 UTC, success) trajo **1 artículo nuevo** (backfill 2019) — se rompe la racha de 13 días sin artículos. Pendientes 0 (74/74). GDELT 112 ventanas (sin cambio).
+
+## [2026-12-10] routine | sesión 218 — diagnóstico
+- Pendientes 0 (74/74); sin ingesta ni falsos positivos. Artículos nuevos hoy: 1 (Fetch Diario #196, 01:11 UTC, ingestado en sesión 217); no hay fetch nuevo desde entonces. Promover Wiki #137 success. GDELT 112 ventanas (sin cambio). Volumen del fetcher sigue bajo — persiste la recomendación de ampliar consultas/fuentes.
