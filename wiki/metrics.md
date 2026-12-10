@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-10 (sesión 216)
+last_updated: 2026-12-10 (sesión 217)
 ---
+
+> **Actualización 2026-12-10 (sesión 217, 08:08 UTC)**: **1 artículo ingestado** (piña de La Chorrera a China, La Prensa 2019-10-01). 0 falsos positivos. Pendientes: 0 (74/74). Artículos nuevos hoy: 1 (Fetch Diario #196, 2026-12-10 01:11 UTC, success, commit `70235f9`) — fin de la racha de 13 días sin artículos nuevos; días sin artículos nuevos: 0. Ventanas GDELT: 112 (sin cambio). Páginas wiki: 76 (nueva: topics/frutas.md). El volumen sigue siendo muy bajo (1 artículo en 14 días): el fetcher aún requiere ampliar consultas/fuentes.
 
 > **Actualización 2026-12-10 (sesión 216)**: Pendientes: 0 (73/73). Sin ingesta ni falsos positivos. 0 artículos nuevos hoy. Último Fetch Diario #195 (2026-12-08 22:09 UTC, success, 0 artículos; el del 2026-12-09 aún no corre); Promover Wiki #135 (2026-12-09 16:08 UTC, success). Ventanas GDELT: 112 (sin cambio). Último artículo nuevo: 2026-11-27. Días sin artículos nuevos: 13 (umbral superado). Requiere intervención humana en el fetcher.
 
@@ -861,6 +863,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-11-29 (sesión 184) | 0 | 0 | Solo-diagnóstico. Sin cambios vs. sesión 183 (último run #186, sin commit; cron de hoy aún no corre); ventanas GDELT 108; días sin nuevos: 1. |
 | 2026-12-03 (sesión 197) | 0 | 0 | Solo-diagnóstico. Run #190 (2026-12-03, éxito, commit `92ca57d`, 0 artículos); ventanas GDELT 109; días sin nuevos: 5 (umbral superado). |
 | 2026-12-05 (sesión 201) | 0 | 0 | Solo-diagnóstico. Run #191 (2026-12-04, éxito, commit `1a4e2a2`, 0 artículos); ventanas GDELT 110; días sin nuevos: 7 (umbral superado). |
+| 2026-12-10 (sesión 217) | 1 | 0 | Run #196 (2026-12-10 01:11 UTC) trajo 1 artículo (backfill 2019, piña a China); 0 falsos positivos; nueva página topics/frutas.md; ventanas GDELT 112; racha sin nuevos reiniciada a 0. |
 
 ---
 

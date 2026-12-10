@@ -32,6 +32,7 @@ article_count: 0
 | [cafe_cacao.md](topics/cafe_cacao.md) | Café de altura Chiriquí, cacao fino de aroma |
 | [cana_azucar.md](topics/cana_azucar.md) | Ingenios azucareros, producción nacional |
 | [hortalizas.md](topics/hortalizas.md) | Tomate, cebolla, tubérculos en Chiriquí y Azuero |
+| [frutas.md](topics/frutas.md) | Piña (exportación a China desde La Chorrera), mango, melón, sandía |
 
 ### Ganadería y Proteína Animal
 | Página | Descripción |
@@ -140,7 +141,8 @@ article_count: 0
 | 2021-10-01 | MIDA | [El café de Panamá mantiene su crecimiento y su buen sabor](summaries/20211001_midagobpa_cafe-panama-crecimiento-buen-sabor.md) | historia y crecimiento del café; llegada del grano en el siglo XIX |
 | 2026-09-30 | MIDA | [Viceministro del MIDA visita finca productora de café robusta en Colón](summaries/20260930_midagobpa_viceministro-finca-cafe-robusta-colon.md) | proyecto de café robusta de Anconia Hub, Finca Las Canarias (Colón, >300 msnm) |
 | 2026-11-25 | MIDA | [Fortalecimiento de la extensión agropecuaria y acciones ante la temporada seca marcan jornada del MIDA en Coclé](summaries/20261125_midagobpa_extension-agropecuaria-temporada-seca-cocle.md) | extensión, monitoreo de cultivos y prevención ante la temporada seca en Coclé (solo extracto) |
+| 2019-10-01 | La Prensa | [Panamá empieza exportación de piñas de La Chorrera al mercado chino](summaries/20191001_prensacom_exportacion-pina-chorrera-china.md) | primer contenedor a China, 12.5 contenedores/semana (solo extracto) |
 
 ---
 
-*Última actualización del índice: 2026-11-24*
+*Última actualización del índice: 2026-12-10*

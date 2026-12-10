@@ -1,0 +1,31 @@
+---
+title: "Frutas en Panamá"
+type: topic
+tags: [frutas, pina, mango, melon, sandia, exportaciones]
+last_updated: 2026-12-10
+article_count: 1
+sources: ["https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html"]
+related: [topics/comercio_exterior.md, topics/platano_banano.md, entities/mida.md]
+---
+
+# Frutas en Panamá
+
+## Resumen
+Panamá produce frutas tropicales (piña, mango, melón, sandía) tanto para consumo interno como para exportación. La piña de **La Chorrera** (Panamá Oeste) es el caso documentado en el wiki: en octubre de 2019 se inició su exportación al mercado **chino**. El banano y el plátano se tratan en su propia página ([Plátano y Banano](platano_banano.md)).
+
+## Hechos Clave
+- **2019-10-01**: primer contenedor de piña de La Chorrera embarcado hacia China; volumen inicial previsto de 12.5 contenedores semanales, según el [MIDA](../entities/mida.md) [La Prensa, 2019-10-01](https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html)
+
+## Tendencias
+- Apertura de mercados asiáticos para la fruta panameña tras las relaciones diplomáticas con China (2017).
+
+## Retos
+- Cobertura documental escasa: aún no hay fuentes en el wiki sobre mango, melón o sandía, ni sobre la continuidad de las exportaciones de piña.
+
+## Referencias
+- [La Prensa, 2019-10-01](https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html) — ver [resumen](../summaries/20191001_prensacom_exportacion-pina-chorrera-china.md)
+
+## Ver también
+- [Comercio Exterior](comercio_exterior.md)
+- [Plátano y Banano](platano_banano.md)
+- [MIDA](../entities/mida.md)
