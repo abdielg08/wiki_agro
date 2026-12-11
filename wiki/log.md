@@ -1638,3 +1638,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## [2026-12-11] routine | sesión 219 — diagnóstico
 - Pendientes 0 (74/74); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 (sesión a las 00:08 UTC; el Fetch Diario de hoy aún no corre — último #196, 2026-12-10 01:11 UTC, success, 1 artículo). Promover Wiki #138 success. GDELT 112 ventanas (sin cambio). Días sin artículos nuevos: 1. Persiste la recomendación de ampliar consultas/fuentes del fetcher.
+
+## [2026-12-11] routine | sesión 220 — diagnóstico
+- Pendientes 0 (74/74); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — Fetch Diario #197 corrió (2026-12-11 03:59 UTC, success) sin traer artículos (sin commit en `sources/`). Promover Wiki #139 success. GDELT 112 ventanas (sin cambio). Días sin artículos nuevos: 1. Persiste la recomendación de ampliar consultas/fuentes del fetcher.
