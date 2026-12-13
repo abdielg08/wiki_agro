@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-12 (sesión 223)
+last_updated: 2026-12-13 (sesión 224)
 ---
+
+> **Actualización 2026-12-13 (sesión 224, 00:08 UTC)**: Pendientes: 0 (74/74). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — sesión temprana; el Fetch Diario del 2026-12-13 aún no corre (último: #198, 2026-12-12 03:51 UTC, success, sin commit en `sources/`; último commit en `sources/`: 2026-12-10 01:18 UTC). Promover Wiki #143 (2026-12-12 08:09 UTC, success). Ventanas GDELT: 112 (sin cambio desde 2026-12-10). Último artículo nuevo: 2026-12-10. **Días sin artículos nuevos: 3 (umbral alcanzado)** — el job corre con éxito pero no trae contenido; requiere intervención humana para ampliar consultas/fuentes del fetcher. Páginas wiki: 76.
 
 > **Actualización 2026-12-12 (sesión 223, 08:08 UTC)**: Pendientes: 0 (74/74). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — Fetch Diario #198 SÍ corrió (2026-12-12 03:51 UTC, success) pero sin commit en `sources/` (0 artículos nuevos; último commit en `sources/`: 2026-12-10 01:18 UTC). Promover Wiki #142 (2026-12-12 00:09 UTC, success). Ventanas GDELT: 112 (sin cambio). Último artículo nuevo: 2026-12-10. Días sin artículos nuevos: 2 (umbral: 3). Páginas wiki: 76. Persiste la recomendación de ampliar consultas/fuentes del fetcher.
 
@@ -876,6 +878,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-03 (sesión 197) | 0 | 0 | Solo-diagnóstico. Run #190 (2026-12-03, éxito, commit `92ca57d`, 0 artículos); ventanas GDELT 109; días sin nuevos: 5 (umbral superado). |
 | 2026-12-05 (sesión 201) | 0 | 0 | Solo-diagnóstico. Run #191 (2026-12-04, éxito, commit `1a4e2a2`, 0 artículos); ventanas GDELT 110; días sin nuevos: 7 (umbral superado). |
 | 2026-12-10 (sesión 217) | 1 | 0 | Run #196 (2026-12-10 01:11 UTC) trajo 1 artículo (backfill 2019, piña a China); 0 falsos positivos; nueva página topics/frutas.md; ventanas GDELT 112; racha sin nuevos reiniciada a 0. |
+| 2026-12-13 (sesión 224) | 0 | 0 | Solo-diagnóstico. Fetch #198 (2026-12-12, éxito, sin commit, 0 artículos); cron de hoy aún no corre; ventanas GDELT 112; días sin nuevos: 3 (umbral alcanzado). |
 
 ---
 
