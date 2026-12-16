@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-15 (sesión 232)
+last_updated: 2026-12-16 (sesión 233)
 ---
+
+> **Actualización 2026-12-16 (sesión 233, 00:08 UTC)**: Pendientes: 0 (74/74). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — sesión temprana; el Fetch Diario del 2026-12-16 aún no corre (último: #201, 2026-12-15 08:07→08:15 UTC, success, sin commit en `sources/`; último commit en `sources/`: 2026-12-10 01:18 UTC). Promover Wiki #152 (2026-12-15 16:09 UTC, success). Ventanas GDELT: 112 (sin cambio). Último artículo nuevo: 2026-12-10. Días sin artículos nuevos: 6 — **umbral de fallo superado**. Páginas wiki: 76. Requiere intervención humana: ampliar consultas GDELT/fuentes RSS del fetcher.
 
 > **Actualización 2026-12-15 (sesión 232, 16:08 UTC)**: Pendientes: 0 (74/74). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — Fetch Diario #201 corrió (2026-12-15 08:07→08:15 UTC, success) sin commit en `sources/` (último commit en `sources/`: 2026-12-10 01:18 UTC); sin fetch nuevo desde entonces. Promover Wiki #151 (2026-12-15 08:16 UTC, success). Ventanas GDELT: 112 (sin cambio). Último artículo nuevo: 2026-12-10. Días sin artículos nuevos: 5 — **umbral de fallo superado**. Páginas wiki: 76. Requiere intervención humana: ampliar consultas GDELT/fuentes RSS del fetcher.
 
@@ -898,6 +900,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-14 (sesión 227) | 0 | 0 | Solo-diagnóstico. Fetch #199 (2026-12-13, éxito, sin commit, 0 artículos); cron de hoy aún no corre; ventanas GDELT 112; días sin nuevos: 4 (umbral superado). |
 | 2026-12-14 (sesión 228) | 0 | 0 | Solo-diagnóstico. Fetch #200 (2026-12-14 02:16 UTC, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 4 (umbral superado). |
 | 2026-12-15 (sesión 231) | 0 | 0 | Solo-diagnóstico. Fetch #201 (2026-12-15 08:15 UTC, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 5 (umbral superado). |
+| 2026-12-16 (sesión 233) | 0 | 0 | Solo-diagnóstico. Cron de hoy aún no corre (último Fetch #201, 2026-12-15, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 6 (umbral superado). |
 
 ---
 
