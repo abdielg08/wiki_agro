@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-17 (sesión 236)
+last_updated: 2026-12-17 (sesión 237)
 ---
+
+> **Actualización 2026-12-17 (sesión 237, 08:08 UTC)**: Pendientes: 0 (74/74). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario del 2026-12-17 aún no corre (último: #203, 2026-12-16 20:05 UTC, success, sin commit en `sources/`; último commit en `sources/`: 2026-12-10 01:18 UTC). Promover Wiki #156 (2026-12-17 00:09 UTC, success). Ventanas GDELT: 112 (sin cambio). Último artículo nuevo: 2026-12-10. Días sin artículos nuevos: 7 — **umbral de fallo superado**. Páginas wiki: 76. Requiere intervención humana: ampliar consultas GDELT/fuentes RSS del fetcher.
 
 > **Actualización 2026-12-17 (sesión 236, 00:08 UTC)**: Pendientes: 0 (74/74). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — sesión temprana; el Fetch Diario del 2026-12-17 aún no corre (último: #203, 2026-12-16 20:05 UTC, success, sin commit en `sources/`; último commit en `sources/`: 2026-12-10 01:18 UTC). Promover Wiki #155 (2026-12-16 16:09 UTC, success). Ventanas GDELT: 112 (sin cambio). Último artículo nuevo: 2026-12-10. Días sin artículos nuevos: 7 — **umbral de fallo superado**. Páginas wiki: 76. Requiere intervención humana: ampliar consultas GDELT/fuentes RSS del fetcher.
 
