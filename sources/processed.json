@@ -874,5 +874,13 @@
     "source": "prensa.com",
     "ingested": true,
     "ingested_at": "2026-12-10T08:09:18.637484"
+  },
+  "https://www.prensa.com/opinion/Panama-cosecha-lluvia_0_5317718199.html": {
+    "saved_at": "2026-12-21T20:00:09.946441",
+    "path": "/home/runner/work/wiki_agro/wiki_agro/sources/articles/20190602_prensacom_opinion-panama-cosecha-lluvia_0_5317718199-html.json",
+    "title": "Panamá y la cosecha de lluvia",
+    "date": "2019-06-02",
+    "source": "prensa.com",
+    "ingested": false
   }
 }
