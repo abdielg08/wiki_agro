@@ -1716,3 +1716,6 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## [2026-12-21] routine | sesión 245 — diagnóstico
 - Pendientes 0 (74/74); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — sesión temprana (00:08 UTC); Fetch Diario del 2026-12-21 aún no corre. Fetch Diario #207 (2026-12-20 15:54 UTC, success) generó commit `20b19db` con 0 artículos (ventanas GDELT 115→116). Promover Wiki #163 success. GDELT 116 ventanas (≥45: rango agotado/sin resultados nuevos); RSS (IICA, La Prensa) sin artículos nuevos. Días sin artículos nuevos: 11 — **umbral de fallo superado**. Acción requerida (humana): ampliar consultas GDELT/fuentes RSS del fetcher.
+
+## [2026-12-21] routine | sesión 246 — diagnóstico
+- Pendientes 0 (74/74); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — sesión temprana (08:08 UTC); Fetch Diario del 2026-12-21 aún no corre. Último Fetch Diario #207 (2026-12-20 15:54 UTC, success) generó commit `20b19db` con 0 artículos (ventanas GDELT 115→116). Promover Wiki #164 success. GDELT 116 ventanas (≥45: rango agotado/sin resultados nuevos); RSS (IICA, La Prensa) sin artículos nuevos. Días sin artículos nuevos: 11 — **umbral de fallo superado**. Acción requerida (humana): ampliar consultas GDELT/fuentes RSS del fetcher.
