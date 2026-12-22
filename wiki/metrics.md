@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-22 (sesión 249)
+last_updated: 2026-12-22 (sesión 250)
 ---
+
+> **Actualización 2026-12-22 (sesión 250, 16:11 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no aparece en GitHub Actions (último: #208, 2026-12-21 19:59 UTC, 1 artículo); dentro del retraso ya observado (hasta ~20 UTC). Promover Wiki #168 (2026-12-22 08:09 UTC, success). Ventanas GDELT: 116. Días sin descargas nuevas: 1. Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (`scripts/fetch_news.py`, ver `log.md`, sesión 249): el backfill no avanzará hasta que se arregle.
 
 > **Actualización 2026-12-22 (sesión 249, 08:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: #208, 2026-12-21 19:59 UTC, 1 artículo). Promover Wiki #167 (2026-12-22 00:09 UTC, success). Ventanas GDELT: 116. Días sin descargas nuevas: 1. Páginas wiki: 76. **CAUSA RAÍZ del estancamiento del backfill**: el fetcher descarta TODOS los artículos de GDELT al guardar y aun así marca la ventana como completada; 0 de los 75 artículos provienen de GDELT. Corrige el diagnóstico anterior de "rango agotado". Detalle y arreglo propuesto en `log.md` (sesión 249). Requiere intervención humana: corregir `scripts/fetch_news.py`.
 
@@ -939,6 +941,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-16 (sesión 233) | 0 | 0 | Solo-diagnóstico. Cron de hoy aún no corre (último Fetch #201, 2026-12-15, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 6 (umbral superado). |
 | 2026-12-22 (sesión 248) | 0 | 0 | 1 artículo excluido por relevancia agro no verificable (cosecha de lluvia, 2019). Run #208 (2026-12-21, éxito, commit `d984720`, 1 artículo); ventanas GDELT 116; días sin descargas nuevas: 1. |
 | 2026-12-22 (sesión 249) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #208); ventanas GDELT 116; días sin descargas nuevas: 1. Causa raíz hallada: `_save()` descarta los artículos GDELT. |
+| 2026-12-22 (sesión 250) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #208); ventanas GDELT 116; días sin descargas nuevas: 1. Bug de `_save()` sigue abierto. |
 
 ---
 
