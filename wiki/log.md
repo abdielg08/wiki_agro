@@ -1738,3 +1738,7 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - **RSS bloqueado**: en la #208, IICA y La Prensa respondieron 403/429. No es que "no haya artículos nuevos"; el único artículo llegó por la búsqueda web (DDG).
 - **Corrige sesiones anteriores**: "rango GDELT agotado / sin resultados nuevos" era incorrecto; ampliar consultas no servirá mientras `_save()` descarte los resultados.
 - **Acción requerida (humana)**, no aplicada porque la routine solo modifica `wiki/` y `processed.json`: (1) en `_save()`, para artículos GDELT sin resumen, descargar el texto y si falla guardar solo con título; (2) después, vaciar `_gdelt_windows` en `processed.json` para volver a recorrer las ventanas; (3) corregir `mark-ingested` (`scripts/ingest.py:145`, ver sesión 248).
+
+## [2026-12-22] routine | sesión 250 — diagnóstico
+- Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — a las 16:11 UTC el Fetch Diario del 2026-12-22 aún no aparece en GitHub Actions (último #208, 2026-12-21 19:59 UTC, success, commit `d984720`, 1 artículo); retraso dentro de lo ya observado, sin evidencia de fallo. Promover Wiki #168 success. GDELT 116 ventanas. Días sin descargas nuevas: 1.
+- El descarte de artículos GDELT en `_save()` (sesión 249) sigue presente en `main`; 0 de 75 artículos provienen de GDELT. **Acción requerida (humana)**: aplicar los tres arreglos propuestos en la sesión 249.
