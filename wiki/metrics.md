@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-22 (sesión 248)
+last_updated: 2026-12-22 (sesión 249)
 ---
+
+> **Actualización 2026-12-22 (sesión 249, 08:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: #208, 2026-12-21 19:59 UTC, 1 artículo). Promover Wiki #167 (2026-12-22 00:09 UTC, success). Ventanas GDELT: 116. Días sin descargas nuevas: 1. Páginas wiki: 76. **CAUSA RAÍZ del estancamiento del backfill**: el fetcher descarta TODOS los artículos de GDELT al guardar y aun así marca la ventana como completada; 0 de los 75 artículos provienen de GDELT. Corrige el diagnóstico anterior de "rango agotado". Detalle y arreglo propuesto en `log.md` (sesión 249). Requiere intervención humana: corregir `scripts/fetch_news.py`.
 
 > **Actualización 2026-12-22 (sesión 248, 00:08 UTC)**: Pendientes: 0 (75/75 procesados). Ingestados: 0. **1 artículo excluido** por relevancia agro no verificable ("Panamá y la cosecha de lluvia", La Prensa opinión, 2019-06-02; ver `log.md`): el contador `stats` lo suma como "ingestado", pero NO tiene página en el wiki. Artículos nuevos hoy (2026-12-22): 0 — sesión temprana, el Fetch Diario de hoy aún no corre. Fetch Diario #208 SÍ corrió (2026-12-21 19:59 UTC, success, commit `d984720`, 1 artículo nuevo). Promover Wiki #166 (2026-12-21 16:08 UTC, success). Ventanas GDELT: 116. Último artículo descargado: 2026-12-21; días sin descargas nuevas: 1 (racha de 11 días cerrada). Último artículo realmente ingestado: descargado 2026-12-10. Páginas wiki: 76. Requiere intervención humana: revisar el artículo excluido, corregir `mark-ingested` y ampliar fuentes del fetcher.
 
@@ -644,7 +646,7 @@ last_updated: 2026-12-22 (sesión 248)
 | Pendientes de ingesta (genuinos, verificados) | 0 | 0 |
 | Páginas en wiki/ | 76 (21 topics, 5 entidades, 47 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
-| Ventanas GDELT completadas | 116 | 45+ (rango base agotado) |
+| Ventanas GDELT completadas | 116 (inflado: ventanas marcadas sin guardar artículos; 2015-01 → 2017-03 nunca completadas) | 45+ — NO es indicador fiable hasta corregir el fetcher |
 | Días sin artículos NUEVOS descargados | 1 (último: 2026-12-21) | máx 3 antes de diagnosticar |
 | Estado del job de fetch (GitHub Actions) | Operativo: run #208 (2026-12-21 19:59 UTC, success, 1 artículo nuevo) | corridas diarias exitosas + avance real de ventanas |
 
@@ -869,7 +871,11 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 
 ## Progreso del Backfill GDELT (2015 → hoy)
 
-> 80 ventanas GDELT completadas según `sources/processed.json` (`_gdelt_windows`), por
+> **Corrección 2026-12-22 (sesión 249)**: el conteo de ventanas NO mide cobertura. Los
+> resultados de GDELT se descartan al guardar (sin texto ni resumen) y la ventana se marca
+> completa igualmente. Las 9 ventanas 2015-01-01 → 2017-03-29 siguen fallando. Ver `log.md`.
+>
+> Nota histórica: 80 ventanas GDELT completadas según `sources/processed.json` (`_gdelt_windows`), por
 > encima del umbral de 45 que CLAUDE.md usa como señal de "rango base agotado". La
 > cobertura real de artículos, sin embargo, sigue concentrada en 2019-2026; años
 > 2015-2018 tienen cobertura escasa (solo los artículos semilla). Pendiente de una
@@ -932,6 +938,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-15 (sesión 231) | 0 | 0 | Solo-diagnóstico. Fetch #201 (2026-12-15 08:15 UTC, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 5 (umbral superado). |
 | 2026-12-16 (sesión 233) | 0 | 0 | Solo-diagnóstico. Cron de hoy aún no corre (último Fetch #201, 2026-12-15, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 6 (umbral superado). |
 | 2026-12-22 (sesión 248) | 0 | 0 | 1 artículo excluido por relevancia agro no verificable (cosecha de lluvia, 2019). Run #208 (2026-12-21, éxito, commit `d984720`, 1 artículo); ventanas GDELT 116; días sin descargas nuevas: 1. |
+| 2026-12-22 (sesión 249) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #208); ventanas GDELT 116; días sin descargas nuevas: 1. Causa raíz hallada: `_save()` descarta los artículos GDELT. |
 
 ---
 
