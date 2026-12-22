@@ -881,6 +881,7 @@
     "title": "Panamá y la cosecha de lluvia",
     "date": "2019-06-02",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-22T00:09:25.000699"
   }
 }

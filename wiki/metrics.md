@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-21 (sesión 247)
+last_updated: 2026-12-22 (sesión 248)
 ---
+
+> **Actualización 2026-12-22 (sesión 248, 00:08 UTC)**: Pendientes: 0 (75/75 procesados). Ingestados: 0. **1 artículo excluido** por relevancia agro no verificable ("Panamá y la cosecha de lluvia", La Prensa opinión, 2019-06-02; ver `log.md`): el contador `stats` lo suma como "ingestado", pero NO tiene página en el wiki. Artículos nuevos hoy (2026-12-22): 0 — sesión temprana, el Fetch Diario de hoy aún no corre. Fetch Diario #208 SÍ corrió (2026-12-21 19:59 UTC, success, commit `d984720`, 1 artículo nuevo). Promover Wiki #166 (2026-12-21 16:08 UTC, success). Ventanas GDELT: 116. Último artículo descargado: 2026-12-21; días sin descargas nuevas: 1 (racha de 11 días cerrada). Último artículo realmente ingestado: descargado 2026-12-10. Páginas wiki: 76. Requiere intervención humana: revisar el artículo excluido, corregir `mark-ingested` y ampliar fuentes del fetcher.
 
 > **Actualización 2026-12-21 (sesión 247, 16:08 UTC)**: Pendientes: 0 (74/74). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0. **Fetch Diario del 2026-12-21 aún no ha corrido** a las 16:08 UTC (último run listado vía API: #207, 2026-12-20 15:54 UTC, success, commit `20b19db` "0 artículos nuevos descargados"); retraso vs. horario habitual (~15:40 UTC), aún dentro del margen observado (hasta ~20:05 UTC el 2026-12-16). Promover Wiki #165 (2026-12-21 08:09 UTC, success). Ventanas GDELT: 116. Último artículo nuevo: 2026-12-10. Días sin artículos nuevos: 11 — **umbral de fallo superado**. Páginas wiki: 76. Requiere intervención humana: ampliar consultas GDELT/fuentes RSS del fetcher.
 
@@ -635,16 +637,16 @@ last_updated: 2026-12-21 (sesión 247)
 
 | Métrica | Valor | Meta |
 |---------|-------|------|
-| Artículos en sources/ (descargados) | 57 | ↑ continuo |
-| Artículos reales ingestados (wiki) | 30 | = total sin falsos positivos |
-| Falsos positivos acumulados (documentados) | 25 | **0 nuevos** desde el fix de `fetch_ddg_search` |
+| Artículos en sources/ (descargados) | 75 | ↑ continuo |
+| Artículos reales ingestados (wiki) | 47 (resúmenes en `summaries/`) | = total sin falsos positivos |
+| Falsos positivos acumulados (documentados) | 25, más 1 excluido por relevancia no verificable (2026-12-22) | **0 nuevos** ingestados |
 | Fuera de cobertura temporal (pre-2015) | 2 | — |
 | Pendientes de ingesta (genuinos, verificados) | 0 | 0 |
-| Páginas en wiki/ | 58 (20 topics, 5 entidades, 30 resúmenes, 3 overview) | ↑ continuo |
+| Páginas en wiki/ | 76 (21 topics, 5 entidades, 47 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
-| Ventanas GDELT completadas | 82 (sin cambio desde el run #124, 2026-09-27) | 45+ (rango base agotado — sin artículos nuevos en las últimas ventanas) |
-| Días sin artículos NUEVOS descargados | 23 (último con contenido nuevo: 2026-09-06) | máx 3 antes de diagnosticar |
-| Estado del job de fetch (GitHub Actions) | Estancado, posible fallo nuevo del disparador: 3/3 corridas exitosas desde la recuperación (run #122 2026-09-25, #123 2026-09-26, #124 2026-09-27 15:27-15:34 UTC), las 3 con 0 artículos nuevos. Sin corridas nuevas desde entonces (verificado vía `actions_list`, `total_count=124` sin cambio, a las ~16:15 UTC del 2026-09-28 — ya pasada la ventana habitual de retraso ~15:30-15:49 UTC; ver nota arriba) | corridas diarias exitosas + avance real de ventanas |
+| Ventanas GDELT completadas | 116 | 45+ (rango base agotado) |
+| Días sin artículos NUEVOS descargados | 1 (último: 2026-12-21) | máx 3 antes de diagnosticar |
+| Estado del job de fetch (GitHub Actions) | Operativo: run #208 (2026-12-21 19:59 UTC, success, 1 artículo nuevo) | corridas diarias exitosas + avance real de ventanas |
 
 ---
 
@@ -929,6 +931,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-14 (sesión 228) | 0 | 0 | Solo-diagnóstico. Fetch #200 (2026-12-14 02:16 UTC, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 4 (umbral superado). |
 | 2026-12-15 (sesión 231) | 0 | 0 | Solo-diagnóstico. Fetch #201 (2026-12-15 08:15 UTC, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 5 (umbral superado). |
 | 2026-12-16 (sesión 233) | 0 | 0 | Solo-diagnóstico. Cron de hoy aún no corre (último Fetch #201, 2026-12-15, éxito, sin commit, 0 artículos); ventanas GDELT 112; días sin nuevos: 6 (umbral superado). |
+| 2026-12-22 (sesión 248) | 0 | 0 | 1 artículo excluido por relevancia agro no verificable (cosecha de lluvia, 2019). Run #208 (2026-12-21, éxito, commit `d984720`, 1 artículo); ventanas GDELT 116; días sin descargas nuevas: 1. |
 
 ---
 

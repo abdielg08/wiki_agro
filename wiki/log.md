@@ -1722,3 +1722,11 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 
 ## [2026-12-21] routine | sesión 247 — diagnóstico
 - Pendientes 0 (74/74); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0. Fetch Diario del 2026-12-21 aún NO aparece en GitHub Actions a las 16:08 UTC (último #207, 2026-12-20 15:54 UTC, success, commit `20b19db` con 0 artículos; ventanas GDELT 115→116); retraso respecto al horario habitual, sin evidencia aún de fallo. Promover Wiki #165 success. GDELT 116 ventanas (≥45: rango agotado/sin resultados nuevos); RSS (IICA, La Prensa) sin artículos nuevos. Días sin artículos nuevos: 11 — **umbral de fallo superado**. Acción requerida (humana): ampliar consultas GDELT/fuentes RSS del fetcher.
+
+## 2026-12-22 00:09
+INGEST: 1 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-22] routine | sesión 248 — 1 artículo excluido + diagnóstico
+- **NO ingestado (tratado como falso positivo por relevancia no verificable)**: "Panamá y la cosecha de lluvia" (La Prensa, opinión, 2019-06-02, https://www.prensa.com/opinion/Panama-cosecha-lluvia_0_5317718199.html). Es de Panamá, pero el extracto disponible (`full_text: null`) solo habla de la captación de agua de lluvia como técnica antigua (Jordania, Israel), sin mencionar agricultura, ganadería, riego ni productores. No se pudo leer el texto completo: la red de la sesión bloquea prensa.com, y una búsqueda web tampoco lo devolvió. No cumple el criterio "100% sobre agro"; si el texto completo trata uso agrícola, correspondería a `topics/agua_riego.md`. Marcado como procesado en `processed.json` para no bloquear la cola. **Acción requerida (humana)**: leer el artículo y confirmar la exclusión o pedir su ingesta.
+- Bug detectado: `python wiki_agro.py mark-ingested <url>` falla con `AttributeError: 'list' object has no attribute 'get'` (`scripts/ingest.py:145`, recorre también la clave `_gdelt_windows`). Se usó `mark-all-ingested --limit 5` (era el único pendiente). No corregido en esta sesión.
+- Pendientes 0 (75/75 procesados). Artículos nuevos hoy: 0 — sesión temprana (00:08 UTC); el Fetch Diario del 2026-12-22 aún no corre. Fetch Diario #208 (2026-12-21 19:59 UTC, success) generó commit `d984720` con 1 artículo. Promover Wiki #166 success. GDELT 116 ventanas. Días sin descargas nuevas: 1.
