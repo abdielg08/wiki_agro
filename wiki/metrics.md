@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-22 (sesión 250)
+last_updated: 2026-12-23 (sesión 251)
 ---
+
+> **Actualización 2026-12-23 (sesión 251, 00:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — sesión temprana, el Fetch Diario de hoy aún no corre. Fetch Diario #209 SÍ corrió (2026-12-22 17:46 UTC, success, commit `e5b8d3b`, 0 artículos): RSS de IICA y La Prensa bloqueados (403/429), 9 ventanas GDELT 2015-01 → 2017-03 con error de red. Ventanas GDELT: 117 (la nueva, 2026-12-17 → 2026-12-21, devolvió 0 resultados). Días sin descargas nuevas: 2. Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (`scripts/fetch_news.py:533`, ver `log.md`, sesión 249). Requiere intervención humana.
 
 > **Actualización 2026-12-22 (sesión 250, 16:11 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no aparece en GitHub Actions (último: #208, 2026-12-21 19:59 UTC, 1 artículo); dentro del retraso ya observado (hasta ~20 UTC). Promover Wiki #168 (2026-12-22 08:09 UTC, success). Ventanas GDELT: 116. Días sin descargas nuevas: 1. Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (`scripts/fetch_news.py`, ver `log.md`, sesión 249): el backfill no avanzará hasta que se arregle.
 
