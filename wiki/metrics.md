@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-23 (sesión 252)
+last_updated: 2026-12-23 (sesión 253)
 ---
+
+> **Actualización 2026-12-23 (sesión 253, 16:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no aparece en GitHub Actions (último: #209, 2026-12-22 17:46 UTC, success, 0 artículos); dentro del retraso ya observado (hasta ~20 UTC). Promover Wiki #171 (2026-12-23 08:09 UTC, success). Ventanas GDELT: 117. Días sin descargas nuevas: 2. Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (`scripts/fetch_news.py:533`, ver `log.md`, sesión 249). Requiere intervención humana.
 
 > **Actualización 2026-12-23 (sesión 252, 08:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: #209, 2026-12-22 17:46 UTC, success, 0 artículos). Promover Wiki #170 (2026-12-23 00:09 UTC, success). Ventanas GDELT: 117. Días sin descargas nuevas: 2 (mañana se alcanza el umbral de fallo de 3 si el fetch de hoy no trae artículos). Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (`scripts/fetch_news.py:533`, ver `log.md`, sesión 249). Requiere intervención humana.
 
@@ -652,9 +654,9 @@ last_updated: 2026-12-23 (sesión 252)
 | Pendientes de ingesta (genuinos, verificados) | 0 | 0 |
 | Páginas en wiki/ | 76 (21 topics, 5 entidades, 47 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
-| Ventanas GDELT completadas | 116 (inflado: ventanas marcadas sin guardar artículos; 2015-01 → 2017-03 nunca completadas) | 45+ — NO es indicador fiable hasta corregir el fetcher |
-| Días sin artículos NUEVOS descargados | 1 (último: 2026-12-21) | máx 3 antes de diagnosticar |
-| Estado del job de fetch (GitHub Actions) | Operativo: run #208 (2026-12-21 19:59 UTC, success, 1 artículo nuevo) | corridas diarias exitosas + avance real de ventanas |
+| Ventanas GDELT completadas | 117 (inflado: ventanas marcadas sin guardar artículos; 2015-01 → 2017-03 nunca completadas) | 45+ — NO es indicador fiable hasta corregir el fetcher |
+| Días sin artículos NUEVOS descargados | 2 (último: 2026-12-21) | máx 3 antes de diagnosticar |
+| Estado del job de fetch (GitHub Actions) | Operativo: run #209 (2026-12-22 17:46 UTC, success, 0 artículos nuevos) | corridas diarias exitosas + avance real de ventanas |
 
 ---
 
