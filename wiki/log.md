@@ -1764,3 +1764,7 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 ## [2026-12-24] routine | sesión 255 — diagnóstico
 - Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — a las 08:08 UTC el Fetch Diario de hoy aún no corre (último #210, 2026-12-23 17:40 UTC, success, sin commit, 0 artículos). Días sin descargas nuevas: 3 — **umbral de fallo alcanzado**. GDELT 117 ventanas.
 - Verificado de nuevo: `_save()` (`scripts/fetch_news.py`) sigue descartando artículos GDELT; 0 de 75 provienen de GDELT. **Acción requerida (humana)**: aplicar los tres arreglos propuestos en la sesión 249.
+
+## [2026-12-24] routine | sesión 256 — diagnóstico
+- Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — a las 16:08 UTC el Fetch Diario de hoy aún no aparece en GitHub Actions (último #210, 2026-12-23 17:40 UTC, success, sin commit, 0 artículos); retraso dentro de lo ya observado. Promover Wiki de las 08:09 UTC success. Días sin descargas nuevas: 3 — **umbral de fallo alcanzado**. GDELT 117 ventanas.
+- Verificado de nuevo: `_save()` (`scripts/fetch_news.py`) sigue descartando artículos GDELT; 0 de 75 provienen de GDELT. **Acción requerida (humana)**: aplicar los tres arreglos propuestos en la sesión 249.
