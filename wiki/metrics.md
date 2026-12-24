@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-23 (sesión 253)
+last_updated: 2026-12-24 (sesión 254)
 ---
+
+> **Actualización 2026-12-24 (sesión 254, 00:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — sesión temprana. Fetch Diario #210 (2026-12-23 17:40 UTC, success, sin commit, 0 artículos): RSS de IICA y La Prensa bloqueados (403/429), DDG sin resultados, consultas GDELT con bloqueo/error de red. Ventanas GDELT: 117. Días sin descargas nuevas: 3 (último: 2026-12-21) — **umbral de fallo alcanzado**. Sigue abierto el descarte de artículos GDELT en `_save()` (sesión 249). Requiere intervención humana.
 
 > **Actualización 2026-12-23 (sesión 253, 16:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no aparece en GitHub Actions (último: #209, 2026-12-22 17:46 UTC, success, 0 artículos); dentro del retraso ya observado (hasta ~20 UTC). Promover Wiki #171 (2026-12-23 08:09 UTC, success). Ventanas GDELT: 117. Días sin descargas nuevas: 2. Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (`scripts/fetch_news.py:533`, ver `log.md`, sesión 249). Requiere intervención humana.
 
@@ -655,8 +657,8 @@ last_updated: 2026-12-23 (sesión 253)
 | Páginas en wiki/ | 76 (21 topics, 5 entidades, 47 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
 | Ventanas GDELT completadas | 117 (inflado: ventanas marcadas sin guardar artículos; 2015-01 → 2017-03 nunca completadas) | 45+ — NO es indicador fiable hasta corregir el fetcher |
-| Días sin artículos NUEVOS descargados | 2 (último: 2026-12-21) | máx 3 antes de diagnosticar |
-| Estado del job de fetch (GitHub Actions) | Operativo: run #209 (2026-12-22 17:46 UTC, success, 0 artículos nuevos) | corridas diarias exitosas + avance real de ventanas |
+| Días sin artículos NUEVOS descargados | 3 (último: 2026-12-21) — umbral alcanzado | máx 3 antes de diagnosticar |
+| Estado del job de fetch (GitHub Actions) | Corre, pero sin traer artículos: run #210 (2026-12-23 17:40 UTC, success, sin commit; fuentes bloqueadas) | corridas diarias exitosas + avance real de ventanas |
 
 ---
 
@@ -948,6 +950,8 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-22 (sesión 248) | 0 | 0 | 1 artículo excluido por relevancia agro no verificable (cosecha de lluvia, 2019). Run #208 (2026-12-21, éxito, commit `d984720`, 1 artículo); ventanas GDELT 116; días sin descargas nuevas: 1. |
 | 2026-12-22 (sesión 249) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #208); ventanas GDELT 116; días sin descargas nuevas: 1. Causa raíz hallada: `_save()` descarta los artículos GDELT. |
 | 2026-12-22 (sesión 250) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #208); ventanas GDELT 116; días sin descargas nuevas: 1. Bug de `_save()` sigue abierto. |
+
+| 2026-12-24 (sesión 254) | 0 | 0 | Solo-diagnóstico. Fetch #210 (2026-12-23, éxito, sin commit, fuentes bloqueadas); ventanas GDELT 117; días sin descargas nuevas: 3 (umbral alcanzado). |
 
 ---
 
