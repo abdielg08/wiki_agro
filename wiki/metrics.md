@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-24 (sesión 255)
+last_updated: 2026-12-24 (sesión 256)
 ---
+
+> **Actualización 2026-12-24 (sesión 256, 16:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no aparece en GitHub Actions (último: #210, 2026-12-23 17:40 UTC, success, sin commit, 0 artículos); dentro del retraso ya observado (hasta ~20 UTC). Promover Wiki del 2026-12-24 08:09 UTC: success. Ventanas GDELT: 117. Días sin descargas nuevas: 3 (último: 2026-12-21) — **umbral de fallo alcanzado**. Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (ver `log.md`, sesión 249). Requiere intervención humana.
 
 > **Actualización 2026-12-24 (sesión 255, 08:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: #210, 2026-12-23 17:40 UTC, success, sin commit, 0 artículos). Promover Wiki del 2026-12-24 00:08 UTC: success. Ventanas GDELT: 117. Días sin descargas nuevas: 3 (último: 2026-12-21) — **umbral de fallo alcanzado**. Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (ver `log.md`, sesión 249). Requiere intervención humana.
 
@@ -955,6 +957,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 
 | 2026-12-24 (sesión 254) | 0 | 0 | Solo-diagnóstico. Fetch #210 (2026-12-23, éxito, sin commit, fuentes bloqueadas); ventanas GDELT 117; días sin descargas nuevas: 3 (umbral alcanzado). |
 | 2026-12-24 (sesión 255) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #210); ventanas GDELT 117; días sin descargas nuevas: 3. Bug de `_save()` sigue abierto. |
+| 2026-12-24 (sesión 256) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre a las 16:08 UTC (último #210); ventanas GDELT 117; días sin descargas nuevas: 3. Bug de `_save()` sigue abierto. |
 
 ---
 
