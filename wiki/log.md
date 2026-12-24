@@ -1760,3 +1760,7 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 (sesión a las 00:08 UTC). Días sin descargas nuevas: 3 — **umbral de fallo alcanzado**. GDELT 117 ventanas.
 - El fetch sí corrió: #210 (2026-12-23 17:40 UTC, success, sin commit, 0 artículos). En su log: RSS de IICA y La Prensa bloqueados (403/429), DDG "No results found", consultas GDELT bloqueadas o con error de red.
 - Sigue abierto el descarte de artículos GDELT en `_save()` (sesión 249). **Acción requerida (humana)**: aplicar los tres arreglos propuestos allí.
+
+## [2026-12-24] routine | sesión 255 — diagnóstico
+- Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — a las 08:08 UTC el Fetch Diario de hoy aún no corre (último #210, 2026-12-23 17:40 UTC, success, sin commit, 0 artículos). Días sin descargas nuevas: 3 — **umbral de fallo alcanzado**. GDELT 117 ventanas.
+- Verificado de nuevo: `_save()` (`scripts/fetch_news.py`) sigue descartando artículos GDELT; 0 de 75 provienen de GDELT. **Acción requerida (humana)**: aplicar los tres arreglos propuestos en la sesión 249.
