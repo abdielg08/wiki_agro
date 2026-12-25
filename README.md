@@ -16,17 +16,19 @@ CLAUDE.md         ← Schema: instrucciones para el LLM
 ```bash
 pip install -r requirements.txt
 cp .env.example .env
-# Editar .env y agregar ANTHROPIC_API_KEY
+# Editar .env y agregar ANTHROPIC_API_KEY (solo la usa `query`)
 ```
 
 ## Uso
 
 ```bash
-# 1. Descargar artículos (RSS recientes + GDELT histórico 2015-2025)
+# 1. Descargar artículos (RSS recientes + GDELT desde 2017)
 python wiki_agro.py fetch --mode all --limit 100
 
-# 2. Ingestar artículos → actualizar wiki con Claude
-python wiki_agro.py ingest --limit 20
+# 2. Preparar un lote (pending_ingest.md) para que Claude Code actualice el wiki
+python wiki_agro.py ingest --limit 5
+#    ...y, una vez procesado, marcarlo
+python wiki_agro.py mark-all-ingested
 
 # 3. Consultar el wiki
 python wiki_agro.py query "¿Cuáles son los principales retos del arroz en Panamá?"
@@ -43,7 +45,7 @@ python wiki_agro.py stats
 | Tipo | Fuente | Cobertura |
 |------|--------|-----------|
 | RSS | La Prensa, TVN, Panamá América, La Estrella | Reciente |
-| API | GDELT Project (gratis, sin clave) | 2015–2025 |
+| API | GDELT Project (gratis, sin clave) | 2017–hoy |
 | Oficial | MIDA, IDIAP, BDA | Scraping manual |
 
 ## Estructura del Wiki

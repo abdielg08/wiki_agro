@@ -3,10 +3,11 @@ Fetch agro news from Panama from multiple sources:
   1. RSS feeds (recent articles — all configured sources)
   2. DuckDuckGo web search (targeted per domain, no API key)
   3. World Bank API (free, no key)
-  4. GDELT API (historical 2015–2025, free, no key) — for initial crawl
+  4. GDELT API (historical 2017–today, free, no key) — for initial crawl
 """
 
 import json
+import re
 import sys
 import time
 from datetime import datetime, timedelta
@@ -81,7 +82,7 @@ def _is_panama_related(title: str, url: str = "") -> bool:
     return any(term in text for term in _PANAMA_TERMS)
 
 
-def _get(url: str, timeout: int = 20, retries: int = 2, **kwargs) -> requests.Response | None:
+def _get(url: str, timeout: int = 20, retries: int = 2, backoff: float = 3, **kwargs) -> requests.Response | None:
     for attempt in range(retries + 1):
         try:
             resp = requests.get(url, headers=HEADERS, timeout=timeout, **kwargs)
@@ -90,7 +91,7 @@ def _get(url: str, timeout: int = 20, retries: int = 2, **kwargs) -> requests.Re
         except requests.HTTPError as e:
             if e.response is not None and e.response.status_code in (403, 429):
                 if attempt < retries:
-                    time.sleep(3 * (attempt + 1))
+                    time.sleep(backoff * (attempt + 1))
                     continue
                 console.print(f"  [yellow]GET blocked (403/429): {url[:60]}[/yellow]")
                 return None
@@ -102,10 +103,10 @@ def _get(url: str, timeout: int = 20, retries: int = 2, **kwargs) -> requests.Re
     return None
 
 
-def extract_full_text(url: str) -> str | None:
+def extract_full_text(url: str, retries: int = 2) -> str | None:
     """Extract main article text from a URL using trafilatura."""
     try:
-        resp = _get(url)
+        resp = _get(url, retries=retries)
         if resp is None:
             return None
         return trafilatura.extract(
@@ -129,7 +130,8 @@ def is_agro_relevant(title: str, text: str = "", config: dict = None) -> bool:
         + config.get("search_terms", {}).get("secondary", [])
     )
     combined = (title + " " + (text or "")).lower()
-    return any(t.lower() in combined for t in terms)
+    # Desde inicio de palabra: "MIDA" no debe coincidir con "comida"
+    return any(re.search(rf"(?<!\w){re.escape(t.lower())}", combined) for t in terms)
 
 
 # ─── 1. RSS FETCHER ──────────────────────────────────────────────────────────
@@ -366,6 +368,12 @@ def fetch_world_bank(source: dict, config: dict) -> Iterator[dict]:
 # ─── 4. GDELT (historical crawl) ─────────────────────────────────────────────
 
 GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
+GDELT_COUNTRY = "PM"  # FIPS 10-4, no ISO
+GDELT_MAX_RECORDS = 250
+GDELT_DELAY = 6  # segundos entre consultas; con menos responde 429
+GDELT_EARLIEST = datetime(2017, 1, 1)  # todas las ventanas anteriores fallan
+# "_gdelt_windows" (sin v2) lista ventanas consultadas con el país equivocado
+GDELT_WINDOWS_KEY = "_gdelt_windows_v2"
 
 
 def _gdelt_query_string(terms: list[str]) -> str:
@@ -374,48 +382,58 @@ def _gdelt_query_string(terms: list[str]) -> str:
     return f"({terms_part}) (Panama OR Panamá OR panameño OR panameña OR Chiriquí OR Veraguas OR Azuero)"
 
 
-def fetch_gdelt_batch(query: str, start_date: str, end_date: str, max_records: int = 250) -> list[dict] | None:
-    """
-    Fetch one GDELT window.
-    Returns list of articles on success (may be empty), None on network/HTTP error.
-    Only call mark-complete when result is not None.
-    """
+def _gdelt_request(query: str, start: datetime, end: datetime) -> list[dict] | None:
+    """One raw GDELT call. Returns its items, or None if the request failed."""
     params = {
-        "query": f"{query} sourcecountry:PA",
+        # sourcecountry/sourcelang son operadores de la consulta, no parámetros
+        # de la URL. El país va en código FIPS: Panamá es PM (PA es Paraguay).
+        "query": f"{query} sourcecountry:{GDELT_COUNTRY} sourcelang:spanish",
         "mode": "artlist",
-        "maxrecords": max_records,
+        "maxrecords": GDELT_MAX_RECORDS,
         "format": "json",
-        "sourcelang": "spa",
-        "startdatetime": start_date.replace("-", "") + "000000",
-        "enddatetime": end_date.replace("-", "") + "235959",
+        "startdatetime": start.strftime("%Y%m%d") + "000000",
+        "enddatetime": end.strftime("%Y%m%d") + "235959",
         "sort": "DateDesc",
     }
-    resp = _get(GDELT_URL, params=params, timeout=30)
+    resp = _get(GDELT_URL, params=params, timeout=30, backoff=GDELT_DELAY)
+    time.sleep(GDELT_DELAY)
     if resp is None:
-        return None  # network error — do NOT mark window as complete
-    try:
-        data = resp.json()
-    except Exception:
         return None
+    try:
+        return resp.json().get("articles", [])
+    except ValueError:
+        # GDELT informa los errores de consulta como texto plano con HTTP 200
+        console.print(f"    [red]GDELT rechazó la consulta: {resp.text.strip()[:160]}[/red]")
+        return None
+
+
+def fetch_gdelt_batch(query: str, start: datetime, end: datetime) -> list[dict] | None:
+    """
+    Fetch every article in a date range, splitting it when GDELT truncates.
+    Returns None if any part failed, so the window is not marked complete.
+    """
+    items = _gdelt_request(query, start, end)
+    if items is None:
+        return None
+    if len(items) >= GDELT_MAX_RECORDS and end > start:
+        middle = start + timedelta(days=(end - start).days // 2)
+        newer = fetch_gdelt_batch(query, middle + timedelta(days=1), end)
+        if newer is None:
+            return None
+        older = fetch_gdelt_batch(query, start, middle)
+        return None if older is None else newer + older
+
     articles = []
-    for item in data.get("articles", []):
+    for item in items:
         url = item.get("url", "")
         title = item.get("title", "")
         if not url or not title:
             continue
-
-        # Reject URLs from known non-Panama domains
-        if _is_blocked_domain(url):
+        if _is_blocked_domain(url) or not _is_panama_related(title, url):
             continue
-
-        # Require at least one Panama term in title or URL
-        if not _is_panama_related(title, url):
-            continue
-
-        date_raw = item.get("seendate", "")
         try:
-            date = datetime.strptime(date_raw[:8], "%Y%m%d").strftime("%Y-%m-%d")
-        except Exception:
+            date = datetime.strptime(item.get("seendate", "")[:8], "%Y%m%d").strftime("%Y-%m-%d")
+        except ValueError:
             date = ""
         articles.append({
             "url": url,
@@ -432,65 +450,73 @@ def fetch_gdelt_batch(query: str, start_date: str, end_date: str, max_records: i
     return articles
 
 
+def iter_gdelt_windows(
+    query: str, start: datetime, end: datetime, completed: set[str],
+    max_seconds: float = 0,
+) -> Iterator[dict]:
+    """
+    Yield articles over 90-day windows, newest first, adding finished ones to
+    `completed`.
+
+    The last window, still open, is never marked complete: it is queried again
+    on every run until its 90 days have passed. A window is only marked after
+    its articles were consumed, so stopping early (limit) retries it.
+    """
+    deadline = time.monotonic() + max_seconds if max_seconds else None
+    current = max(start, GDELT_EARLIEST)
+    end = min(end, datetime.utcnow() - timedelta(days=1))
+    windows = []
+    while current <= end:
+        windows.append(current)
+        current += timedelta(days=91)
+    for current in reversed(windows):
+        full_end = current + timedelta(days=90)
+        window_end = min(full_end, end)
+        key = f"{current:%Y%m%d}_{full_end:%Y%m%d}"
+        if key not in completed:
+            console.print(f"  GDELT [cyan]{current:%Y-%m-%d}[/cyan] → [cyan]{window_end:%Y-%m-%d}[/cyan]")
+            batch = fetch_gdelt_batch(query, current, window_end)
+            if batch is None:
+                console.print("    [yellow]→ falló, se reintentará en próxima ejecución[/yellow]")
+            else:
+                console.print(f"    → {len(batch)} artículos")
+                for article in batch:
+                    if deadline and time.monotonic() > deadline:
+                        console.print("  [yellow]GDELT: tiempo agotado, continúa en la próxima ejecución[/yellow]")
+                        return
+                    yield article
+                if window_end == full_end:
+                    completed.add(key)
+        if deadline and time.monotonic() > deadline:
+            console.print("  [yellow]GDELT: tiempo agotado, continúa en la próxima ejecución[/yellow]")
+            return
+
+
 def fetch_gdelt_historical(config: dict, processed: dict) -> Iterator[dict]:
-    """
-    Iterate GDELT over quarterly windows (2015–today).
-    Skips windows already marked complete in processed["_gdelt_windows"].
-    Never queries future dates — GDELT only indexes published articles.
-    """
+    """Iterate GDELT over the configured range, resuming from earlier runs."""
     cfg = config.get("gdelt", {})
     terms = config.get("search_terms", {}).get("primary", [])
-    query = _gdelt_query_string(terms)
-
-    completed_windows: set[str] = set(processed.get("_gdelt_windows", []))
-
-    start = datetime.strptime(cfg.get("date_range", {}).get("start", "2015-01-01"), "%Y-%m-%d")
-    # Never query beyond yesterday — GDELT doesn't have future articles
-    config_end = datetime.strptime(cfg.get("date_range", {}).get("end", "2025-12-31"), "%Y-%m-%d")
-    end = min(config_end, datetime.utcnow() - timedelta(days=1))
-
-    current = start
-    while current < end:
-        next_q = min(current + timedelta(days=90), end)
-        window_key = f"{current.strftime('%Y%m%d')}_{next_q.strftime('%Y%m%d')}"
-
-        if window_key in completed_windows:
-            console.print(f"  [dim]GDELT skip (ya descargado): {window_key}[/dim]")
-            current = next_q + timedelta(days=1)
-            continue
-
-        console.print(
-            f"  GDELT [cyan]{current.strftime('%Y-%m-%d')}[/cyan]"
-            f" → [cyan]{next_q.strftime('%Y-%m-%d')}[/cyan]"
+    dates = cfg.get("date_range", {})
+    completed = set(processed.get(GDELT_WINDOWS_KEY, []))
+    try:
+        yield from iter_gdelt_windows(
+            _gdelt_query_string(terms),
+            datetime.strptime(dates.get("start", "2017-01-01"), "%Y-%m-%d"),
+            datetime.strptime(dates.get("end", "2027-12-31"), "%Y-%m-%d"),
+            completed,
+            max_seconds=cfg.get("max_minutes", 0) * 60,
         )
-        batch = fetch_gdelt_batch(query, current.strftime("%Y-%m-%d"), next_q.strftime("%Y-%m-%d"))
-
-        if batch is None:
-            # Network error — skip window WITHOUT marking complete so it's retried next run
-            console.print(f"    [yellow]→ error de red, se reintentará en próxima ejecución[/yellow]")
-            current = next_q + timedelta(days=1)
-            time.sleep(REQUEST_DELAY * 3)  # longer pause after error before next window
-            continue
-
-        console.print(f"    → {len(batch)} artículos")
-        for article in batch:
-            yield article
-
-        # Mark window as complete only on successful HTTP response (even if 0 results)
-        completed_windows.add(window_key)
-        processed["_gdelt_windows"] = list(completed_windows)
-
-        current = next_q + timedelta(days=1)
-        time.sleep(REQUEST_DELAY * 2)  # polite pause between GDELT windows
+    finally:
+        processed[GDELT_WINDOWS_KEY] = sorted(completed)
 
 
 # ─── FULL TEXT ENRICHMENT ────────────────────────────────────────────────────
 
-def enrich_with_fulltext(article: dict) -> dict:
+def enrich_with_fulltext(article: dict, retries: int = 2) -> dict:
     """Download full text for an article that doesn't have it yet."""
     if article.get("full_text"):
         return article
-    article["full_text"] = extract_full_text(article["url"])
+    article["full_text"] = extract_full_text(article["url"], retries=retries)
     time.sleep(REQUEST_DELAY)
     return article
 
@@ -510,7 +536,7 @@ def run_fetch(
       'daily'    — RSS feeds + DDG web searches (fast, for scheduled runs)
       'rss'      — RSS feeds only
       'web'      — DuckDuckGo searches only
-      'gdelt'    — GDELT historical crawl (2015–2025, for initial setup)
+      'gdelt'    — GDELT historical crawl (2017–today)
       'worldbank'— World Bank API
       'all'      — everything
 
@@ -529,8 +555,20 @@ def run_fetch(
             return False
         if extract_text and not art.get("full_text"):
             art = enrich_with_fulltext(art)
-        # Need at least title + (text or summary)
-        if not art.get("full_text") and not art.get("summary_raw"):
+        if art.get("gdelt"):
+            # GDELT solo da el título: hay que buscar el texto aunque se use
+            # --no-text. Muchos medios bloquean la descarga desde la nube, y
+            # entonces se guarda el título solo, marcado como tal.
+            rejected = processed.setdefault("_gdelt_rejected", [])
+            if url in rejected:
+                return False
+            if not art.get("full_text"):
+                art = enrich_with_fulltext(art, retries=0)
+            if not is_agro_relevant(art["title"], (art.get("full_text") or "")[:1000], config):
+                rejected.append(url)  # no volver a descargarlo mañana
+                return False
+            art["title_only"] = not art.get("full_text")
+        elif not art.get("full_text") and not art.get("summary_raw"):
             return False
         path = save_article(art)
         processed[url] = {
@@ -591,7 +629,7 @@ def run_fetch(
 
     # ── GDELT Historical ──────────────────────────────────────────────────
     if mode in ("gdelt", "all"):
-        console.print("\n[bold]── GDELT Histórico 2015–2025 ──[/bold]")
+        console.print("\n[bold]── GDELT Histórico ──[/bold]")
         for art in fetch_gdelt_historical(config, processed):
             _save(art)
             # Save progress every 50 GDELT articles (windows are marked in processed)

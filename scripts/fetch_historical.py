@@ -2,7 +2,7 @@
 Fetcher histórico masivo — 15 años de noticias agropecuarias de Panamá (2010–2025)
 
 Estrategias por fuente:
-  1. GDELT DocSearch API  — indexa prensa mundial, gratis, 2011–2025
+  1. GDELT DocSearch API  — indexa prensa mundial, gratis, desde 2017
   2. Wayback Machine CDX  — archivo de internet, URLs históricas por dominio
   3. Sitemaps WordPress   — La Prensa, TVN, etc. (sitemap_index.xml)
   4. FAO Document Search  — documentos y noticias FAO con filtro de país
@@ -35,7 +35,10 @@ from core import (
     console, load_config, load_processed, save_processed,
     save_article, ROOT
 )
-from fetch_news import _get, HEADERS, REQUEST_DELAY, is_agro_relevant
+from fetch_news import (
+    _get, HEADERS, REQUEST_DELAY, is_agro_relevant,
+    _gdelt_query_string, enrich_with_fulltext, iter_gdelt_windows,
+)
 
 PROGRESS_FILE = ROOT / "sources" / "historical_progress.json"
 
@@ -59,79 +62,17 @@ def year_range(start_year: int, end_year: int) -> list[int]:
 
 # ─── 1. GDELT — hasta 250 artículos por ventana trimestral ──────────────────
 
-GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
-
-_AGRO_QUERY = (
-    "agropecuario OR agricultura OR ganaderia OR MIDA OR IDIAP OR cosecha "
-    "OR cultivo OR arroz OR maiz OR platano OR ganadero"
-)
-
-
-def fetch_gdelt_window(start: str, end: str, query: str = _AGRO_QUERY) -> list[dict] | None:
-    """Fetch one quarterly window from GDELT. Returns None on network error."""
-    params = {
-        "query": f"({query}) sourcecountry:PA",
-        "mode": "artlist",
-        "maxrecords": 250,
-        "format": "json",
-        "sourcelang": "spa",
-        "startdatetime": start.replace("-", "") + "000000",
-        "enddatetime": end.replace("-", "") + "235959",
-        "sort": "DateDesc",
-    }
-    resp = _get(GDELT_URL, params=params, timeout=30)
-    if resp is None:
-        return None
-    try:
-        data = resp.json()
-    except Exception:
-        return None
-    results = []
-    for item in data.get("articles", []):
-        url = item.get("url", "")
-        title = item.get("title", "")
-        if not url or not title:
-            continue
-        date_raw = item.get("seendate", "")
-        try:
-            date = datetime.strptime(date_raw[:8], "%Y%m%d").strftime("%Y-%m-%d")
-        except Exception:
-            date = ""
-        results.append({
-            "url": url, "title": title, "date": date,
-            "source": item.get("domain", "gdelt"),
-            "trust_level": 3, "language": "es", "country": "PA",
-            "summary_raw": "", "full_text": None, "method": "gdelt",
-        })
-    return results
-
-
-def fetch_gdelt_years(start_year: int, end_year: int, progress: dict, processed: dict) -> Iterator[dict]:
-    """Iterate GDELT quarterly windows for a year range, skipping completed ones."""
+def fetch_gdelt_years(start_year: int, end_year: int, progress: dict, config: dict) -> Iterator[dict]:
+    """Iterate GDELT windows for a year range, skipping completed ones."""
+    terms = config.get("search_terms", {}).get("primary", [])
     done = set(progress.get("gdelt_windows", []))
-    start = datetime(start_year, 1, 1)
-    end = datetime(end_year, 12, 31)
-    current = start
-    while current <= end:
-        next_q = min(current + timedelta(days=90), end)
-        key = f"{current.strftime('%Y%m%d')}_{next_q.strftime('%Y%m%d')}"
-        if key in done:
-            current = next_q + timedelta(days=1)
-            continue
-        console.print(f"  GDELT [cyan]{current.strftime('%Y-%m-%d')}[/cyan] → [cyan]{next_q.strftime('%Y-%m-%d')}[/cyan]")
-        batch = fetch_gdelt_window(current.strftime("%Y-%m-%d"), next_q.strftime("%Y-%m-%d"))
-        if batch is None:
-            console.print(f"    [yellow]→ error de red, se reintentará[/yellow]")
-        else:
-            console.print(f"    → {len(batch)} artículos")
-            for art in batch:
-                if art["url"] not in processed:
-                    yield art
-            done.add(key)
-            progress["gdelt_windows"] = list(done)
-            save_progress(progress)
-        current = next_q + timedelta(days=1)
-        time.sleep(REQUEST_DELAY)
+    try:
+        yield from iter_gdelt_windows(
+            _gdelt_query_string(terms), datetime(start_year, 1, 1), datetime(end_year, 12, 31), done
+        )
+    finally:
+        progress["gdelt_windows"] = sorted(done)
+        save_progress(progress)
 
 
 # ─── 2. WAYBACK MACHINE CDX API — archivo de internet por dominio ───────────
@@ -525,6 +466,11 @@ def run_historical_fetch(
         url = art.get("url", "")
         if not url or url in processed:
             return False
+        if not art.get("summary_raw") and not art.get("full_text"):
+            art = enrich_with_fulltext(art, retries=0)
+            if not is_agro_relevant(art["title"], (art.get("full_text") or "")[:1000], config):
+                return False
+            art["title_only"] = not art.get("full_text")
         path = save_article(art)
         processed[url] = {
             "saved_at": datetime.now().isoformat(),
@@ -546,7 +492,7 @@ def run_historical_fetch(
 
     if mode in ("gdelt", "all"):
         console.print(f"\n[bold]── GDELT {start_year}–{end_year} ──[/bold]")
-        for art in fetch_gdelt_years(start_year, end_year, progress, processed):
+        for art in fetch_gdelt_years(start_year, end_year, progress, config):
             _save(art)
             if _check_limit():
                 break

@@ -48,7 +48,7 @@ def cli():
               type=click.Choice(["daily", "rss", "web", "gdelt", "worldbank", "all"]),
               help=(
                   "daily=RSS+web (rutina diaria), rss=solo RSS, web=solo DDG, "
-                  "gdelt=crawl histórico 2015-2025, worldbank=Banco Mundial, all=todo"
+                  "gdelt=crawl histórico desde 2017, worldbank=Banco Mundial, all=todo"
               ))
 @click.option("--limit", default=0, type=int, help="Máximo de artículos a guardar (0=ilimitado)")
 @click.option("--no-text", is_flag=True, default=False, help="No descargar texto completo")
@@ -78,7 +78,7 @@ def fetch_historical(years, mode, domain, limit):
     """
     Crawl histórico masivo — 15 años de noticias agropecuarias de Panamá.
 
-    Fuentes: GDELT (2011+), Wayback Machine CDX, Sitemaps WordPress,
+    Fuentes: GDELT (2017+), Wayback Machine CDX, Sitemaps WordPress,
     FAO OpenKnowledge, World Bank Projects API.
 
     Ejemplos:
@@ -168,9 +168,9 @@ def mark_ingested(url_or_slug):
 
 @cli.command("mark-all-ingested")
 @click.option("--limit", default=0, type=int,
-              help="Número de artículos a marcar (0 = todos los pendientes)")
+              help="Número de artículos del lote a marcar (0 = todo el lote)")
 def mark_all_ingested(limit):
-    """Marcar artículos pendientes como ingestados (después de que Claude los procesó)."""
+    """Marcar como ingestado el lote que preparó el último `ingest`."""
     from ingest import mark_all_ingested as _mark_all
     count = _mark_all(limit=limit)
     console.print(f"[bold green]✓ {count} artículos marcados como ingestados[/bold green]")

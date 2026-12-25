@@ -51,7 +51,6 @@ jobs:
             --mode "${{ github.event.inputs.fetch_mode || 'all' }}" \
             --limit "${{ github.event.inputs.fetch_limit || '150' }}" \
             --no-text
-        continue-on-error: true
 
       - name: Estadísticas
         run: python wiki_agro.py stats
@@ -59,6 +58,7 @@ jobs:
 
       # Solo guarda sources/ — el wiki lo actualiza Claude en sesión Pro
       - name: Commit artículos nuevos
+        if: always()
         run: |
           git config user.name "wiki-agro-bot"
           git config user.email "wiki-agro-bot@users.noreply.github.com"
@@ -66,7 +66,12 @@ jobs:
           if ! git diff --staged --quiet; then
             ARTICLES=$(git diff --staged --name-only | grep "sources/articles" | wc -l)
             git commit -m "chore(sources): ${ARTICLES} artículos nuevos descargados [skip ci]"
-            git push
+            for i in 1 2 3; do
+              git push && exit 0
+              echo "main avanzó durante el fetch, reintento $i"
+              git pull --rebase
+            done
+            exit 1
           else
             echo "ℹ Sin artículos nuevos"
           fi

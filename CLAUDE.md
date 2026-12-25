@@ -10,7 +10,7 @@ siguiendo la metodología Karpathy.
 ## MÉTRICAS DEL SISTEMA (Definición de Éxito)
 
 ```
-Cobertura objetivo : 2015-02-19 → hoy (límite real de GDELT API v2)
+Cobertura objetivo : 2017-01-01 → hoy (GDELT no devuelve nada anterior)
 Tasa falsos positivos : 0% — innegociable
 Artículos ingestados / día : ~15 (3 routines × 5 artículos)
 Avance medible : al menos 1 artículo nuevo en wiki/ por día hábil
@@ -162,8 +162,13 @@ Leer `pending_ingest.md`. Para cada artículo:
 
 **Paso 3 — Marcar ingestados**:
 ```bash
-python wiki_agro.py mark-all-ingested --limit 5
+python wiki_agro.py mark-all-ingested
 ```
+Marca exactamente el lote que preparó el último `ingest`. Si algún artículo no se
+procesó, usar `mark-ingested <url>` con los que sí, en lugar de este comando.
+
+**Artículos con solo título** (`title_only`): el medio bloqueó la descarga. Intentar
+abrir la URL; si no se puede, registrar solo lo que dice el título, sin inferir más.
 
 **Paso 4 — Diagnóstico avanzado** (si Pendientes = 0):
 
@@ -172,9 +177,11 @@ Leer la sección `## Estado del Fetch` de `wiki/metrics.md`.
 Si `días_sin_nuevos >= 1`: el fetch automático (GitHub Actions) no está trayendo artículos.
 Esto es un problema que puede tener varias causas — revisar en este orden:
 1. ¿GitHub Actions corrió hoy? Revisar la fecha del último commit en `sources/`.
-2. ¿Hay ventanas GDELT nuevas disponibles? Contar `_gdelt_windows` en `sources/processed.json`.
-   - Si hay menos de 45 ventanas completadas: GDELT está siendo bloqueado o hay timeout.
-   - Si hay 45+ ventanas completadas: el rango de fechas está agotado (necesita expansión).
+2. ¿Hay ventanas GDELT nuevas disponibles? Contar `_gdelt_windows_v2` en `sources/processed.json`.
+   - Son ventanas de 90 días desde 2017 (unas 40 a finales de 2026), de la más reciente a la más antigua.
+   - Si el número no sube entre corridas y faltan ventanas: GDELT está bloqueado o hay timeout (ver el log).
+   - La ventana en curso nunca se marca completada: se consulta todos los días.
+   - `_gdelt_windows` (sin `v2`) es obsoleta: se consultó con el país equivocado. Ignorarla.
 3. ¿Las fuentes RSS devuelven artículos? IICA y La Prensa son las únicas activas.
 
 Documentar el diagnóstico en `wiki/log.md` con fecha y descripción del problema.
