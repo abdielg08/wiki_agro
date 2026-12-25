@@ -1778,3 +1778,8 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — a las 08:08 UTC el Fetch Diario de hoy aún no corre (último #211, 2026-12-24 17:29 UTC, success, 0 artículos). Promover Wiki de las 00:09 UTC success. Días sin descargas nuevas: 4 — **umbral de fallo superado**. GDELT 118 ventanas.
 - Verificado de nuevo: `_save()` (`scripts/fetch_news.py:533`) sigue descartando artículos GDELT; 0 de 75 provienen de GDELT. **Acción requerida (humana)**: aplicar los tres arreglos propuestos en la sesión 249.
 - Hay 107 PRs abiertos, en su mayoría borradores de la routine cuyo contenido ya llega a `main` vía Promover Wiki; conviene cerrarlos (no se cerró ninguno).
+
+## [2026-12-25] routine | sesión 259 — diagnóstico
+- Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — a las 16:09 UTC el Fetch Diario programado aún no corre en `main` (último #211, 2026-12-24 17:29 UTC, success, 0 artículos). Promover Wiki de las 08:09 UTC success. Días sin descargas nuevas: 4 — **umbral de fallo superado**. GDELT 118 ventanas.
+- **Novedad**: el PR #421 (borrador, rama `claude/fix-fetch-pipeline`) propone el arreglo del fetch. Según su descripción, GDELT se consultaba con `PA` (código FIPS de Paraguay; Panamá es `PM`) y `_save()` descartaba los artículos por no traer texto. La corrida manual de prueba #212 (16:05 UTC, sobre esa rama) seguía en curso al cerrar esta sesión; su resultado no se verificó aquí.
+- **Acción requerida (humana)**: revisar el resultado de #212 y, si trae artículos, mergear el PR #421. Los RSS de IICA y La Prensa (403/429) quedan fuera de ese arreglo.
