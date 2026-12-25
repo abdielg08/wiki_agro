@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-25 (sesión 258)
+last_updated: 2026-12-25 (sesión 259)
 ---
+
+> **Actualización 2026-12-25 (sesión 259, 16:09 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario programado de hoy aún no corre en `main` (último: #211, 2026-12-24 17:29 UTC, success, 0 artículos). Promover Wiki del 2026-12-25 08:09 UTC: success. Ventanas GDELT: 118. Días sin descargas nuevas: 4 (último: 2026-12-21) — **umbral de fallo superado**. Páginas wiki: 76. **Novedad**: el PR #421 (borrador, `claude/fix-fetch-pipeline`) propone el arreglo del fetch; su corrida de prueba #212 seguía en curso. Falta validarla y mergear.
 
 > **Actualización 2026-12-25 (sesión 258, 08:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: #211, 2026-12-24 17:29 UTC, success, 0 artículos). Promover Wiki del 2026-12-25 00:09 UTC: success. Ventanas GDELT: 118. Días sin descargas nuevas: 4 (último: 2026-12-21) — **umbral de fallo superado**. Páginas wiki: 76. PRs abiertos: 107 (el contenido ya se promueve a `main` sin ellos). **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (ver `log.md`, sesión 249). Requiere intervención humana.
 
@@ -964,6 +966,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-24 (sesión 256) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre a las 16:08 UTC (último #210); ventanas GDELT 117; días sin descargas nuevas: 3. Bug de `_save()` sigue abierto. |
 | 2026-12-25 (sesión 257) | 0 | 0 | Solo-diagnóstico. Fetch #211 (2026-12-24, éxito, commit `844d3ff`, 0 artículos); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Bug de `_save()` sigue abierto. |
 | 2026-12-25 (sesión 258) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #211); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Bug de `_save()` sigue abierto. |
+| 2026-12-25 (sesión 259) | 0 | 0 | Solo-diagnóstico. Fetch programado de hoy aún no corre (último #211); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Arreglo del fetch propuesto en PR #421, sin mergear. |
 
 ---
 
