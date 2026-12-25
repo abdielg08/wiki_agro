@@ -236,6 +236,8 @@ search_terms:
 # Configuración de GDELT (base de datos global de noticias, gratuita)
 # Usado principalmente para el crawl histórico inicial
 gdelt:
+  # En inglés: GDELT busca sobre la traducción al inglés de cada noticia
+  query_terms: [agriculture, agricultural, livestock, harvest, crops, farmers]
   max_minutes: 15  # por ejecución; lo que falte sigue en la próxima
   date_range:
     start: "2017-01-01"  # GDELT no devuelve nada anterior

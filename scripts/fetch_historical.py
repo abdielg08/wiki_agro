@@ -37,7 +37,7 @@ from core import (
 )
 from fetch_news import (
     _get, HEADERS, REQUEST_DELAY, is_agro_relevant,
-    _gdelt_query_string, enrich_with_fulltext, iter_gdelt_windows,
+    gdelt_query, complete_title_article, iter_gdelt_windows,
 )
 
 PROGRESS_FILE = ROOT / "sources" / "historical_progress.json"
@@ -64,11 +64,10 @@ def year_range(start_year: int, end_year: int) -> list[int]:
 
 def fetch_gdelt_years(start_year: int, end_year: int, progress: dict, config: dict) -> Iterator[dict]:
     """Iterate GDELT windows for a year range, skipping completed ones."""
-    terms = config.get("search_terms", {}).get("primary", [])
     done = set(progress.get("gdelt_windows", []))
     try:
         yield from iter_gdelt_windows(
-            _gdelt_query_string(terms), datetime(start_year, 1, 1), datetime(end_year, 12, 31), done
+            gdelt_query(config), datetime(start_year, 1, 1), datetime(end_year, 12, 31), done
         )
     finally:
         progress["gdelt_windows"] = sorted(done)
@@ -467,10 +466,8 @@ def run_historical_fetch(
         if not url or url in processed:
             return False
         if not art.get("summary_raw") and not art.get("full_text"):
-            art = enrich_with_fulltext(art, retries=0)
-            if not is_agro_relevant(art["title"], (art.get("full_text") or "")[:1000], config):
+            if not complete_title_article(art, config):
                 return False
-            art["title_only"] = not art.get("full_text")
         path = save_article(art)
         processed[url] = {
             "saved_at": datetime.now().isoformat(),

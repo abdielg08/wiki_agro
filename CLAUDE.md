@@ -181,7 +181,7 @@ Esto es un problema que puede tener varias causas — revisar en este orden:
    - Son ventanas de 90 días desde 2017 (unas 40 a finales de 2026), de la más reciente a la más antigua.
    - Si el número no sube entre corridas y faltan ventanas: GDELT está bloqueado o hay timeout (ver el log).
    - La ventana en curso nunca se marca completada: se consulta todos los días.
-   - `_gdelt_windows` (sin `v2`) es obsoleta: se consultó con el país equivocado. Ignorarla.
+   - `_gdelt_windows` (sin `v2`) es obsoleta: se consultó con el país y el idioma equivocados. Ignorarla.
 3. ¿Las fuentes RSS devuelven artículos? IICA y La Prensa son las únicas activas.
 
 Documentar el diagnóstico en `wiki/log.md` con fecha y descripción del problema.

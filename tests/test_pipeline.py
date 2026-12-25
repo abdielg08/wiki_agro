@@ -54,8 +54,10 @@ class PipelineTest(unittest.TestCase):
         resp = mock.Mock()
         resp.json.return_value = {"articles": []}
         with mock.patch("fetch_news._get", return_value=resp) as get:
-            fetch_news._gdelt_request("(arroz)", datetime(2024, 1, 1), datetime(2024, 1, 2))
-        self.assertIn("sourcecountry:PM sourcelang:spanish", get.call_args.kwargs["params"]["query"])
+            query = fetch_news.gdelt_query({"gdelt": {"query_terms": ["crops", "farm animals"]}})
+            fetch_news._gdelt_request(query, datetime(2024, 1, 1), datetime(2024, 1, 2))
+        self.assertEqual(get.call_args.kwargs["params"]["query"],
+                         '(crops OR "farm animals") sourcecountry:PM sourcelang:spanish')
 
     def test_gdelt_article_is_saved_and_ingestable_without_text(self):
         self.assertEqual(self.fetch([item(1)])[0], 1)
@@ -68,6 +70,11 @@ class PipelineTest(unittest.TestCase):
         with mock.patch("fetch_news.enrich_with_fulltext") as enrich:
             self.fetch(items)
         enrich.assert_not_called()
+
+    def test_foreign_news_in_panamanian_media_is_rejected(self):
+        foreign = {**item(1, "Cosecha récord de arroz en Vietnam"),
+                   "url": "https://www.panamaamerica.com.pa/economia/arroz-vietnam"}
+        self.assertEqual(self.fetch([foreign])[0], 0)
 
     def test_windows_newest_first_and_open_one_is_retried(self):
         _, first = self.fetch([])

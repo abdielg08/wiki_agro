@@ -98,6 +98,9 @@ def _get(url: str, timeout: int = 20, retries: int = 2, backoff: float = 3, **kw
             console.print(f"  [red]GET error {url[:60]}: {e}[/red]")
             return None
         except Exception as e:
+            if isinstance(e, (requests.ConnectionError, requests.Timeout)) and attempt < retries:
+                time.sleep(backoff * (attempt + 1))
+                continue
             console.print(f"  [red]GET error {url[:60]}: {e}[/red]")
             return None
     return None
@@ -376,10 +379,13 @@ GDELT_EARLIEST = datetime(2017, 1, 1)  # todas las ventanas anteriores fallan
 GDELT_WINDOWS_KEY = "_gdelt_windows_v2"
 
 
-def _gdelt_query_string(terms: list[str]) -> str:
-    terms_part = " OR ".join(f'"{t}"' if " " in t else t for t in terms)
-    # AND-require Panama mention to avoid false positives (e.g. "MIDA" matching Malaysia)
-    return f"({terms_part}) (Panama OR Panamá OR panameño OR panameña OR Chiriquí OR Veraguas OR Azuero)"
+def gdelt_query(config: dict) -> str:
+    """
+    Build the keyword query. GDELT indexa cada noticia traducida al inglés: las
+    palabras en español no coinciden con nada, ni siquiera "agricultura".
+    """
+    terms = config["gdelt"]["query_terms"]
+    return "(" + " OR ".join(f'"{t}"' if " " in t else t for t in terms) + ")"
 
 
 def _gdelt_request(query: str, start: datetime, end: datetime) -> list[dict] | None:
@@ -395,7 +401,7 @@ def _gdelt_request(query: str, start: datetime, end: datetime) -> list[dict] | N
         "enddatetime": end.strftime("%Y%m%d") + "235959",
         "sort": "DateDesc",
     }
-    resp = _get(GDELT_URL, params=params, timeout=30, backoff=GDELT_DELAY)
+    resp = _get(GDELT_URL, params=params, timeout=30, retries=5, backoff=GDELT_DELAY)
     time.sleep(GDELT_DELAY)
     if resp is None:
         return None
@@ -429,7 +435,7 @@ def fetch_gdelt_batch(query: str, start: datetime, end: datetime) -> list[dict] 
         title = item.get("title", "")
         if not url or not title:
             continue
-        if _is_blocked_domain(url) or not _is_panama_related(title, url):
+        if _is_blocked_domain(url):
             continue
         try:
             date = datetime.strptime(item.get("seendate", "")[:8], "%Y%m%d").strftime("%Y-%m-%d")
@@ -495,12 +501,11 @@ def iter_gdelt_windows(
 def fetch_gdelt_historical(config: dict, processed: dict) -> Iterator[dict]:
     """Iterate GDELT over the configured range, resuming from earlier runs."""
     cfg = config.get("gdelt", {})
-    terms = config.get("search_terms", {}).get("primary", [])
     dates = cfg.get("date_range", {})
     completed = set(processed.get(GDELT_WINDOWS_KEY, []))
     try:
         yield from iter_gdelt_windows(
-            _gdelt_query_string(terms),
+            gdelt_query(config),
             datetime.strptime(dates.get("start", "2017-01-01"), "%Y-%m-%d"),
             datetime.strptime(dates.get("end", "2027-12-31"), "%Y-%m-%d"),
             completed,
@@ -519,6 +524,22 @@ def enrich_with_fulltext(article: dict, retries: int = 2) -> dict:
     article["full_text"] = extract_full_text(article["url"], retries=retries)
     time.sleep(REQUEST_DELAY)
     return article
+
+
+def complete_title_article(article: dict, config: dict) -> bool:
+    """
+    Fill in an article known only by its title. Returns False if not relevant.
+
+    Muchos medios bloquean la descarga desde la nube: en ese caso el título solo
+    debe bastar para saber que es agro y de Panamá, y se marca `title_only`.
+    """
+    enrich_with_fulltext(article, retries=0)
+    title = article["title"]
+    lead = (article.get("full_text") or "")[:1000]
+    # Sin el dominio: panamaamerica.com.pa también publica noticias de otros países
+    path = article["url"].split("/", 3)[-1]
+    article["title_only"] = not article.get("full_text")
+    return is_agro_relevant(title, lead, config) and _is_panama_related(f"{title} {lead}", path)
 
 
 # ─── MAIN FETCH COMMAND ──────────────────────────────────────────────────────
@@ -556,18 +577,13 @@ def run_fetch(
         if extract_text and not art.get("full_text"):
             art = enrich_with_fulltext(art)
         if art.get("gdelt"):
-            # GDELT solo da el título: hay que buscar el texto aunque se use
-            # --no-text. Muchos medios bloquean la descarga desde la nube, y
-            # entonces se guarda el título solo, marcado como tal.
+            # Solo trae el título: hay que buscar el texto aunque se use --no-text
             rejected = processed.setdefault("_gdelt_rejected", [])
             if url in rejected:
                 return False
-            if not art.get("full_text"):
-                art = enrich_with_fulltext(art, retries=0)
-            if not is_agro_relevant(art["title"], (art.get("full_text") or "")[:1000], config):
+            if not complete_title_article(art, config):
                 rejected.append(url)  # no volver a descargarlo mañana
                 return False
-            art["title_only"] = not art.get("full_text")
         elif not art.get("full_text") and not art.get("summary_raw"):
             return False
         path = save_article(art)
