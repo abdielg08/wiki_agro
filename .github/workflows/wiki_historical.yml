@@ -64,12 +64,12 @@ jobs:
             --mode "${{ github.event.inputs.mode }}" \
             ${{ github.event.inputs.domain && format('--domain "{0}"', github.event.inputs.domain) || '' }} \
             --limit "${{ github.event.inputs.limit || '2000' }}"
-        continue-on-error: true
 
       - name: Estadísticas finales
         run: python wiki_agro.py stats
 
       - name: Commit artículos descargados
+        if: always()
         run: |
           git config user.name "wiki-agro-bot"
           git config user.email "wiki-agro-bot@users.noreply.github.com"
@@ -77,7 +77,12 @@ jobs:
           if ! git diff --staged --quiet; then
             ARTICLES=$(git diff --staged --name-only | grep "sources/articles" | wc -l)
             git commit -m "chore(sources): crawl histórico ${{ github.event.inputs.years }} (${{ github.event.inputs.mode }}) — ${ARTICLES} artículos [skip ci]"
-            git push
+            for i in 1 2 3; do
+              git push && exit 0
+              echo "main avanzó durante el fetch, reintento $i"
+              git pull --rebase
+            done
+            exit 1
           else
             echo "ℹ Sin artículos nuevos"
           fi

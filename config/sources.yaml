@@ -205,6 +205,9 @@ search_terms:
     - "cosecha"
     - "cultivo"
   secondary:
+    - "agropecuaria"
+    - "agrícola"
+    - "bananer"  # bananero, bananera
     - "arroz"
     - "maíz"
     - "plátano"
@@ -236,12 +239,11 @@ search_terms:
 # Configuración de GDELT (base de datos global de noticias, gratuita)
 # Usado principalmente para el crawl histórico inicial
 gdelt:
-  api_url: "https://api.gdeltproject.org/api/v2/doc/doc"
-  max_records: 250
-  language: "spa"
-  country_code: "PA"
+  # En inglés: GDELT busca sobre la traducción al inglés de cada noticia
+  query_terms: [agriculture, agricultural, livestock, harvest, crops, farmers]
+  max_minutes: 15  # por ejecución; lo que falte sigue en la próxima
   date_range:
-    start: "2015-01-01"
+    start: "2017-01-01"  # GDELT no devuelve nada anterior
     end: "2027-12-31"
 
 # Años de cobertura objetivo

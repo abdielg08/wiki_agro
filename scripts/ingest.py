@@ -28,6 +28,9 @@ from core import (
 )
 
 
+BATCH_FILE = ROOT / "pending_ingest.json"
+
+
 def find_pending(limit: int = 0, reprocess: bool = False) -> list[tuple[Path, dict]]:
     """Return list of (path, article) for articles not yet ingested."""
     processed = load_processed()
@@ -38,7 +41,9 @@ def find_pending(limit: int = 0, reprocess: bool = False) -> list[tuple[Path, di
         url = article.get("url", "")
         meta = articles.get(url, {})
         if not meta.get("ingested") or reprocess:
-            has_text = bool(article.get("full_text") or article.get("summary_raw"))
+            has_text = bool(
+                article.get("full_text") or article.get("summary_raw") or article.get("title_only")
+            )
             if has_text:
                 pending.append((path, article))
     if limit:
@@ -48,7 +53,10 @@ def find_pending(limit: int = 0, reprocess: bool = False) -> list[tuple[Path, di
 
 def format_article_for_claude(path: Path, article: dict, index: int, total: int) -> str:
     """Format one article as a markdown block for Claude to read."""
-    text = article.get("full_text") or article.get("summary_raw") or ""
+    text = article.get("full_text") or article.get("summary_raw") or (
+        "[Solo se conoce el título: el medio bloqueó la descarga del texto. "
+        "Intenta abrir la URL; si no puedes, registra únicamente lo que dice el título, sin inferir más.]"
+    )
     return (
         f"---\n"
         f"## Artículo {index}/{total}: {article.get('title', 'Sin título')}\n\n"
@@ -127,6 +135,11 @@ def run_prepare(
     # Save to a file so Claude Code can read it
     ingest_file = ROOT / "pending_ingest.md"
     ingest_file.write_text(full_prompt, encoding="utf-8")
+    # El lote se elige por prioridad: guardarlo para marcar justo esos artículos
+    BATCH_FILE.write_text(
+        json.dumps([article.get("url", "") for _, article in pending], ensure_ascii=False),
+        encoding="utf-8",
+    )
 
     console.print(Panel(
         f"[bold]{len(pending)} artículos listos para ingestar.[/bold]\n\n"
@@ -141,7 +154,7 @@ def run_prepare(
 def mark_ingested(url_or_slug: str) -> bool:
     """Mark an article as ingested in processed.json."""
     processed = load_processed()
-    for url, meta in processed.items():
+    for url, meta in article_entries(processed).items():
         if url == url_or_slug or url_or_slug in meta.get("path", ""):
             meta["ingested"] = True
             meta["ingested_at"] = datetime.now().isoformat()
@@ -153,18 +166,32 @@ def mark_ingested(url_or_slug: str) -> bool:
 
 
 def mark_all_ingested(limit: int = 0) -> int:
-    """Mark the first `limit` pending articles as ingested (after Claude processed them)."""
+    """Mark the batch prepared by the last `ingest` as ingested."""
+    if not BATCH_FILE.exists():
+        console.print("[yellow]No hay lote preparado: ejecuta primero `ingest`.[/yellow]")
+        return 0
+    batch = json.loads(BATCH_FILE.read_text(encoding="utf-8"))
+    if limit:
+        batch = batch[:limit]
+    pending = {article.get("url", ""): (path, article) for path, article in find_pending()}
     processed = load_processed()
-    articles = article_entries(processed)
-    pending = find_pending(limit=limit)
     count = 0
-    for _, article in pending:
-        url = article.get("url", "")
-        if url in articles:
-            processed[url]["ingested"] = True
-            processed[url]["ingested_at"] = datetime.now().isoformat()
-            count += 1
+    for url in batch:
+        if url not in pending:
+            continue
+        path, article = pending[url]
+        # Puede faltar la entrada si otra rama sobrescribió processed.json
+        meta = processed.setdefault(url, {
+            "path": str(path.relative_to(ROOT)),
+            "title": article.get("title", ""),
+            "date": article.get("date", ""),
+            "source": article.get("source", ""),
+        })
+        meta["ingested"] = True
+        meta["ingested_at"] = datetime.now().isoformat()
+        count += 1
     save_processed(processed)
+    BATCH_FILE.unlink()
     append_log(
         f"INGEST: {count} artículos marcados como ingestados por sesión Claude Code"
     )
