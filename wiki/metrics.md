@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-25 (sesión 257)
+last_updated: 2026-12-25 (sesión 258)
 ---
+
+> **Actualización 2026-12-25 (sesión 258, 08:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: #211, 2026-12-24 17:29 UTC, success, 0 artículos). Promover Wiki del 2026-12-25 00:09 UTC: success. Ventanas GDELT: 118. Días sin descargas nuevas: 4 (último: 2026-12-21) — **umbral de fallo superado**. Páginas wiki: 76. PRs abiertos: 107 (el contenido ya se promueve a `main` sin ellos). **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (ver `log.md`, sesión 249). Requiere intervención humana.
 
 > **Actualización 2026-12-25 (sesión 257, 00:08 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — sesión temprana, el Fetch Diario de hoy aún no corre. Fetch Diario #211 SÍ corrió (2026-12-24 17:29 UTC, success, commit `844d3ff`, 0 artículos): RSS de IICA y La Prensa bloqueados (403/429), DDG sin artículos nuevos, 9 ventanas GDELT 2015-01 → 2017-03 fallidas otra vez. Ventanas GDELT: 118 (la nueva, 2026-12-17 → 2026-12-23, devolvió 0 resultados). Días sin descargas nuevas: 4 (último: 2026-12-21) — **umbral de fallo superado**. Páginas wiki: 76. **Sigue sin corregirse** el descarte de artículos GDELT en `_save()` (ver `log.md`, sesión 249). Requiere intervención humana.
 
@@ -961,6 +963,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-24 (sesión 255) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #210); ventanas GDELT 117; días sin descargas nuevas: 3. Bug de `_save()` sigue abierto. |
 | 2026-12-24 (sesión 256) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre a las 16:08 UTC (último #210); ventanas GDELT 117; días sin descargas nuevas: 3. Bug de `_save()` sigue abierto. |
 | 2026-12-25 (sesión 257) | 0 | 0 | Solo-diagnóstico. Fetch #211 (2026-12-24, éxito, commit `844d3ff`, 0 artículos); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Bug de `_save()` sigue abierto. |
+| 2026-12-25 (sesión 258) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #211); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Bug de `_save()` sigue abierto. |
 
 ---
 

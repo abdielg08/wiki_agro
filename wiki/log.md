@@ -1773,3 +1773,8 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 (sesión a las 00:08 UTC; el Fetch Diario de hoy aún no corre). Días sin descargas nuevas: 4 — **umbral de fallo superado**. GDELT 118 ventanas.
 - El fetch de ayer sí corrió: #211 (2026-12-24 17:29 UTC, success, commit `844d3ff`, 0 artículos). En su log: RSS de IICA y La Prensa bloqueados (403/429); DDG sin artículos nuevos; las 9 ventanas GDELT 2015-01-01 → 2017-03-29 fallaron otra vez (error de red, 3 con 403/429); la ventana nueva (2026-12-17 → 2026-12-23) devolvió 0 resultados.
 - Verificado de nuevo: `_save()` (`scripts/fetch_news.py:533`) sigue descartando artículos GDELT; 0 de 75 provienen de GDELT. **Acción requerida (humana)**: aplicar los tres arreglos propuestos en la sesión 249.
+
+## [2026-12-25] routine | sesión 258 — diagnóstico
+- Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — a las 08:08 UTC el Fetch Diario de hoy aún no corre (último #211, 2026-12-24 17:29 UTC, success, 0 artículos). Promover Wiki de las 00:09 UTC success. Días sin descargas nuevas: 4 — **umbral de fallo superado**. GDELT 118 ventanas.
+- Verificado de nuevo: `_save()` (`scripts/fetch_news.py:533`) sigue descartando artículos GDELT; 0 de 75 provienen de GDELT. **Acción requerida (humana)**: aplicar los tres arreglos propuestos en la sesión 249.
+- Hay 107 PRs abiertos, en su mayoría borradores de la routine cuyo contenido ya llega a `main` vía Promover Wiki; conviene cerrarlos (no se cerró ninguno).
