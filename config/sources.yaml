@@ -205,6 +205,9 @@ search_terms:
     - "cosecha"
     - "cultivo"
   secondary:
+    - "agropecuaria"
+    - "agrícola"
+    - "bananer"  # bananero, bananera
     - "arroz"
     - "maíz"
     - "plátano"

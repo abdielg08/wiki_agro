@@ -76,6 +76,10 @@ class PipelineTest(unittest.TestCase):
                    "url": "https://www.panamaamerica.com.pa/economia/arroz-vietnam"}
         self.assertEqual(self.fetch([foreign])[0], 0)
 
+    def test_passing_agro_mention_is_rejected(self):
+        items = [item(1, "Gremios de Panamá cuestionan reformas electorales")]
+        self.assertEqual(self.fetch(items, text="Industria, agricultura y comercio.")[0], 0)
+
     def test_windows_newest_first_and_open_one_is_retried(self):
         _, first = self.fetch([])
         self.assertGreater(first[0][0], first[-1][0])

@@ -124,17 +124,21 @@ def extract_full_text(url: str, retries: int = 2) -> str | None:
         return None
 
 
-def is_agro_relevant(title: str, text: str = "", config: dict = None) -> bool:
-    """Return True if the content is relevant to Panama's agro sector."""
+def agro_mentions(text: str, config: dict = None) -> int:
+    """Count mentions of the configured agro terms."""
     if config is None:
         config = load_config()
     terms = (
         config.get("search_terms", {}).get("primary", [])
         + config.get("search_terms", {}).get("secondary", [])
     )
-    combined = (title + " " + (text or "")).lower()
     # Desde inicio de palabra: "MIDA" no debe coincidir con "comida"
-    return any(re.search(rf"(?<!\w){re.escape(t.lower())}", combined) for t in terms)
+    return sum(len(re.findall(rf"(?<!\w){re.escape(t.lower())}", text.lower())) for t in terms)
+
+
+def is_agro_relevant(title: str, text: str = "", config: dict = None) -> bool:
+    """Return True if the content is relevant to Panama's agro sector."""
+    return agro_mentions(f"{title} {text or ''}", config) > 0
 
 
 # ─── 1. RSS FETCHER ──────────────────────────────────────────────────────────
@@ -539,7 +543,9 @@ def complete_title_article(article: dict, config: dict) -> bool:
     # Sin el dominio: panamaamerica.com.pa también publica noticias de otros países
     path = article["url"].split("/", 3)[-1]
     article["title_only"] = not article.get("full_text")
-    return is_agro_relevant(title, lead, config) and _is_panama_related(f"{title} {lead}", path)
+    # Una sola mención en el texto suele ser de pasada ("comercio, agricultura y...")
+    is_agro = agro_mentions(title, config) > 0 or agro_mentions(lead, config) >= 2
+    return is_agro and _is_panama_related(f"{title} {lead}", path)
 
 
 # ─── MAIN FETCH COMMAND ──────────────────────────────────────────────────────
