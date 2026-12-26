@@ -1799,3 +1799,17 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - **Pendientes a revisar antes de ingestar** (solo por el título, posible falso positivo): árboles de Navidad naturales (Crítica, 2026-11-08), trabajador bananero hallado muerto (Crítica, 2026-11-25), Mulino y el Foro Económico Mundial (Panamá América, 2026-10-23), donaciones de World of Coffee (Crítica y La Prensa, 2026-10-18).
 - Las tres notas sobre moscas estériles (2026-09-21 ×2 y 2026-10-16) cubren hechos relacionados: comprobar duplicados al ingestar.
 - Mantenimiento: enlace roto corregido en `entities/mida.md`; referencias redundantes recortadas en `arroz.md` y `cambio_climatico.md`. `entities/mida.md` (~1,700 palabras) supera el máximo de 800: conviene dividirla.
+
+## 2026-12-26 08:10
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-26] routine | sesión 261 — ingesta de 5 artículos
+- **5 ingestados, 0 falsos positivos en el lote.** Pendientes: 27 → 22.
+  - 2026-09-30 Crítica — café robusta en Quebrada Bonita, Colón → cafe_cacao, mida. Es la misma visita que la nota del MIDA del 2026-09-30, ya ingestada solo con extracto; se fusionaron en un único hecho en los temas.
+  - 2026-10-01 Panamá América — BDA recupera $22.8M y se transforma en IFA → credito_financiamiento, politicas_agropecuarias, bda
+  - 2026-10-16 La Estrella — 961 intercepciones de insectos en importaciones → plagas_enfermedades, comercio_exterior, mida
+  - 2026-11-25 La Estrella — Isla Cañas tras el terremoto del 2026-10-09 → azuero, frutas
+  - 2026-11-27 Crítica — caminos y pérdida de cosechas en Calobre y Santa Fe → veraguas (**página nueva**), precios_mercados
+- **Fetch**: artículos nuevos hoy: 0. A las 08:10 UTC el Fetch Diario de hoy aún no corre (última corrida: 2026-12-25 17:26 UTC, success, 32 artículos). Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40.
+- **Bug detectado (no corregido)**: 5 artículos de La Estrella se guardaron con tildes corruptas («PanamÃ¡»). Causa probable: `scripts/fetch_news.py:115` pasa `resp.text` a trafilatura cuando el servidor no declara el charset; pasar `resp.content` debería resolverlo. El texto sigue siendo legible.
+- Siguen por revisar antes de ingestar los posibles falsos positivos listados en la sesión 260.

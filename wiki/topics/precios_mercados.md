@@ -2,12 +2,13 @@
 title: Precios y Mercados Agropecuarios en Panamá
 type: topic
 tags: [precios, mercados, importaciones, arroz, cebolla, volatilidad, mida]
-last_updated: 2026-10-13
-article_count: 3
+last_updated: 2026-12-26
+article_count: 4
 sources:
   - "https://www.prensa.com/economia/que-ocurre-con-el-arroz-en-panama-productores-temen-perdidas-en-la-cosecha-mientras-la-industria-justifica-las-importaciones/"
   - "https://www.prensa.com/economia/mida-confirma-la-llegada-de-20-mil-quintales-de-cebolla-importada/"
-related: [topics/arroz.md, topics/hortalizas.md, topics/comercio_exterior.md, topics/credito_financiamiento.md, topics/subsidios_programas.md, entities/mida.md]
+  - "https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597"
+related: [topics/arroz.md, topics/hortalizas.md, topics/comercio_exterior.md, topics/credito_financiamiento.md, topics/subsidios_programas.md, entities/mida.md, topics/veraguas.md]
 ---
 
 # Precios y Mercados Agropecuarios en Panamá
@@ -22,6 +23,7 @@ Los precios agropecuarios en Panamá enfrentan volatilidad estructural derivada 
 - Estructuralmente, Panamá importa entre **20-30%** de su consumo de arroz [MIDA, 2023]
 - **Julio 2020**: el MIDA anunció la llegada de cebolla importada para normalizar el abastecimiento nacional; la fuente cita **20,000 quintales** (titular) y **10 contenedores** (cuerpo del texto) sin conciliar ambas cifras [La Prensa, 2020-07-31](https://www.prensa.com/economia/mida-confirma-la-llegada-de-20-mil-quintales-de-cebolla-importada/)
 - 2026-07-10: productores de guandú morado en Veraguas logran vender su cosecha con apoyo del MIDA regional [MIDA, 2026-07-10](https://mida.gob.pa/2026/07/10/productores-de-guandu-morado-en-veraguas-logran-la-venta-de-cosecha/)
+- **2026-11-27**: en Calobre y Santa Fe (Veraguas), caminos intransitables impiden sacar la producción al mercado y causan pérdidas anuales de cosecha a pequeños productores [Crítica, 2026-11-27](https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597) ([resumen](../summaries/20261127_critica_caminos-destruidos-cosechas-veraguas.md))
 
 ## Tendencias (2015–2025)
 
@@ -34,6 +36,7 @@ Los precios agropecuarios en Panamá enfrentan volatilidad estructural derivada 
 - Falta de mecanismos que sincronicen ventanas de importación con calendarios de cosecha nacional
 - Asimetría de información y de poder de negociación entre pequeños productores e industria importadora
 - Dependencia estructural de importaciones que expone al mercado local a precios internacionales
+- Caminos de producción deteriorados que encarecen o impiden llegar al mercado (Veraguas, 2026)
 
 ## Referencias
 
@@ -45,4 +48,5 @@ Los precios agropecuarios en Panamá enfrentan volatilidad estructural derivada 
 - [Arroz en Panamá](arroz.md)
 - [Hortalizas](hortalizas.md)
 - [Subsidios y Programas](subsidios_programas.md)
+- [Veraguas](veraguas.md)
 - [MIDA](../entities/mida.md)
