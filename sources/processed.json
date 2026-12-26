@@ -1065,7 +1065,8 @@
     "title": " ¡ 50 años en el olvido ! Caminos destruidos arruinan cosechas en Veraguas",
     "date": "2026-11-27",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T08:10:05.768307"
   },
   "https://www.panamaamerica.com.pa/sociedad/pescadores-denuncian-restricciones-en-areas-protegidas-y-piden-dialogo-con-miambiente-1282630": {
     "saved_at": "2026-12-25T17:32:58.716587",
@@ -1089,7 +1090,8 @@
     "title": "Campos salados y turismo cerrado : la crisis continúa en Isla Cañas",
     "date": "2026-11-25",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T08:10:05.768245"
   },
   "https://www.critica.com.pa/sucesos/hallan-muerto-trabajador-bananero-en-finca-de-changuinola-520449": {
     "saved_at": "2026-12-25T17:33:15.807045",
@@ -1202,7 +1204,8 @@
     "title": "Panamá intercepta 961 plagas en productos importados ; una representa un riesgo agrícola",
     "date": "2026-10-16",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T08:10:05.768370"
   },
   "https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193": {
     "saved_at": "2026-12-25T17:35:29.600248",
@@ -1235,7 +1238,8 @@
     "title": "BDA recupera $22 . 8 millones a agosto y alista su transformación en el Instituto de Fomento Agropecuario",
     "date": "2026-10-01",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T08:10:05.768352"
   },
   "https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942": {
     "saved_at": "2026-12-25T17:36:42.328876",
@@ -1260,7 +1264,8 @@
     "title": " ¡ Aroma a café en Colón ! Producen café robusta en Quebrada Bonita",
     "date": "2026-09-30",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T08:10:05.768329"
   },
   "https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y": {
     "saved_at": "2026-12-25T17:37:12.507425",

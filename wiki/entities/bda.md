@@ -3,11 +3,12 @@ title: BDA — Banco de Desarrollo Agropecuario
 type: entity
 tags: [financiamiento, credito-agricola, banco, pandemia, covid19, digitalizacion]
 last_updated: 2026-12-26
-article_count: 2
+article_count: 3
 sources:
   - "https://www.bda.gob.pa/noticias/credito-agropecuario-pandemia-resultados-2021"
   - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
-related: [topics/credito_financiamiento.md, entities/mida.md, topics/ganaderia_bovina.md, topics/arroz.md]
+  - "https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento"
+related: [topics/credito_financiamiento.md, entities/mida.md, topics/ganaderia_bovina.md, topics/arroz.md, topics/politicas_agropecuarias.md]
 ---
 
 # BDA — Banco de Desarrollo Agropecuario
@@ -38,6 +39,13 @@ El Banco de Desarrollo Agropecuario (BDA) es la institución financiera del Esta
 
 ### Crédito Suplementario ante El Niño (2026)
 - **2026-11-12**: el Gabinete aprobó hasta **B/. 8 millones** para más de **325 créditos** a micro y pequeños productores rurales [Día a Día, 2026-11-12](https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411) ([resumen](../summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md))
+
+### Recuperación de Cartera y Transformación en IFA (2026)
+- El banco se encamina a convertirse en el **Instituto de Fomento Agropecuario (IFA)** [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento) ([resumen](../summaries/20261001_panamaamerica_bda-recupera-cartera-ifa.md))
+- Recuperó **$22.8 millones** entre enero y agosto de 2026 ($20.4M capital, $2.3M intereses); **$1.4 millones** por cobro coactivo al 15 de julio
+- Por provincia: Coclé $4.5M, Chiriquí $4.4M, Veraguas y Los Santos $3.0M cada una
+- Año fiscal 2025: **$40.9 millones** recuperados
+- Presupuesto proyectado para 2027: **$68.2 millones**, de ellos $45.5M para financiar a 2,940 productores
 
 ## Productos Financieros
 - Crédito para cultivos de ciclo corto (arroz, maíz, hortalizas)

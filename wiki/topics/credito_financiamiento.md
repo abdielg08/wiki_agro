@@ -3,11 +3,12 @@ title: Crédito y Financiamiento Agropecuario en Panamá
 type: topic
 tags: [credito, financiamiento, bda, pandemia, covid19, ganaderia, arroz, tasas, digitalizacion, banco-nacional]
 last_updated: 2026-12-26
-article_count: 3
+article_count: 4
 sources:
   - "https://www.bda.gob.pa/noticias/credito-agropecuario-pandemia-resultados-2021"
   - "https://www.prensa.com/economia/cartera-de-credito-agropecuario-de-banco-nacional-de-panama-alcanzo-los-7141-millones-en-2024/"
   - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
+  - "https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento"
 related: [topics/ganaderia_bovina.md, topics/arroz.md, topics/seguridad_alimentaria.md, topics/darien_comarca.md, entities/bda.md, entities/mida.md]
 ---
 
@@ -56,6 +57,11 @@ El Banco de Desarrollo Agropecuario (BDA) es el principal instrumento de financi
 
 ### Crédito Suplementario al BDA ante El Niño (2026)
 - **2026-11-12**: el Gabinete aprobó hasta **B/. 8 millones** para el BDA, destinados a más de **325 créditos** a micro y pequeños productores rurales [Día a Día, 2026-11-12](https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411) ([resumen](../summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md))
+
+### Recuperación de Cartera del BDA (2025-2026)
+- Enero-agosto de 2026: **$22.8 millones** recuperados; lideran Coclé ($4.5M) y Chiriquí ($4.4M). En todo 2025 fueron **$40.9 millones** [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento) ([resumen](../summaries/20261001_panamaamerica_bda-recupera-cartera-ifa.md))
+- Proyección 2027: **$45.5 millones** en financiamiento para **2,940** micro y pequeños productores
+- El BDA se prepara para convertirse en el **Instituto de Fomento Agropecuario (IFA)**
 
 ## Tendencias (2015–2025)
 
