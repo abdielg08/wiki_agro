@@ -3,13 +3,14 @@ title: "Veraguas — Diversidad Productiva y Caminos de Producción"
 type: topic
 tags: [veraguas, calobre, santa-fe, atalaya, arroz, maiz, guandu, caminos-de-produccion]
 last_updated: 2026-12-26
-article_count: 5
+article_count: 6
 sources:
   - "https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597"
   - "https://www.prensa.com/economia/evaluan-perdidas-en-produccion-de-arroz-maiz-y-ganaderia-por-las-inundaciones/"
   - "https://mida.gob.pa/2026/02/25/en-veraguas-mida-reconoce-labor-agricola-y-entrega-personeria-juridica-a-productores-de-atalaya/"
   - "https://mida.gob.pa/2026/07/10/productores-de-guandu-morado-en-veraguas-logran-la-venta-de-cosecha/"
   - "https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento"
+  - "https://www.critica.com.pa/nacional/sismo-afecta-puentes-y-complica-el-traslado-de-arroz-los-molinos-518286"
 related: [topics/precios_mercados.md, topics/arroz.md, topics/maiz.md, topics/cambio_climatico.md, topics/credito_financiamiento.md, entities/mida.md]
 ---
 
@@ -20,6 +21,7 @@ En las fuentes del wiki, Veraguas aparece con arroz, maíz, ganadería y guandú
 
 ## Hechos Clave
 - **2026-11-27**: productores de El Alto de Santa Fe, Gatuncito y Chitra (Calobre) pierden cada año parte de sus cosechas por caminos intransitables; el MOP anuncia un plan de verano sin confirmar asfalto [Crítica, 2026-11-27](https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597) ([resumen](../summaries/20261127_critica_caminos-destruidos-cosechas-veraguas.md))
+- **2026-10-19**: puentes dañados por el terremoto del 9 de octubre impiden el paso de camiones pesados en **Mariato y Soná** y complican llevar el arroz a los molinos [Crítica, 2026-10-19](https://www.critica.com.pa/nacional/sismo-afecta-puentes-y-complica-el-traslado-de-arroz-los-molinos-518286) ([resumen](../summaries/20261019_critica_sismo-puentes-traslado-arroz-veraguas.md))
 - **2026-10-01**: el BDA recuperó **$3.0 millones** de cartera en la provincia entre enero y agosto de 2026 [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento)
 - **2026-07-10**: productores de **guandú morado** venden su cosecha con apoyo del MIDA regional [MIDA, 2026-07-10](https://mida.gob.pa/2026/07/10/productores-de-guandu-morado-en-veraguas-logran-la-venta-de-cosecha/) ([resumen](../summaries/20260710_midagobpa_guandu-morado-veraguas-venta-cosecha.md))
 - **2026-02-25**: unos **14 productores** de Atalaya (CODIDAF) reciben personería jurídica [MIDA, 2026-02-25](https://mida.gob.pa/2026/02/25/en-veraguas-mida-reconoce-labor-agricola-y-entrega-personeria-juridica-a-productores-de-atalaya/) ([resumen](../summaries/20260225_midagobpa_personeria-juridica-productores-atalaya.md))

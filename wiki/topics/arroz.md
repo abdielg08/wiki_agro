@@ -3,7 +3,7 @@ title: Arroz en Panamá
 type: topic
 tags: [arroz, produccion, seguridad-alimentaria, sequia, precios, mida, idiap, importaciones, subsidios]
 last_updated: 2026-12-26
-article_count: 12
+article_count: 13
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.prensa.com/economia/que-ocurre-con-el-arroz-en-panama-productores-temen-perdidas-en-la-cosecha-mientras-la-industria-justifica-las-importaciones/"
@@ -11,7 +11,8 @@ sources:
   - "https://www.prensa.com/economia/panama-proyecta-sembrar-cerca-de-90-mil-hectareas-de-arroz-para-el-ciclo-2022-2023/"
   - "https://www.prensa.com/economia/productores-de-arroz-de-panama-este-y-darien-exigen-al-mida-el-pago-de-compensaciones/"
   - "https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942"
-related: [topics/seguridad_alimentaria.md, topics/cambio_climatico.md, topics/precios_mercados.md, topics/credito_financiamiento.md, topics/subsidios_programas.md, entities/mida.md, entities/idiap.md, entities/bda.md]
+  - "https://www.critica.com.pa/nacional/sismo-afecta-puentes-y-complica-el-traslado-de-arroz-los-molinos-518286"
+related: [topics/seguridad_alimentaria.md, topics/cambio_climatico.md, topics/precios_mercados.md, topics/credito_financiamiento.md, topics/subsidios_programas.md, entities/mida.md, entities/idiap.md, entities/bda.md, topics/veraguas.md]
 ---
 
 # Arroz en Panamá
@@ -21,6 +22,7 @@ El arroz es el alimento básico por excelencia de la dieta panameña y un cultiv
 
 ## Hechos Clave
 
+- **2026-10-19**: el terremoto del 9 de octubre dañó puentes en Mariato y Soná ([Veraguas](veraguas.md)) y obliga a sacar el arroz en vehículos pequeños; los cultivos no muestran daños devastadores, según el gremio [Crítica, 2026-10-19](https://www.critica.com.pa/nacional/sismo-afecta-puentes-y-complica-el-traslado-de-arroz-los-molinos-518286) ([resumen](../summaries/20261019_critica_sismo-puentes-traslado-arroz-veraguas.md))
 - **2026-10-01**: la Federación de Arroceros estima unas **63,000 ha** sembradas frente a 93,000 proyectadas, por El Niño; abastecimiento garantizado hasta abril, urea 80-85% más cara y arroz en cáscara 15-20% más caro que el año anterior [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942) ([resumen](../summaries/20261001_panamaamerica_arroceros-exigen-riego-semillas.md))
 - **2026-10-01**: la Cadena Agroalimentaria aprobó solicitar un fondo de apoyo; el gremio pide riego, crédito adaptado y semillas resistentes, y dice no haber sido convocado para tratar compensaciones
 - **2023-11-22**: el MIDA Chiriquí reporta la siembra de **19,313 ha de arroz** en la provincia y el avance de la cosecha (solo extracto) [MIDA, 2023-11-22](https://mida.gob.pa/2023/11/22/avanza-la-cosecha-de-arroz-en-chiriqui/)

@@ -3,13 +3,14 @@ title: Políticas Agropecuarias en Panamá
 type: topic
 tags: [politica-agropecuaria, plan-mulino, mida, bda, idiap, seguridad-alimentaria, riego, semillas, 2024, 2026]
 last_updated: 2026-12-26
-article_count: 5
+article_count: 6
 sources:
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
   - "https://www.prensa.com/politica/nombran-a-nuevo-viceministro-del-mida-tras-renuncia-de-francisco-ameglio/"
   - "https://www.prensa.com/opinion/panama-de-la-agricultura-de-subsistencia-a-la-agricultura-de-precision-exportadora/"
   - "https://www.prensa.com/impresa/economia/Impulsan-desarrollo-agricultura-familiar_0_5415958417.html"
   - "https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento"
+  - "https://www.panamaamerica.com.pa/sociedad/consorcio-panamericana-de-cannabis-presenta-al-mida-planes-para-cultivo-medicinal-en-panama"
 related: [topics/subsidios_programas.md, topics/tecnologia_innovacion.md, topics/agua_riego.md, topics/credito_financiamiento.md, entities/mida.md, entities/bda.md, entities/idiap.md]
 ---
 
@@ -59,6 +60,7 @@ Las políticas agropecuarias panameñas de 2015-2025 han evolucionado de interve
 - **Marzo 2026**: el presidente José Raúl Mulino nombró a **José Aníbal Rincón Stanziola** como nuevo viceministro del MIDA, tras la renuncia de Francisco José Ameglio [La Prensa, 2026-03-03](https://www.prensa.com/politica/nombran-a-nuevo-viceministro-del-mida-tras-renuncia-de-francisco-ameglio/)
 - **Febrero 2026**: columna de opinión plantea que Panamá no superará la agricultura de subsistencia con subsidios permanentes ni políticas aisladas, proponiendo una transición hacia la agricultura de precisión exportadora [La Prensa, opinión, 2026-02-24](https://www.prensa.com/opinion/panama-de-la-agricultura-de-subsistencia-a-la-agricultura-de-precision-exportadora/)
 - **Octubre 2026**: el BDA avanza en su transformación en **Instituto de Fomento Agropecuario (IFA)**, con prioridad en micro y pequeños productores; la fuente no precisa fecha ni base legal [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento) ([resumen](../summaries/20261001_panamaamerica_bda-recupera-cartera-ifa.md))
+- **2026-10-16**: un consorcio solicita al MIDA importar semillas de **cannabis medicinal** para cultivo en interiores en Panamá Pacífico; el ministerio activará un consejo asesor y una mesa interinstitucional [Panamá América, 2026-10-16](https://www.panamaamerica.com.pa/sociedad/consorcio-panamericana-de-cannabis-presenta-al-mida-planes-para-cultivo-medicinal-en-panama) ([resumen](../summaries/20261016_panamaamerica_consorcio-cannabis-medicinal-mida.md))
 
 ## Tendencias (2015–2025)
 

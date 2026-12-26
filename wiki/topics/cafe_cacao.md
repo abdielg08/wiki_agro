@@ -3,11 +3,12 @@ title: Café y Cacao en Panamá
 type: topic
 tags: [cafe, cacao, chiriqui, covid19, bioseguridad, cosecha]
 last_updated: 2026-12-26
-article_count: 6
+article_count: 7
 sources:
   - "https://www.prensa.com/provincias/fijan-medidas-para-prevenir-casos-de-la-covid-19-en-la-proxima-cosecha-de-cafe/"
   - "https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193"
   - "https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288"
+  - "https://www.prensa.com/economia/el-legado-como-comenzo-la-revolucion-del-cafe-de-especialidad-en-panama/"
 related: [topics/chirique.md]
 ---
 
@@ -28,6 +29,7 @@ El café de altura se cultiva principalmente en las tierras altas de la provinci
 - 2021-10-01: el MIDA destaca el crecimiento del café panameño y su historia; colonos europeos introdujeron el grano a inicios del siglo XIX (solo extracto) [MIDA, 2021-10-01](https://mida.gob.pa/2021/10/01/el-cafe-de-panama-mantiene-su-crecimiento-y-su-buen-sabor/)
 - **2026-09-30**: el viceministro del MIDA visitó el proyecto de café **robusta** de Anconia Hub en la Finca Las Canarias (Quebrada Bonita, Colón, a más de 300 msnm). Las plantas tienen **ocho meses** y se acercan a su primera cosecha; la finca se plantea como piloto para otros productores [MIDA, 2026-09-30](https://mida.gob.pa/2026/09/30/viceministro-del-mida-visita-finca-productora-de-cafe-robusta-en-colon/); [Crítica, 2026-09-30](https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288) ([resumen](../summaries/20260930_critica_cafe-robusta-quebrada-bonita-colon.md))
 - **2026-10-16**: el MIDA presenta un proyecto para renovar **10 ha** de café robusta con plantas clonales en El Congal, Ciricito (Colón), para **10 productores**, con participación de la ACP y la empresa Carpatos [Crítica, 2026-10-16](https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193) ([resumen](../summaries/20261016_critica_renovacion-cafe-robusta-congal-colon.md))
+- **2026-10-22**: La Prensa publica una nota sobre el inicio de la «revolución» del café de especialidad en Panamá (solo título) [La Prensa, 2026-10-22](https://www.prensa.com/economia/el-legado-como-comenzo-la-revolucion-del-cafe-de-especialidad-en-panama/) ([resumen](../summaries/20261022_prensacom_legado-cafe-especialidad.md))
 
 ## Tendencias (2015–2025)
 

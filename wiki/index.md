@@ -152,6 +152,11 @@ article_count: 0
 | 2026-10-16 | La Estrella | [Panamá intercepta 961 plagas en productos importados](summaries/20261016_laestrella_961-plagas-interceptadas-importaciones.md) | Tercer trimestre de 2026; una plaga cuarentenaria A1 |
 | 2026-11-25 | La Estrella | [Campos salados: la crisis continúa en Isla Cañas](summaries/20261125_laestrella_isla-canas-campos-salados-terremoto.md) | Terremoto del 2026-10-09; agricultura afectada casi al 100% |
 | 2026-11-27 | Crítica | [Caminos destruidos arruinan cosechas en Veraguas](summaries/20261127_critica_caminos-destruidos-cosechas-veraguas.md) | Calobre y Santa Fe; plan de verano del MOP sin confirmar asfalto |
+| 2026-09-21 | Mi Diario | [Panamá liberará moscas estériles](summaries/20260921_midiario_panama-liberara-moscas-esteriles.md) | Solo título; anuncio previo a la liberación de octubre |
+| 2026-10-16 | La Estrella | [Panamá libera moscas estériles para proteger la fruta](summaries/20261016_laestrella_liberacion-moscas-esteriles-chiriqui.md) | Primera liberación masiva, en Chiriquí; apoyo de FAO, OIRSA y OIEA |
+| 2026-10-16 | Panamá América | [Consorcio presenta al MIDA planes de cannabis medicinal](summaries/20261016_panamaamerica_consorcio-cannabis-medicinal-mida.md) | Cultivo en interiores en Panamá Pacífico; pide importar semillas |
+| 2026-10-19 | Crítica | [Sismo afecta puentes y complica el traslado de arroz](summaries/20261019_critica_sismo-puentes-traslado-arroz-veraguas.md) | Mariato y Soná, Veraguas; cultivos sin daños devastadores |
+| 2026-10-22 | La Prensa | [El legado: la revolución del café de especialidad](summaries/20261022_prensacom_legado-cafe-especialidad.md) | Solo título |
 
 ---
 

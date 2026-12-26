@@ -3,9 +3,9 @@ title: "Frutas en Panamá"
 type: topic
 tags: [frutas, pina, mango, melon, sandia, exportaciones]
 last_updated: 2026-12-26
-article_count: 2
-sources: ["https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html", "https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384"]
-related: [topics/comercio_exterior.md, topics/platano_banano.md, entities/mida.md, topics/azuero.md]
+article_count: 4
+sources: ["https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html", "https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384", "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936", "https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/"]
+related: [topics/comercio_exterior.md, topics/platano_banano.md, entities/mida.md, topics/azuero.md, topics/plagas_enfermedades.md]
 ---
 
 # Frutas en Panamá
@@ -16,11 +16,13 @@ Panamá produce frutas tropicales (piña, mango, melón, sandía) tanto para con
 ## Hechos Clave
 - **2019-10-01**: primer contenedor de piña de La Chorrera embarcado hacia China; volumen inicial previsto de 12.5 contenedores semanales, según el [MIDA](../entities/mida.md) [La Prensa, 2019-10-01](https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html)
 - **2026-10-09**: el terremoto y la entrada del mar arruinaron cultivos en Isla Cañas; un productor perdió **5 mil dólares en sandías** listas para cosechar [La Estrella de Panamá, 2026-11-25](https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384) ([resumen](../summaries/20261125_laestrella_isla-canas-campos-salados-terremoto.md))
+- **2026-10-16**: primera liberación masiva de moscas del Mediterráneo estériles, en Chiriquí, para proteger cítricos, papaya, guayaba y mango [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936) ([resumen](../summaries/20261016_laestrella_liberacion-moscas-esteriles-chiriqui.md)); se había anunciado en septiembre [Mi Diario, 2026-09-21](https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/) ([resumen](../summaries/20260921_midiario_panama-liberara-moscas-esteriles.md))
 
 ## Tendencias
 - Apertura de mercados asiáticos para la fruta panameña tras las relaciones diplomáticas con China (2017).
 
 ## Retos
+- La mosca del Mediterráneo limita el acceso a mercados exigentes como Estados Unidos (ver [Plagas y Enfermedades](plagas_enfermedades.md)).
 - Cobertura documental escasa: aún no hay fuentes en el wiki sobre mango o melón, sobre sandía solo consta la pérdida de Isla Cañas, y falta información sobre la continuidad de las exportaciones de piña.
 
 ## Referencias

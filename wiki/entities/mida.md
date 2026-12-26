@@ -3,7 +3,7 @@ title: MIDA — Ministerio de Desarrollo Agropecuario
 type: entity
 tags: [gobierno, ministerio, politica-agropecuaria, plan-mulino, semillas, fitosanitario, subsidios, transicion-gobierno, avicultura, presupuesto, ima, iica, cooperacion-internacional, hortalizas, gobernanza]
 last_updated: 2026-12-26
-article_count: 35
+article_count: 37
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
@@ -28,6 +28,8 @@ sources:
   - "https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691"
   - "https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288"
   - "https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627"
+  - "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936"
+  - "https://www.panamaamerica.com.pa/sociedad/consorcio-panamericana-de-cannabis-presenta-al-mida-planes-para-cultivo-medicinal-en-panama"
 related: [entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md]
 ---
 
@@ -63,6 +65,8 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 - **2026-09-29**: plan de emergencia de **$8.2 millones** ante El Niño para el Arco Seco y Bocas del Toro [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
 - **2026-10-16**: proyecto de renovación de **10 ha** de café robusta en El Congal, Colón [Crítica, 2026-10-16](https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193) ([resumen](../summaries/20261016_critica_renovacion-cafe-robusta-congal-colon.md))
 - **2026-12-15**: donación marroquí de **2,000 toneladas** de fertilizantes prevista para 2027, y Mapa de Fertilidad de los Suelos [Crítica, 2026-12-15](https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691) ([resumen](../summaries/20261215_critica_marruecos-dona-fertilizantes.md))
+- **2026-10-16**: primera liberación masiva de moscas del Mediterráneo estériles, en Chiriquí [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936) ([resumen](../summaries/20261016_laestrella_liberacion-moscas-esteriles-chiriqui.md))
+- **2026-10-16**: recibe la solicitud de importar semillas de cannabis medicinal y anuncia un consejo asesor [Panamá América, 2026-10-16](https://www.panamaamerica.com.pa/sociedad/consorcio-panamericana-de-cannabis-presenta-al-mida-planes-para-cultivo-medicinal-en-panama) ([resumen](../summaries/20261016_panamaamerica_consorcio-cannabis-medicinal-mida.md))
 
 ### Crisis Arroz 2023
 - Declaró Plan de Emergencia Arrocera ante caída del **18%** en producción (230,000 TM vs. 280,000 TM en 2022) [MIDA, 2023-09-15]
