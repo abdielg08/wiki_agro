@@ -1813,3 +1813,27 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - **Fetch**: artículos nuevos hoy: 0. A las 08:10 UTC el Fetch Diario de hoy aún no corre (última corrida: 2026-12-25 17:26 UTC, success, 32 artículos). Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40.
 - **Bug detectado (no corregido)**: 5 artículos de La Estrella se guardaron con tildes corruptas («PanamÃ¡»). Causa probable: `scripts/fetch_news.py:115` pasa `resp.text` a trafilatura cuando el servidor no declara el charset; pasar `resp.content` debería resolverlo. El texto sigue siendo legible.
 - Siguen por revisar antes de ingestar los posibles falsos positivos listados en la sesión 260.
+
+## 2026-12-26 16:09
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## 2026-12-26 16:09
+INGEST: 1 artículos marcados como ingestados por sesión Claude Code
+
+## 2026-12-26 16:10
+INGEST: 1 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-26] routine | sesión 262 — ingesta de 5 artículos, 2 falsos positivos
+- **5 ingestados, 2 excluidos.** Pendientes: 22 → 15.
+  - 2026-10-16 La Estrella — primera liberación masiva de moscas estériles → plagas_enfermedades, frutas, chirique, mida
+  - 2026-09-21 Mi Diario — anuncio de esa liberación (solo título) → plagas_enfermedades, frutas
+  - 2026-10-16 Panamá América — cannabis medicinal en Panamá Pacífico → politicas_agropecuarias, mida
+  - 2026-10-19 Crítica — puentes dañados y traslado de arroz → arroz, veraguas
+  - 2026-10-22 La Prensa — origen del café de especialidad (solo título) → cafe_cacao
+- **FALSOS POSITIVOS (no ingestados, sin página en el wiki)**:
+  - 2026-10-18 La Prensa — Cámara de Comercio y Asociación de Cafés Especiales donarán un porcentaje de World of Coffee 2026. Solo título; trata de una donación por el terremoto. La nota de Crítica del mismo día, con texto completo, confirma que el tema es solidaridad y turismo de eventos: aplicar el mismo criterio cuando salga en el lote. https://www.prensa.com/economia/terremoto-en-panama-camara-de-comercio-y-asociacion-de-cafes-especiales-donaran-un-porcentaje-del-world-of-coffee-panama-2026/
+  - 2026-09-21 Crítica — Café Presidente llega a Nueva York. Trata de reinserción laboral de exprivadas de libertad (Plan Libertad), no de producción agropecuaria. https://www.critica.com.pa/nacional/cafe-presidente-cruza-fronteras-y-llega-nueva-york-516770
+  - Ambos se marcaron como procesados para sacarlos de la cola, por lo que `stats` los suma como «ingestados».
+- **Solo título**: `prensa.com` y `midiario.com` no se pudieron abrir desde esta sesión (la política de red bloquea ambos dominios, 403 del proxy). Se registró únicamente lo que dice cada título.
+- **Fetch**: artículos nuevos hoy: 0. A las 16:09 UTC el Fetch Diario de hoy aún no aparece en GitHub Actions (cron 11:00 UTC; última corrida: 2026-12-25 17:26 UTC, success, 32 artículos). Está dentro del retraso habitual (hasta ~20 UTC). Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40.
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261) y `entities/mida.md` (~1,770 palabras) y `topics/arroz.md` (~885) por encima de 800 palabras.
