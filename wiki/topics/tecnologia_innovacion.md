@@ -2,12 +2,13 @@
 title: Tecnología e Innovación en el Agro Panameño
 type: topic
 tags: [tecnologia, innovacion, agricultura-precision, agricultura-vertical, trazabilidad, iica, exportacion, politica-agropecuaria]
-last_updated: 2026-10-13
-article_count: 5
+last_updated: 2026-12-26
+article_count: 6
 sources:
   - "https://www.prensa.com/opinion/panama-de-la-agricultura-de-subsistencia-a-la-agricultura-de-precision-exportadora/"
   - "https://www.prensa.com/sociedad/agricultura-vertical-revoluciona-cultivo-en-panama-lechuga-en-30-dias-sin-sol-ni-tierra/"
   - "https://www.prensa.com/impresa/economia/rol-trazabilidad-agricultura-moderna_0_5358214179.html"
+  - "https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691"
 related: [topics/politicas_agropecuarias.md, topics/subsidios_programas.md, topics/hortalizas.md, topics/comercio_exterior.md, entities/mida.md, entities/idiap.md, entities/iica_panama.md]
 ---
 
@@ -23,6 +24,7 @@ Un debate recurrente en la política agropecuaria panameña es si el sector pued
 - **Agosto 2024**: el IICA instaló en sus oficinas de Panamá un prototipo de **agricultura vertical en ambiente controlado** que produce lechuga en 30 días sin suelo ni luz solar, con el objetivo de demostrar la tecnología y sensibilizar a los actores del sector [La Prensa, 2024-08-28](https://www.prensa.com/sociedad/agricultura-vertical-revoluciona-cultivo-en-panama-lechuga-en-30-dias-sin-sol-ni-tierra/)
 - **Julio 2019**: una nota anterior ya planteaba la **trazabilidad de alimentos** como requisito creciente de los consumidores internacionales, señal temprana de la presión tecnológica hacia la agricultura de exportación; el texto disponible se corta al introducir el caso panameño, sin precisar el nivel de adopción [La Prensa, 2019-07-26](https://www.prensa.com/impresa/economia/rol-trazabilidad-agricultura-moderna_0_5358214179.html) (ver [Comercio Exterior](comercio_exterior.md))
 - 2026-06-12: plan piloto del MIDA en Panamá Este combina arroz y cría de peces sin agroquímicos [MIDA, 2026-06-12](https://mida.gob.pa/2026/06/12/85651/)
+- **2026-12-15**: la cooperación con Marruecos incluye avances en el **Mapa de Fertilidad de los Suelos de Panamá**, bajo coordinación técnica del MIDA [Crítica, 2026-12-15](https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691) ([resumen](../summaries/20261215_critica_marruecos-dona-fertilizantes.md))
 
 ## Tendencias (2015–2025)
 

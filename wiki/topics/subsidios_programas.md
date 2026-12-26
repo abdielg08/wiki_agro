@@ -2,13 +2,15 @@
 title: Subsidios y Programas de Apoyo Agropecuario
 type: topic
 tags: [subsidios, compensaciones, mida, mef, arroz, transicion-gobierno, presupuesto]
-last_updated: 2026-09-25
-article_count: 4
+last_updated: 2026-12-26
+article_count: 6
 sources:
   - "https://www.prensa.com/politica/roberto-linares-revisara-los-subsidios-en-el-mida/"
   - "https://www.prensa.com/economia/productores-de-arroz-de-panama-este-y-darien-exigen-al-mida-el-pago-de-compensaciones/"
   - "https://www.prensa.com/impresa/economia/los-subsidios-acaparan-los-fondos-del-mida/"
   - "https://www.prensa.com/economia/el-mida-y-el-ima-quedan-con-presupuestos-reducidos-para-2023/"
+  - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
+  - "https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691"
 related: [topics/politicas_agropecuarias.md, topics/arroz.md, topics/precios_mercados.md, topics/credito_financiamiento.md, entities/mida.md, entities/ima.md]
 ---
 
@@ -23,6 +25,8 @@ El MIDA administra distintos subsidios y compensaciones para el sector agropecua
 - **7 de junio de 2024**: en la reunión de transición MIDA, se anunció que el ministro designado **Roberto José Linares** revisaría los subsidios agropecuarios administrados por la institución [La Prensa, 2024-06-07](https://www.prensa.com/politica/roberto-linares-revisara-los-subsidios-en-el-mida/)
 - **13 de junio de 2024**: productores de arroz de **Panamá Este y Darién** protestaron en la sede del MIDA por la **falta de pago de compensaciones de 2023** [La Prensa, 2024-06-13](https://www.prensa.com/economia/productores-de-arroz-de-panama-este-y-darien-exigen-al-mida-el-pago-de-compensaciones/)
 - **2025**: gremios de productores de arroz denuncian la **eliminación de subsidios** como factor de incertidumbre financiera del sector [La Prensa, 2025-07-24]
+- **2026-11-12**: el Gabinete aprobó créditos suplementarios por **B/. 51.4 millones** para el MIDA (compromisos heredados con el Banco Nacional, competitividad e incentivos a granos) y hasta **B/. 21.6 millones** para el IMA (bolsas navideñas) [Día a Día, 2026-11-12](https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411) ([resumen](../summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md))
+- **2026-12-15**: Marruecos donará **2,000 toneladas de fertilizantes**: 500 en enero-febrero y 1,500 en mayo-junio de 2027, con análisis previo de calidad y metales pesados [Crítica, 2026-12-15](https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691) ([resumen](../summaries/20261215_critica_marruecos-dona-fertilizantes.md))
 
 ### Subsidios vs. Inversión en Productividad (2020)
 - De **$3.3 millones** solicitados por el MIDA para mejorar la productividad del sector, el MEF solo aprobó **$618 mil** [La Prensa, 2020-08-27](https://www.prensa.com/impresa/economia/los-subsidios-acaparan-los-fondos-del-mida/)

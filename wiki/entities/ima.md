@@ -2,10 +2,11 @@
 title: IMA — Instituto de Mercadeo Agropecuario
 type: entity
 tags: [gobierno, mercadeo, ferias-alimentos, presupuesto, mida]
-last_updated: 2026-09-25
-article_count: 1
+last_updated: 2026-12-26
+article_count: 2
 sources:
   - "https://www.prensa.com/economia/el-mida-y-el-ima-quedan-con-presupuestos-reducidos-para-2023/"
+  - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
 related: [entities/mida.md, topics/subsidios_programas.md, topics/politicas_agropecuarias.md]
 ---
 
@@ -20,6 +21,9 @@ El Instituto de Mercadeo Agropecuario (IMA) es la entidad estatal panameña enca
 - El IMA quedó con **presupuesto reducido** en la propuesta para el ejercicio fiscal 2023, junto con el MIDA [La Prensa, 2022-08-31](https://www.prensa.com/economia/el-mida-y-el-ima-quedan-con-presupuestos-reducidos-para-2023/)
 - Pese al recorte, el IMA esperaba **aumentar el número de ferias de alimentos** a lo largo del país, como parte de los acuerdos alcanzados en la mesa del diálogo nacional
 - Fuente truncada: no se dispone de las cifras exactas del presupuesto asignado
+
+### Crédito Suplementario para Bolsas Navideñas (2026)
+- **2026-11-12**: el Gabinete aprobó hasta **B/. 21,631,495** para comprar 500,000 unidades de jamón picnic, roscas, guandú, azúcar, sal y piña, además de sacos y transporte [Día a Día, 2026-11-12](https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411) ([resumen](../summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md))
 
 ## Retos
 
