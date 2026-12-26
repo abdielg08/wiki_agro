@@ -2,14 +2,15 @@
 title: Arroz en Panamá
 type: topic
 tags: [arroz, produccion, seguridad-alimentaria, sequia, precios, mida, idiap, importaciones, subsidios]
-last_updated: 2026-11-21
-article_count: 11
+last_updated: 2026-12-26
+article_count: 12
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.prensa.com/economia/que-ocurre-con-el-arroz-en-panama-productores-temen-perdidas-en-la-cosecha-mientras-la-industria-justifica-las-importaciones/"
   - "https://www.prensa.com/economia/evaluan-perdidas-en-produccion-de-arroz-maiz-y-ganaderia-por-las-inundaciones/"
   - "https://www.prensa.com/economia/panama-proyecta-sembrar-cerca-de-90-mil-hectareas-de-arroz-para-el-ciclo-2022-2023/"
   - "https://www.prensa.com/economia/productores-de-arroz-de-panama-este-y-darien-exigen-al-mida-el-pago-de-compensaciones/"
+  - "https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942"
 related: [topics/seguridad_alimentaria.md, topics/cambio_climatico.md, topics/precios_mercados.md, topics/credito_financiamiento.md, topics/subsidios_programas.md, entities/mida.md, entities/idiap.md, entities/bda.md]
 ---
 
@@ -20,7 +21,9 @@ El arroz es el alimento básico por excelencia de la dieta panameña y un cultiv
 
 ## Hechos Clave
 
-- **2023-11-22**: el MIDA Chiriquí reporta la siembra de **19,313 ha de arroz** en la provincia y el avance de la cosecha (solo extracto; cifra adicional truncada en la fuente) [MIDA, 2023-11-22](https://mida.gob.pa/2023/11/22/avanza-la-cosecha-de-arroz-en-chiriqui/)
+- **2026-10-01**: la Federación de Arroceros estima unas **63,000 ha** sembradas frente a 93,000 proyectadas, por El Niño; abastecimiento garantizado hasta abril, urea 80-85% más cara y arroz en cáscara 15-20% más caro que el año anterior [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942) ([resumen](../summaries/20261001_panamaamerica_arroceros-exigen-riego-semillas.md))
+- **2026-10-01**: la Cadena Agroalimentaria aprobó solicitar un fondo de apoyo; el gremio pide riego, crédito adaptado y semillas resistentes, y dice no haber sido convocado para tratar compensaciones
+- **2023-11-22**: el MIDA Chiriquí reporta la siembra de **19,313 ha de arroz** en la provincia y el avance de la cosecha (solo extracto) [MIDA, 2023-11-22](https://mida.gob.pa/2023/11/22/avanza-la-cosecha-de-arroz-en-chiriqui/)
 - **2025-06-19**: el MIDA destaca que su asistencia técnica contribuye al éxito de productores arroceros en Chiriquí (caso del productor Lozada; solo extracto, sin cifras) [MIDA, 2025-06-19](https://mida.gob.pa/2025/06/19/asesoria-del-mida-contribuye-al-exito-arrocero-del-productor-lozada-en-chiriqui/)
 - **2023**: Producción cayó a **230,000 toneladas métricas** (vs. 280,000 en 2022), una caída del **18%**, por el fenómeno El Niño y altos costos de insumos [MIDA, 2023-09-15](https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023)
 - **2023**: Costo de producción subió de B/. 8.50 → **B/. 12.00 por quintal** (+41%) [MIDA, 2023]
@@ -38,9 +41,9 @@ El arroz es el alimento básico por excelencia de la dieta panameña y un cultiv
 - 2022-11-29: reporte semanal de la Dirección de Agricultura del MIDA: siembra ronda las **82,895.7 ha** (solo extracto) [MIDA, 2022-11-29](https://mida.gob.pa/2022/11/29/rinden-informe-sobre-la-siembra-de-arroz-en-panama/)
 - 2023-01-16: informe semanal de la Dirección Nacional de Agricultura: 85,591.4 ha sembradas, 95.10 % de la meta anual de 90,000 ha [MIDA, 2023-01-16](https://mida.gob.pa/2023/01/16/mida-rinde-informe-de-siembra-de-arroz-en-panama/)
 
-## Tendencias (2015–2025)
+## Tendencias (2015–2026)
 
-- **Volatilidad climática creciente**: sequías El Niño (2015-16, 2023) e inundaciones por La Niña (2024, Veraguas) golpean consistentemente la producción
+- **Volatilidad climática creciente**: sequías El Niño (2015-16, 2023, 2026) e inundaciones por La Niña (2024, Veraguas) golpean consistentemente la producción
 - **Alza sostenida de costos**: fertilizantes y agroquímicos importados presionan la rentabilidad
 - **Dependencia de importaciones**: estructura persistente que debilita la soberanía alimentaria; en 2025 los gremios denuncian que las importaciones se autorizan en plena cosecha nacional
 - **Tecnificación gradual**: adopción de variedades mejoradas IDIAP (IDIAP-Esperanza, IDIAP-Changuinola)
@@ -64,19 +67,15 @@ El arroz es el alimento básico por excelencia de la dieta panameña y un cultiv
 
 ## Referencias
 
-- [MIDA, 2023-11-22 — Avanza la cosecha de arroz en Chiriquí](https://mida.gob.pa/2023/11/22/avanza-la-cosecha-de-arroz-en-chiriqui/)
-- [MIDA, 2025-06-19 — Asesoría del MIDA y éxito arrocero en Chiriquí](https://mida.gob.pa/2025/06/19/asesoria-del-mida-contribuye-al-exito-arrocero-del-productor-lozada-en-chiriqui/)
 - [MIDA, 2023 — Producción de arroz cae 18%](https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023)
 - [TVN, 2016 — Sequía El Niño en Azuero](https://www.tvn-2.com/nacionales/sequia-azuero-el-nino-2015-2016)
-- [La Prensa, 2022 — Proyección de siembra ciclo 2022-2023](https://www.prensa.com/economia/panama-proyecta-sembrar-cerca-de-90-mil-hectareas-de-arroz-para-el-ciclo-2022-2023/)
-- [La Prensa, 2024 — Productores exigen pago de compensaciones](https://www.prensa.com/economia/productores-de-arroz-de-panama-este-y-darien-exigen-al-mida-el-pago-de-compensaciones/)
-- [La Prensa, 2024 — Pérdidas por inundaciones en Veraguas](https://www.prensa.com/economia/evaluan-perdidas-en-produccion-de-arroz-maiz-y-ganaderia-por-las-inundaciones/)
-- [La Prensa, 2025 — Productores temen pérdidas por importaciones](https://www.prensa.com/economia/que-ocurre-con-el-arroz-en-panama-productores-temen-perdidas-en-la-cosecha-mientras-la-industria-justifica-las-importaciones/)
+- Las demás fuentes están enlazadas en el texto
 
 ## Ver también
 
 - [Seguridad Alimentaria](seguridad_alimentaria.md)
 - [Cambio Climático](cambio_climatico.md)
+- [Agua y Riego](agua_riego.md)
 - [Precios y Mercados](precios_mercados.md)
 - [Subsidios y Programas](subsidios_programas.md)
 - [MIDA](../entities/mida.md) | [IDIAP](../entities/idiap.md) | [BDA](../entities/bda.md)
