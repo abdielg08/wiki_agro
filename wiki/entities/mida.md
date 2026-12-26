@@ -3,7 +3,7 @@ title: MIDA — Ministerio de Desarrollo Agropecuario
 type: entity
 tags: [gobierno, ministerio, politica-agropecuaria, plan-mulino, semillas, fitosanitario, subsidios, transicion-gobierno, avicultura, presupuesto, ima, iica, cooperacion-internacional, hortalizas, gobernanza]
 last_updated: 2026-12-26
-article_count: 33
+article_count: 35
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
@@ -26,6 +26,8 @@ sources:
   - "https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y"
   - "https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193"
   - "https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691"
+  - "https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288"
+  - "https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627"
 related: [entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md]
 ---
 
@@ -56,6 +58,8 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 - Plan de Semillas: **40,000 productores** con semillas certificadas
 
 ### Acciones Recientes (sep.-dic. 2026)
+- **2026-09-30**: el viceministro José Aníbal Rincón visita el proyecto de café robusta de Anconia Hub en Colón, que recibe asistencia técnica del MIDA [MIDA, 2026-09-30](https://mida.gob.pa/2026/09/30/viceministro-del-mida-visita-finca-productora-de-cafe-robusta-en-colon/); [Crítica, 2026-09-30](https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288) ([resumen](../summaries/20260930_critica_cafe-robusta-quebrada-bonita-colon.md))
+- **2026-10-16**: Cuarentena Agropecuaria reporta **961 intercepciones** de insectos en importaciones en el tercer trimestre [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627) ([resumen](../summaries/20261016_laestrella_961-plagas-interceptadas-importaciones.md))
 - **2026-09-29**: plan de emergencia de **$8.2 millones** ante El Niño para el Arco Seco y Bocas del Toro [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
 - **2026-10-16**: proyecto de renovación de **10 ha** de café robusta en El Congal, Colón [Crítica, 2026-10-16](https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193) ([resumen](../summaries/20261016_critica_renovacion-cafe-robusta-congal-colon.md))
 - **2026-12-15**: donación marroquí de **2,000 toneladas** de fertilizantes prevista para 2027, y Mapa de Fertilidad de los Suelos [Crítica, 2026-12-15](https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691) ([resumen](../summaries/20261215_critica_marruecos-dona-fertilizantes.md))
@@ -113,7 +117,6 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 - 2026-09-21: acompañamiento técnico del MIDA a productor de ají trompito en Guacuco, Tortí (Panamá Este) [MIDA, 2026-09-21](https://mida.gob.pa/2026/09/21/aji-trompito-la-produccion-que-impulsa-la-economia-de-un-productor-en-panama-este/)
 - 2026-07-10: productores de guandú morado en Veraguas logran vender su cosecha con apoyo del MIDA regional [MIDA, 2026-07-10](https://mida.gob.pa/2026/07/10/productores-de-guandu-morado-en-veraguas-logran-la-venta-de-cosecha/)
 - 2026-01-06: MIDA, Dirección Nacional de Agricultura e ISA informan a productores de Coclé sobre el ciclo arrocero 2025 [MIDA, 2026-01-06](https://mida.gob.pa/2026/01/06/mida-cocle-actualiza-a-productores-sobre-produccion-de-arroz-del-ciclo-agricola-2025/)
-- 2026-09-30: el viceministro del MIDA visita el proyecto de café robusta de Anconia Hub en la Finca Las Canarias, Colón (solo extracto) [MIDA, 2026-09-30](https://mida.gob.pa/2026/09/30/viceministro-del-mida-visita-finca-productora-de-cafe-robusta-en-colon/)
 - 2026-06-12: plan piloto del MIDA en Panamá Este combina arroz y cría de peces sin agroquímicos [MIDA, 2026-06-12](https://mida.gob.pa/2026/06/12/85651/)
 - 2025-08-11: MIDA Coclé y ACP inician reuniones con asociaciones y cooperativas de productores [MIDA, 2025-08-11](https://mida.gob.pa/2025/08/11/mida-y-la-acp-fortalecen-la-produccion-agricola-en-cocle/)
 - 2024-09-30: productores de café de Panamá Oeste analizan estrategias y desafíos de la zafra 2025 [MIDA, 2024-09-30](https://mida.gob.pa/2024/09/30/productores-de-cafe-de-panama-oeste-se-preparan-para-la-zafra-2025/)

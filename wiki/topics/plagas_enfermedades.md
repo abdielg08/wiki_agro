@@ -2,15 +2,16 @@
 title: Plagas y Enfermedades en el Agro Panameño
 type: topic
 tags: [plagas, enfermedades, gusano-cogollero, sigatoka, fusarium, roya, influenza-aviar, mida, idiap, oirsa]
-last_updated: 2026-09-25
-article_count: 5
+last_updated: 2026-12-26
+article_count: 6
 sources:
   - "https://www.prensa.com/economia/gusano-cogollero-crisis-maiz-panama-2018"
   - "https://www.iica.int/es/prensa/noticias/panama-banana-fusarium-tr4-2022"
   - "https://www.prensa.com/provincias/mida-adopta-medidas-de-prevencion-en-panama-oeste-ante-gripe-aviar/"
   - "https://www.prensa.com/economia/mida-refuerza-controles-por-brote-de-influenza-aviar-en-frontera-con-colombia/"
   - "https://www.prensa.com/sociedad/ministerio-de-desarrollo-agropecuario-emite-alerta-zoosanitaria-ante-riesgo-de-influenza-aviar/"
-related: [topics/maiz.md, topics/platano_banano.md, topics/cambio_climatico.md, topics/avicultura.md, entities/mida.md, entities/idiap.md]
+  - "https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627"
+related: [topics/maiz.md, topics/platano_banano.md, topics/cambio_climatico.md, topics/avicultura.md, entities/mida.md, entities/idiap.md, topics/comercio_exterior.md]
 ---
 
 # Plagas y Enfermedades en el Agro Panameño
@@ -47,6 +48,10 @@ El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitaria
 - **2022**: Colombia reportó un brote de influenza aviar; el MIDA reforzó controles en la frontera panameño-colombiana como medida preventiva [La Prensa, 2022-10-22](https://www.prensa.com/economia/mida-refuerza-controles-por-brote-de-influenza-aviar-en-frontera-con-colombia/)
 - **2023**: la Dirección Nacional de Salud Animal del MIDA emitió medidas preventivas en Panamá Oeste, provincia de alta producción avícola, ante riesgo de gripe aviar [La Prensa, 2023-02-16](https://www.prensa.com/provincias/mida-adopta-medidas-de-prevencion-en-panama-oeste-ante-gripe-aviar/)
 
+### Intercepciones en Importaciones (2026)
+- **Julio-septiembre de 2026**: Cuarentena Agropecuaria del MIDA registró **961 intercepciones** de insectos en productos importados, con el pico en septiembre [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627) ([resumen](../summaries/20261016_laestrella_961-plagas-interceptadas-importaciones.md))
+- Una fue una plaga cuarentenaria **A1** (ausente del país): un escarabajo en alimento para mascotas, capaz de afectar productos almacenados
+
 ## Tendencias (2015–2025)
 
 - Emergencia de nuevas plagas exóticas (cogollero, TR4) vinculadas al comercio global
@@ -70,6 +75,7 @@ El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitaria
 - [La Prensa, 2022 — Alerta zoosanitaria ante riesgo de influenza aviar](https://www.prensa.com/sociedad/ministerio-de-desarrollo-agropecuario-emite-alerta-zoosanitaria-ante-riesgo-de-influenza-aviar/)
 - [La Prensa, 2022 — Controles reforzados por brote de influenza aviar en Colombia](https://www.prensa.com/economia/mida-refuerza-controles-por-brote-de-influenza-aviar-en-frontera-con-colombia/)
 - [La Prensa, 2023 — Medidas de prevención en Panamá Oeste ante gripe aviar](https://www.prensa.com/provincias/mida-adopta-medidas-de-prevencion-en-panama-oeste-ante-gripe-aviar/)
+- [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627)
 
 ## Ver también
 
@@ -77,4 +83,5 @@ El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitaria
 - [Plátano y Banano](platano_banano.md)
 - [Cambio Climático](cambio_climatico.md)
 - [Avicultura](avicultura.md)
+- [Comercio Exterior](comercio_exterior.md)
 - [MIDA](../entities/mida.md) | [IDIAP](../entities/idiap.md)

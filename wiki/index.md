@@ -65,7 +65,7 @@ article_count: 0
 |--------|-------------|
 | [chirique.md](topics/chirique.md) | Principal zona agrícola; hortalizas, café, ganadería |
 | [azuero.md](topics/azuero.md) | Ganadería, sequía estructural, arroz |
-| [veraguas.md](topics/veraguas.md) | Diversidad productiva, palma africana |
+| [veraguas.md](topics/veraguas.md) | Arroz, maíz, guandú; caminos de producción en Calobre y Santa Fe |
 | [cocle.md](topics/cocle.md) | Caña de azúcar, piña, ganadería |
 | [bocas_del_toro.md](topics/bocas_del_toro.md) | Banano (Chiquita/Fyffes), cacao, turismo rural |
 | [darien_comarca.md](topics/darien_comarca.md) | Frontera, agricultura indígena, palma africana |
@@ -147,6 +147,11 @@ article_count: 0
 | 2026-10-16 | Crítica | [Renovación de 10 ha de café robusta en Colón](summaries/20261016_critica_renovacion-cafe-robusta-congal-colon.md) | Café clonal en El Congal para 10 productores |
 | 2026-11-12 | Día a Día | [Créditos suplementarios para MIDA, BDA e IMA](summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md) | B/. 51.4M, 8M y 21.6M; incluye bolsas navideñas |
 | 2026-12-15 | Crítica | [Marruecos donará 2,000 toneladas de fertilizantes](summaries/20261215_critica_marruecos-dona-fertilizantes.md) | Entregas en ene-feb y may-jun de 2027 |
+| 2026-09-30 | Crítica | [Producen café robusta en Quebrada Bonita, Colón](summaries/20260930_critica_cafe-robusta-quebrada-bonita-colon.md) | Finca Las Canarias; misma visita que la nota del MIDA, con más detalle |
+| 2026-10-01 | Panamá América | [BDA recupera $22.8 millones y alista su transformación en IFA](summaries/20261001_panamaamerica_bda-recupera-cartera-ifa.md) | $45.5M para 2,940 productores proyectados en 2027 |
+| 2026-10-16 | La Estrella | [Panamá intercepta 961 plagas en productos importados](summaries/20261016_laestrella_961-plagas-interceptadas-importaciones.md) | Tercer trimestre de 2026; una plaga cuarentenaria A1 |
+| 2026-11-25 | La Estrella | [Campos salados: la crisis continúa en Isla Cañas](summaries/20261125_laestrella_isla-canas-campos-salados-terremoto.md) | Terremoto del 2026-10-09; agricultura afectada casi al 100% |
+| 2026-11-27 | Crítica | [Caminos destruidos arruinan cosechas en Veraguas](summaries/20261127_critica_caminos-destruidos-cosechas-veraguas.md) | Calobre y Santa Fe; plan de verano del MOP sin confirmar asfalto |
 
 ---
 

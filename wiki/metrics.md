@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-26 (sesión 260)
+last_updated: 2026-12-26 (sesión 261)
 ---
+
+> **Actualización 2026-12-26 (sesión 261, 08:10 UTC)**: 5 artículos ingestados, 0 falsos positivos. Pendientes: 22 (85/107 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-25 17:26 UTC, success, 32 artículos). Ventanas GDELT v2: 1 de ~40. Días sin descargas nuevas: 1. Páginas wiki: 87. Bug menor detectado: tildes corruptas en 5 artículos de La Estrella (ver `log.md`).
 
 > **Actualización 2026-12-26 (sesión 260, 00:08 UTC)**: 5 artículos ingestados, 0 falsos positivos. Pendientes: 27 (80/107 procesados). **Fetch recuperado**: tras mergear el PR #421, la corrida programada del 2026-12-25 17:26 UTC (success, commit `b0ef538`) trajo 32 artículos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre. Ventanas GDELT v2: 1 de ~40. Días sin descargas nuevas: 1. Páginas wiki: 81.
 
@@ -662,11 +664,11 @@ last_updated: 2026-12-26 (sesión 260)
 | Métrica | Valor | Meta |
 |---------|-------|------|
 | Artículos en sources/ (descargados) | 107 | ↑ continuo |
-| Artículos reales ingestados (wiki) | 52 (resúmenes en `summaries/`) | = total sin falsos positivos |
+| Artículos reales ingestados (wiki) | 57 (resúmenes en `summaries/`) | = total sin falsos positivos |
 | Falsos positivos acumulados (documentados) | 25, más 1 excluido por relevancia no verificable (2026-12-22) | **0 nuevos** ingestados |
 | Fuera de cobertura temporal (pre-2015) | 2 | — |
-| Pendientes de ingesta | 27 (5 por verificar como posibles falsos positivos, ver `log.md` sesión 260) | 0 |
-| Páginas en wiki/ | 81 (21 topics, 5 entidades, 52 resúmenes, 3 overview) | ↑ continuo |
+| Pendientes de ingesta | 22 (5 por verificar como posibles falsos positivos, ver `log.md` sesión 260) | 0 |
+| Páginas en wiki/ | 87 (22 topics, 5 entidades, 57 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
 | Ventanas GDELT completadas (`_gdelt_windows_v2`) | 1 (2026-09-20 → 2026-12-19) | ~40 (2017 → hoy) |
 | Días sin artículos NUEVOS descargados | 1 (último: 2026-12-25) | máx 3 antes de diagnosticar |
@@ -974,6 +976,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-25 (sesión 258) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #211); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Bug de `_save()` sigue abierto. |
 | 2026-12-25 (sesión 259) | 0 | 0 | Solo-diagnóstico. Fetch programado de hoy aún no corre (último #211); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Arreglo del fetch propuesto en PR #421, sin mergear. |
 | 2026-12-26 (sesión 260) | 5 | 27 | 0 falsos positivos. Fetch recuperado (PR #421): 32 artículos el 2026-12-25; ventanas GDELT v2: 1; días sin descargas nuevas: 1. |
+| 2026-12-26 (sesión 261) | 5 | 22 | 0 falsos positivos. Fetch de hoy aún no corre a las 08:10 UTC; ventanas GDELT v2: 1; días sin descargas nuevas: 1. |
 
 ---
 
