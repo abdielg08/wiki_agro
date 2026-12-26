@@ -2,10 +2,12 @@
 title: Agua y Riego en el Agro Panameño
 type: topic
 tags: [agua, riego, sequia, gestion-hidrica, azuero, plan-mulino]
-last_updated: 2026-10-13
-article_count: 2
+last_updated: 2026-12-26
+article_count: 4
 sources:
   - "https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html"
+  - "https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y"
+  - "https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942"
 related: [topics/cambio_climatico.md, topics/azuero.md, topics/politicas_agropecuarias.md, entities/mida.md]
 ---
 
@@ -21,6 +23,8 @@ El acceso a agua para riego y para consumo de ganado durante la temporada seca (
 - El texto disponible de esa nota se corta antes de detallar volumen de agua, presupuesto o comunidades beneficiadas por el plan
 - El Plan Nacional Agropecuario 2024-2029 contempla **25,000 hectáreas** nuevas de riego, con foco en Azuero (ver [Políticas Agropecuarias](politicas_agropecuarias.md) y [Cambio Climático](cambio_climatico.md))
 - 2025-08-11: MIDA Coclé y ACP inician reuniones con asociaciones y cooperativas de productores [MIDA, 2025-08-11](https://mida.gob.pa/2025/08/11/mida-y-la-acp-fortalecen-la-produccion-agricola-en-cocle/)
+- **2026-09-29**: el plan de emergencia del MIDA ante El Niño destina **$2.45 millones** a reservorios colectivos, minipresas, kits de riego y bombas (1,158 productores); aparte, $2.3 millones para tres perforadoras de pozos profundos [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
+- **2026-10-01**: los arroceros piden riego moderno; el secano representa el **80%** de la producción y los ríos están muy por debajo de sus niveles históricos [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942) ([resumen](../summaries/20261001_panamaamerica_arroceros-exigen-riego-semillas.md))
 
 ## Retos
 
@@ -32,5 +36,6 @@ El acceso a agua para riego y para consumo de ganado durante la temporada seca (
 
 - [Cambio Climático](cambio_climatico.md)
 - [Azuero](azuero.md)
+- [Arroz](arroz.md)
 - [Políticas Agropecuarias](politicas_agropecuarias.md)
 - [MIDA](../entities/mida.md)

@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-25 (sesión 259)
+last_updated: 2026-12-26 (sesión 260)
 ---
+
+> **Actualización 2026-12-26 (sesión 260, 00:08 UTC)**: 5 artículos ingestados, 0 falsos positivos. Pendientes: 27 (80/107 procesados). **Fetch recuperado**: tras mergear el PR #421, la corrida programada del 2026-12-25 17:26 UTC (success, commit `b0ef538`) trajo 32 artículos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre. Ventanas GDELT v2: 1 de ~40. Días sin descargas nuevas: 1. Páginas wiki: 81.
 
 > **Actualización 2026-12-25 (sesión 259, 16:09 UTC)**: Pendientes: 0 (75/75 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario programado de hoy aún no corre en `main` (último: #211, 2026-12-24 17:29 UTC, success, 0 artículos). Promover Wiki del 2026-12-25 08:09 UTC: success. Ventanas GDELT: 118. Días sin descargas nuevas: 4 (último: 2026-12-21) — **umbral de fallo superado**. Páginas wiki: 76. **Novedad**: el PR #421 (borrador, `claude/fix-fetch-pipeline`) propone el arreglo del fetch; su corrida de prueba #212 seguía en curso. Falta validarla y mergear.
 
@@ -659,16 +661,16 @@ last_updated: 2026-12-25 (sesión 259)
 
 | Métrica | Valor | Meta |
 |---------|-------|------|
-| Artículos en sources/ (descargados) | 75 | ↑ continuo |
-| Artículos reales ingestados (wiki) | 47 (resúmenes en `summaries/`) | = total sin falsos positivos |
+| Artículos en sources/ (descargados) | 107 | ↑ continuo |
+| Artículos reales ingestados (wiki) | 52 (resúmenes en `summaries/`) | = total sin falsos positivos |
 | Falsos positivos acumulados (documentados) | 25, más 1 excluido por relevancia no verificable (2026-12-22) | **0 nuevos** ingestados |
 | Fuera de cobertura temporal (pre-2015) | 2 | — |
-| Pendientes de ingesta (genuinos, verificados) | 0 | 0 |
-| Páginas en wiki/ | 76 (21 topics, 5 entidades, 47 resúmenes, 3 overview) | ↑ continuo |
+| Pendientes de ingesta | 27 (5 por verificar como posibles falsos positivos, ver `log.md` sesión 260) | 0 |
+| Páginas en wiki/ | 81 (21 topics, 5 entidades, 52 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
-| Ventanas GDELT completadas | 118 (inflado: ventanas marcadas sin guardar artículos; 2015-01 → 2017-03 nunca completadas) | 45+ — NO es indicador fiable hasta corregir el fetcher |
-| Días sin artículos NUEVOS descargados | 4 (último: 2026-12-21) — umbral superado | máx 3 antes de diagnosticar |
-| Estado del job de fetch (GitHub Actions) | Corre, pero sin traer artículos: run #211 (2026-12-24 17:29 UTC, success, commit `844d3ff`; 0 artículos, fuentes bloqueadas) | corridas diarias exitosas + avance real de ventanas |
+| Ventanas GDELT completadas (`_gdelt_windows_v2`) | 1 (2026-09-20 → 2026-12-19) | ~40 (2017 → hoy) |
+| Días sin artículos NUEVOS descargados | 1 (último: 2026-12-25) | máx 3 antes de diagnosticar |
+| Estado del job de fetch (GitHub Actions) | Recuperado: corrida del 2026-12-25 17:26 UTC, success, commit `b0ef538`, 32 artículos vía GDELT; RSS de IICA y La Prensa siguen bloqueados (403/429) | corridas diarias exitosas + avance real de ventanas |
 
 ---
 
@@ -891,6 +893,10 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 
 ## Progreso del Backfill GDELT (2015 → hoy)
 
+> **Actualización 2026-12-26 (sesión 260)**: arreglado en el PR #421. El backfill se mide ahora con
+> `_gdelt_windows_v2` (1 de ~40 ventanas de 90 días, de la más reciente a 2017). Lo que sigue
+> describe el contador anterior, ya obsoleto.
+>
 > **Corrección 2026-12-22 (sesión 249)**: el conteo de ventanas NO mide cobertura. Los
 > resultados de GDELT se descartan al guardar (sin texto ni resumen) y la ventana se marca
 > completa igualmente. Las 9 ventanas 2015-01-01 → 2017-03-29 siguen fallando. Ver `log.md`.
@@ -967,6 +973,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-25 (sesión 257) | 0 | 0 | Solo-diagnóstico. Fetch #211 (2026-12-24, éxito, commit `844d3ff`, 0 artículos); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Bug de `_save()` sigue abierto. |
 | 2026-12-25 (sesión 258) | 0 | 0 | Solo-diagnóstico. Fetch de hoy aún no corre (último #211); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Bug de `_save()` sigue abierto. |
 | 2026-12-25 (sesión 259) | 0 | 0 | Solo-diagnóstico. Fetch programado de hoy aún no corre (último #211); ventanas GDELT 118; días sin descargas nuevas: 4 (umbral superado). Arreglo del fetch propuesto en PR #421, sin mergear. |
+| 2026-12-26 (sesión 260) | 5 | 27 | 0 falsos positivos. Fetch recuperado (PR #421): 32 artículos el 2026-12-25; ventanas GDELT v2: 1; días sin descargas nuevas: 1. |
 
 ---
 

@@ -2,8 +2,8 @@
 title: Cambio Climático e Impacto en el Agro Panameño
 type: topic
 tags: [cambio-climatico, sequia, el-nino, la-nina, inundaciones, adaptacion, resiliencia, azuero, veraguas, chiriqui, ganaderia]
-last_updated: 2026-11-28
-article_count: 6
+last_updated: 2026-12-26
+article_count: 8
 sources:
   - "https://www.tvn-2.com/nacionales/sequia-azuero-el-nino-2015-2016"
   - "https://www.prensa.com/economia/evaluan-perdidas-en-produccion-de-arroz-maiz-y-ganaderia-por-las-inundaciones/"
@@ -11,6 +11,8 @@ sources:
   - "https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html"
   - "https://www.prensa.com/opinion/Horizonte-agropecuario_0_5380711932.html"
   - "https://mida.gob.pa/2026/11/25/fortalecimiento-de-la-extension-agropecuaria-y-acciones-ante-la-temporada-seca-marcan-jornada-del-mida-en-cocle/"
+  - "https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y"
+  - "https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942"
 related: [topics/agua_riego.md, topics/seguridad_alimentaria.md, topics/arroz.md, topics/maiz.md, topics/chirique.md, topics/ganaderia_bovina.md, topics/plagas_enfermedades.md, entities/mida.md, entities/idiap.md]
 ---
 
@@ -36,16 +38,19 @@ El cambio climático es uno de los principales retos del agro panameño. El Niñ
 - Producción de arroz cayó **18%** (280,000 → 230,000 TM) [MIDA, 2023]; costos B/. 8.50 → B/. 12.00/quintal (+41%)
 - Regiones más afectadas: Azuero (Los Santos), Coclé, Veraguas
 
+### El Niño 2026 — Plan de Emergencia
+- **2026-09-29**: el MIDA ejecuta un plan de **$8.2 millones** para el Arco Seco (sequía) y Bocas del Toro (inundaciones) [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
+- **2026-10-01**: la Federación de Arroceros estima unas **63,000 ha** de arroz sembradas frente a 93,000 proyectadas; el calor hace abortar el grano aun con lluvia [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/sociedad/productores-de-arroz-en-panama-exigen-proyectos-de-riego-y-semillas-resistentes-1266942) ([resumen](../summaries/20261001_panamaamerica_arroceros-exigen-riego-semillas.md))
+
 ### La Niña / Inundaciones 2024 — Veraguas
 - **Noviembre 2024**: lluvias intensas de fin de semana dañaron sembradíos de arroz y maíz, pastizales y áreas de ganadería bovina y porcina en **Veraguas** [La Prensa, 2024-11-07](https://www.prensa.com/economia/evaluan-perdidas-en-produccion-de-arroz-maiz-y-ganaderia-por-las-inundaciones/)
-- Evaluación de pérdidas en curso al momento de la publicación; sin cifras finales cuantificadas en la fuente disponible
 
 ### Lluvias 2025 — Boquete, Chiriquí
 - **Octubre 2025**: lluvias intensas en Chiriquí afectaron plantaciones agropecuarias en el distrito de **Boquete**; técnicos del MIDA se trasladaron a evaluar los daños en campo [La Prensa, 2025-10-07](https://www.prensa.com/economia/boquete-mida-inicia-evaluacion-de-areas-afectadas-tras-las-lluvias/)
 
 ### Sequía 2018-2019 y Contingencia Estacional 2019
 - **Nov. 2018–may. 2019**: sequía "fuertemente azotó" a Panamá Este y Darién (30% del hato ganadero nacional, 1,650,000 reses en 2019), enmarcada como cambio climático; fuente truncada, sin cifras de pérdidas [La Prensa, opinión, 2019-08-25](https://www.prensa.com/opinion/Horizonte-agropecuario_0_5380711932.html)
-- **Octubre 2019**: el MIDA en Los Santos (Azuero) programó un plan de contingencia para el verano siguiente, con indicios de abastecimiento de agua para ganado — muestra que la respuesta estacional en Azuero es recurrente, no exclusiva de años de El Niño [La Prensa, 2019-10-15](https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html)
+- **Octubre 2019**: el MIDA en Los Santos (Azuero) programó un plan de contingencia para el verano siguiente, con indicios de abastecimiento de agua para ganado [La Prensa, 2019-10-15](https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html)
 
 ## Regiones Más Vulnerables
 - **Azuero** (Los Santos, Herrera): sequía estructural, ganadería dependiente de lluvias
@@ -53,9 +58,9 @@ El cambio climático es uno de los principales retos del agro panameño. El Niñ
 - **Coclé y Veraguas**: arroz afectado por sequías e inundaciones
 - **Comarcas Indígenas**: alta vulnerabilidad, baja adaptación
 
-## Tendencias (2015–2025)
+## Tendencias (2015–2026)
 
-- Sequías El Niño (2015-16, 2023) e inundaciones asociadas a La Niña (2024) impactan consistentemente la producción de arroz, maíz y ganadería
+- Sequías El Niño (2015-16, 2023, 2026) e inundaciones asociadas a La Niña (2024) impactan consistentemente la producción de arroz, maíz y ganadería
 - Aridización progresiva de Azuero: sequías extremas pasaron de ocurrir cada 15-20 años a cada 3-5 años (proyección IICA/FAO)
 - Mayor presión de plagas exóticas vinculada a temperaturas más altas (gusano cogollero desde 2018)
 - Plan Mulino 2024-2029 contempla 25,000 ha de riego en Azuero como respuesta estructural
@@ -81,10 +86,7 @@ El cambio climático es uno de los principales retos del agro panameño. El Niñ
 
 - [TVN, 2016 — Sequía El Niño 2015-2016 en Azuero](https://www.tvn-2.com/nacionales/sequia-azuero-el-nino-2015-2016)
 - [MIDA, 2023 — Producción de arroz cae 18%](https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023)
-- [La Prensa, 2024 — Pérdidas por inundaciones en Veraguas](https://www.prensa.com/economia/evaluan-perdidas-en-produccion-de-arroz-maiz-y-ganaderia-por-las-inundaciones/)
-- [La Prensa, 2025 — Boquete: Mida evalúa áreas afectadas tras lluvias](https://www.prensa.com/economia/boquete-mida-inicia-evaluacion-de-areas-afectadas-tras-las-lluvias/)
-- [La Prensa, opinión, 2019 — Horizonte agropecuario (sequía Panamá Este/Darién)](https://www.prensa.com/opinion/Horizonte-agropecuario_0_5380711932.html)
-- [La Prensa, 2019 — MIDA presenta plan de contingencia para el verano](https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html)
+- Las demás fuentes están enlazadas en el texto
 - [MIDA, 2026-11-25 — Extensión agropecuaria y temporada seca en Coclé](../summaries/20261125_midagobpa_extension-agropecuaria-temporada-seca-cocle.md)
 
 ## Ver también

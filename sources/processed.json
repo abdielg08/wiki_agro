@@ -1048,7 +1048,8 @@
     "title": "Marruecos donará 2 mil toneladas de fertilizantes a Panamá en 2027",
     "date": "2026-12-15",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T00:10:40.805342"
   },
   "https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702": {
     "saved_at": "2026-12-25T17:32:47.371739",
@@ -1104,7 +1105,8 @@
     "title": "Aprueban crédito para financiar las bolsas navideñas",
     "date": "2026-11-12",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T00:10:40.805356"
   },
   "https://www.critica.com.pa/nacional/huele-navidad-los-primeros-arboles-naturales-ya-estan-en-panama-519447": {
     "saved_at": "2026-12-25T17:33:38.366041",
@@ -1208,7 +1210,8 @@
     "title": "Impulsan renovación de 10 hectáreas de café robusta en Colón",
     "date": "2026-10-16",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T00:10:40.805327"
   },
   "https://www.panamaamerica.com.pa/sociedad/consorcio-panamericana-de-cannabis-presenta-al-mida-planes-para-cultivo-medicinal-en-panama": {
     "saved_at": "2026-12-25T17:35:50.325849",
@@ -1240,7 +1243,8 @@
     "title": "Productores de arroz en Panamá exigen proyectos de riego y semillas resistentes",
     "date": "2026-10-01",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T00:10:40.805309"
   },
   "https://www.critica.com.pa/nacional/guardar-15-palitos-ima-prepara-500-mil-para-navidad-517278": {
     "saved_at": "2026-12-25T17:36:54.124311",
@@ -1264,7 +1268,8 @@
     "title": "MIDA activa plan de emergencia por $8 . 2 millones para auxiliar a productores ante El Niño y afectaciones climáticas",
     "date": "2026-09-29",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T00:10:40.805272"
   },
   "https://www.critica.com.pa/nacional/estudiantes-de-ciencias-agropecuarias-aplican-tecnicas-en-fincas-de-colon-517070": {
     "saved_at": "2026-12-25T17:37:48.221853",

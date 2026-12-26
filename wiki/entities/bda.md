@@ -2,10 +2,11 @@
 title: BDA — Banco de Desarrollo Agropecuario
 type: entity
 tags: [financiamiento, credito-agricola, banco, pandemia, covid19, digitalizacion]
-last_updated: 2026-05-24
-article_count: 1
+last_updated: 2026-12-26
+article_count: 2
 sources:
   - "https://www.bda.gob.pa/noticias/credito-agropecuario-pandemia-resultados-2021"
+  - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
 related: [topics/credito_financiamiento.md, entities/mida.md, topics/ganaderia_bovina.md, topics/arroz.md]
 ---
 
@@ -34,6 +35,9 @@ El Banco de Desarrollo Agropecuario (BDA) es la institución financiera del Esta
 ### Plan Mulino 2024-2029
 - Refuerzo asignado: **B/. 150 millones** adicionales [MIDA, 2024]
 - Nuevo fondo: crédito jóvenes y mujeres al **3% anual**
+
+### Crédito Suplementario ante El Niño (2026)
+- **2026-11-12**: el Gabinete aprobó hasta **B/. 8 millones** para más de **325 créditos** a micro y pequeños productores rurales [Día a Día, 2026-11-12](https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411) ([resumen](../summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md))
 
 ## Productos Financieros
 - Crédito para cultivos de ciclo corto (arroz, maíz, hortalizas)

@@ -2,8 +2,8 @@
 title: MIDA — Ministerio de Desarrollo Agropecuario
 type: entity
 tags: [gobierno, ministerio, politica-agropecuaria, plan-mulino, semillas, fitosanitario, subsidios, transicion-gobierno, avicultura, presupuesto, ima, iica, cooperacion-internacional, hortalizas, gobernanza]
-last_updated: 2026-12-10
-article_count: 30
+last_updated: 2026-12-26
+article_count: 33
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
@@ -23,6 +23,9 @@ sources:
   - "https://www.prensa.com/economia/Ministro-Valderrama-irregularidades-planilla-Mida_0_5446705379.html"
   - "https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html"
   - "https://mida.gob.pa/2025/06/05/mida-impulsa-el-sector-agropecuario-en-panama-oeste-con-asistencia-tecnica-y-capacitaciones/"
+  - "https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y"
+  - "https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193"
+  - "https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691"
 related: [entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md]
 ---
 
@@ -51,6 +54,11 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 - Riego en Azuero: **25,000 ha** nuevas
 - Presupuesto IDIAP triplicado: B/. 15M → **B/. 45M/año**
 - Plan de Semillas: **40,000 productores** con semillas certificadas
+
+### Acciones Recientes (sep.-dic. 2026)
+- **2026-09-29**: plan de emergencia de **$8.2 millones** ante El Niño para el Arco Seco y Bocas del Toro [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
+- **2026-10-16**: proyecto de renovación de **10 ha** de café robusta en El Congal, Colón [Crítica, 2026-10-16](https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193) ([resumen](../summaries/20261016_critica_renovacion-cafe-robusta-congal-colon.md))
+- **2026-12-15**: donación marroquí de **2,000 toneladas** de fertilizantes prevista para 2027, y Mapa de Fertilidad de los Suelos [Crítica, 2026-12-15](https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691) ([resumen](../summaries/20261215_critica_marruecos-dona-fertilizantes.md))
 
 ### Crisis Arroz 2023
 - Declaró Plan de Emergencia Arrocera ante caída del **18%** en producción (230,000 TM vs. 280,000 TM en 2022) [MIDA, 2023-09-15]
@@ -168,4 +176,4 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 
 - 2021-10-01: publicó nota sobre el crecimiento del café panameño ([resumen](../summaries/20211001_midagobpa_cafe-panama-crecimiento-buen-sabor.md)).
 - 2023-01-16: informe de siembra de arroz, 85,591.4 ha (95.10 % de 90,000 ha) ([resumen](../summaries/20230116_midagobpa_mida-informe-siembra-arroz-2023.md)).
-- 2025-06-19: asistencia técnica a arroceros de Chiriquí, caso Lozada ([resumen](../summaries/wiki/summaries/20250619_midagobpa_asesoria-mida-exito-arrocero-lozada-chiriqui.md)).
+- 2025-06-19: asistencia técnica a arroceros de Chiriquí, caso Lozada ([resumen](../summaries/20250619_midagobpa_asesoria-mida-exito-arrocero-lozada-chiriqui.md)).

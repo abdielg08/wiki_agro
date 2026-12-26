@@ -1783,3 +1783,19 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - Pendientes 0 (75/75 procesados); sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — a las 16:09 UTC el Fetch Diario programado aún no corre en `main` (último #211, 2026-12-24 17:29 UTC, success, 0 artículos). Promover Wiki de las 08:09 UTC success. Días sin descargas nuevas: 4 — **umbral de fallo superado**. GDELT 118 ventanas.
 - **Novedad**: el PR #421 (borrador, rama `claude/fix-fetch-pipeline`) propone el arreglo del fetch. Según su descripción, GDELT se consultaba con `PA` (código FIPS de Paraguay; Panamá es `PM`) y `_save()` descartaba los artículos por no traer texto. La corrida manual de prueba #212 (16:05 UTC, sobre esa rama) seguía en curso al cerrar esta sesión; su resultado no se verificó aquí.
 - **Acción requerida (humana)**: revisar el resultado de #212 y, si trae artículos, mergear el PR #421. Los RSS de IICA y La Prensa (403/429) quedan fuera de ese arreglo.
+
+## 2026-12-26 00:10
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-26] routine | sesión 260 — ingesta de 5 artículos
+- **5 ingestados, 0 falsos positivos en el lote.** Pendientes: 32 → 27.
+  - 2026-09-29 Panamá América — plan de emergencia de $8.2M ante El Niño → cambio_climatico, agua_riego, ganaderia_bovina, mida
+  - 2026-10-01 Panamá América — arroceros exigen riego y semillas resistentes → arroz, agua_riego, cambio_climatico
+  - 2026-10-16 Crítica — renovación de 10 ha de café robusta en Colón → cafe_cacao, mida
+  - 2026-11-12 Día a Día — créditos suplementarios para MIDA, BDA e IMA → credito_financiamiento, subsidios_programas, bda, ima
+  - 2026-12-15 Crítica — Marruecos donará 2,000 t de fertilizantes → subsidios_programas, tecnologia_innovacion, mida
+- **Fetch recuperado**: con el PR #421 mergeado, la corrida programada del 2026-12-25 17:26 UTC (success, commit `b0ef538`) trajo 32 artículos, los primeros procedentes de GDELT. Artículos nuevos hoy (2026-12-26): 0; a las 00:08 UTC el Fetch Diario de hoy aún no corre. Días sin descargas nuevas: 1.
+- Ventanas GDELT v2: 1 de ~40 (2026-09-20 → 2026-12-19). Siguen bloqueados (403/429) los RSS de IICA y La Prensa; DDG sin resultados.
+- **Pendientes a revisar antes de ingestar** (solo por el título, posible falso positivo): árboles de Navidad naturales (Crítica, 2026-11-08), trabajador bananero hallado muerto (Crítica, 2026-11-25), Mulino y el Foro Económico Mundial (Panamá América, 2026-10-23), donaciones de World of Coffee (Crítica y La Prensa, 2026-10-18).
+- Las tres notas sobre moscas estériles (2026-09-21 ×2 y 2026-10-16) cubren hechos relacionados: comprobar duplicados al ingestar.
+- Mantenimiento: enlace roto corregido en `entities/mida.md`; referencias redundantes recortadas en `arroz.md` y `cambio_climatico.md`. `entities/mida.md` (~1,700 palabras) supera el máximo de 800: conviene dividirla.

@@ -2,7 +2,7 @@
 title: Índice del Wiki Agropecuario de Panamá
 type: overview
 tags: [indice, navegacion]
-last_updated: 2026-09-26
+last_updated: 2026-12-26
 article_count: 0
 ---
 
@@ -142,7 +142,12 @@ article_count: 0
 | 2026-09-30 | MIDA | [Viceministro del MIDA visita finca productora de café robusta en Colón](summaries/20260930_midagobpa_viceministro-finca-cafe-robusta-colon.md) | proyecto de café robusta de Anconia Hub, Finca Las Canarias (Colón, >300 msnm) |
 | 2026-11-25 | MIDA | [Fortalecimiento de la extensión agropecuaria y acciones ante la temporada seca marcan jornada del MIDA en Coclé](summaries/20261125_midagobpa_extension-agropecuaria-temporada-seca-cocle.md) | extensión, monitoreo de cultivos y prevención ante la temporada seca en Coclé (solo extracto) |
 | 2019-10-01 | La Prensa | [Panamá empieza exportación de piñas de La Chorrera al mercado chino](summaries/20191001_prensacom_exportacion-pina-chorrera-china.md) | primer contenedor a China, 12.5 contenedores/semana (solo extracto) |
+| 2026-09-29 | Panamá América | [MIDA activa plan de emergencia por $8.2 millones ante El Niño](summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md) | Arco Seco y Bocas del Toro; agua, alimento para ganado e insumos |
+| 2026-10-01 | Panamá América | [Productores de arroz exigen riego y semillas resistentes](summaries/20261001_panamaamerica_arroceros-exigen-riego-semillas.md) | ~63,000 ha sembradas vs. 93,000 proyectadas; urea +80-85% |
+| 2026-10-16 | Crítica | [Renovación de 10 ha de café robusta en Colón](summaries/20261016_critica_renovacion-cafe-robusta-congal-colon.md) | Café clonal en El Congal para 10 productores |
+| 2026-11-12 | Día a Día | [Créditos suplementarios para MIDA, BDA e IMA](summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md) | B/. 51.4M, 8M y 21.6M; incluye bolsas navideñas |
+| 2026-12-15 | Crítica | [Marruecos donará 2,000 toneladas de fertilizantes](summaries/20261215_critica_marruecos-dona-fertilizantes.md) | Entregas en ene-feb y may-jun de 2027 |
 
 ---
 
-*Última actualización del índice: 2026-12-10*
+*Última actualización del índice: 2026-12-26*
