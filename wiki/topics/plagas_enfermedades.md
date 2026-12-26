@@ -3,7 +3,7 @@ title: Plagas y Enfermedades en el Agro Panameño
 type: topic
 tags: [plagas, enfermedades, gusano-cogollero, sigatoka, fusarium, roya, influenza-aviar, mida, idiap, oirsa]
 last_updated: 2026-12-26
-article_count: 6
+article_count: 8
 sources:
   - "https://www.prensa.com/economia/gusano-cogollero-crisis-maiz-panama-2018"
   - "https://www.iica.int/es/prensa/noticias/panama-banana-fusarium-tr4-2022"
@@ -11,7 +11,9 @@ sources:
   - "https://www.prensa.com/economia/mida-refuerza-controles-por-brote-de-influenza-aviar-en-frontera-con-colombia/"
   - "https://www.prensa.com/sociedad/ministerio-de-desarrollo-agropecuario-emite-alerta-zoosanitaria-ante-riesgo-de-influenza-aviar/"
   - "https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627"
-related: [topics/maiz.md, topics/platano_banano.md, topics/cambio_climatico.md, topics/avicultura.md, entities/mida.md, entities/idiap.md, topics/comercio_exterior.md]
+  - "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936"
+  - "https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/"
+related: [topics/maiz.md, topics/platano_banano.md, topics/cambio_climatico.md, topics/avicultura.md, entities/mida.md, entities/idiap.md, topics/comercio_exterior.md, topics/frutas.md]
 ---
 
 # Plagas y Enfermedades en el Agro Panameño
@@ -52,6 +54,11 @@ El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitaria
 - **Julio-septiembre de 2026**: Cuarentena Agropecuaria del MIDA registró **961 intercepciones** de insectos en productos importados, con el pico en septiembre [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627) ([resumen](../summaries/20261016_laestrella_961-plagas-interceptadas-importaciones.md))
 - Una fue una plaga cuarentenaria **A1** (ausente del país): un escarabajo en alimento para mascotas, capaz de afectar productos almacenados
 
+### Mosca del Mediterráneo (*Ceratitis capitata*)
+- **2026-09-21**: se anuncia la liberación de moscas estériles (solo título) [Mi Diario, 2026-09-21](https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/) ([resumen](../summaries/20260921_midiario_panama-liberara-moscas-esteriles.md))
+- **2026-10-16**: primera liberación masiva del país, en Potrerillos Arriba ([Chiriquí](chirique.md)), con pupas de Guatemala y apoyo de FAO, OIRSA y OIEA [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936) ([resumen](../summaries/20261016_laestrella_liberacion-moscas-esteriles-chiriqui.md))
+- El café la hospeda sin sufrir daño; amenaza cítricos, papaya, guayaba y mango
+
 ## Tendencias (2015–2025)
 
 - Emergencia de nuevas plagas exóticas (cogollero, TR4) vinculadas al comercio global
@@ -83,5 +90,6 @@ El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitaria
 - [Plátano y Banano](platano_banano.md)
 - [Cambio Climático](cambio_climatico.md)
 - [Avicultura](avicultura.md)
+- [Frutas](frutas.md)
 - [Comercio Exterior](comercio_exterior.md)
 - [MIDA](../entities/mida.md) | [IDIAP](../entities/idiap.md)

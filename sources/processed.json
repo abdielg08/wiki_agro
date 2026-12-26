@@ -1140,7 +1140,8 @@
     "title": "El legado : cómo comenzó la revolución del café de especialidad en Panamá",
     "date": "2026-10-22",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T16:09:13.345651"
   },
   "https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067": {
     "saved_at": "2026-12-25T17:34:19.141672",
@@ -1172,7 +1173,8 @@
     "title": "Sismo afecta puentes y complica el traslado de arroz a los molinos",
     "date": "2026-10-19",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T16:09:13.345637"
   },
   "https://www.critica.com.pa/nacional/world-coffee-panama-donara-parte-de-sus-ganancias-la-cruz-roja-518265": {
     "saved_at": "2026-12-25T17:35:11.569011",
@@ -1188,7 +1190,8 @@
     "title": "Terremoto en Panamá : Cámara de Comercio y Asociación de Cafés Especiales donarán un porcentaje del World of Coffee Panamá 2026",
     "date": "2026-10-18",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T16:09:13.345623"
   },
   "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936": {
     "saved_at": "2026-12-25T17:35:25.096704",
@@ -1196,7 +1199,8 @@
     "title": "Panamá libera moscas estériles para proteger la producción frutícola y facilitar las exportaciones",
     "date": "2026-10-16",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T16:09:13.345569"
   },
   "https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627": {
     "saved_at": "2026-12-25T17:35:27.276189",
@@ -1222,7 +1226,8 @@
     "title": "Consorcio Panamericana de Cannabis presenta al MIDA planes para cultivo medicinal en Panamá Pacífico",
     "date": "2026-10-16",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T16:09:13.345605"
   },
   "https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789": {
     "saved_at": "2026-12-25T17:36:08.186139",
@@ -1290,7 +1295,8 @@
     "title": "Panamá liberará moscas estériles para combatir plaga que amenaza cultivos de frutas y hortalizas",
     "date": "2026-09-21",
     "source": "midiario.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T16:10:13.279165"
   },
   "https://www.critica.com.pa/nacional/cafe-presidente-cruza-fronteras-y-llega-nueva-york-516770": {
     "saved_at": "2026-12-25T17:39:10.674874",
@@ -1298,7 +1304,8 @@
     "title": "Café Presidente cruza fronteras y llega a Nueva York",
     "date": "2026-09-21",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-26T16:09:17.785492"
   },
   "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-combatir-la-mosca-de-la-fruta-JJ25860955": {
     "saved_at": "2026-12-25T17:39:13.330046",
