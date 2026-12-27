@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-27 (sesión 264)
+last_updated: 2026-12-27 (sesión 265)
 ---
+
+> **Actualización 2026-12-27 (sesión 265, 16:08 UTC)**: Pendientes: 0 (107/107 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-26 16:43 UTC, success, 0 artículos); dentro del retraso habitual. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 2; **mañana se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0. Páginas wiki: 105. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
 > **Actualización 2026-12-27 (sesión 264, 08:10 UTC)**: 6 artículos ingestados, 2 falsos positivos excluidos (ver `log.md`). **Pendientes: 0** (107/107 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-26 16:43 UTC, success, 0 artículos). Con la cola vacía, el avance depende de corregir el límite de tiempo del fetch (ver `log.md`, sesión 263). Ventanas GDELT v2: 1 de ~40. Días sin descargas nuevas: 2. Páginas wiki: 105.
 
