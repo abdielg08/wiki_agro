@@ -2,8 +2,8 @@
 title: Plagas y Enfermedades en el Agro Panameño
 type: topic
 tags: [plagas, enfermedades, gusano-cogollero, sigatoka, fusarium, roya, influenza-aviar, mida, idiap, oirsa]
-last_updated: 2026-12-26
-article_count: 8
+last_updated: 2026-12-27
+article_count: 10
 sources:
   - "https://www.prensa.com/economia/gusano-cogollero-crisis-maiz-panama-2018"
   - "https://www.iica.int/es/prensa/noticias/panama-banana-fusarium-tr4-2022"
@@ -13,7 +13,9 @@ sources:
   - "https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627"
   - "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936"
   - "https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/"
-related: [topics/maiz.md, topics/platano_banano.md, topics/cambio_climatico.md, topics/avicultura.md, entities/mida.md, entities/idiap.md, topics/comercio_exterior.md, topics/frutas.md]
+  - "https://www.panamaamerica.com.pa/economia/liberan-moscas-del-mediterraneo-esteriles-en-potrerillos-1280846"
+  - "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-combatir-la-mosca-de-la-fruta-JJ25860955"
+related: [topics/maiz.md, topics/platano_banano.md, topics/cambio_climatico.md, topics/avicultura.md, entities/mida.md, entities/idiap.md, topics/comercio_exterior.md, topics/frutas.md, entities/fao_panama.md]
 ---
 
 # Plagas y Enfermedades en el Agro Panameño
@@ -55,8 +57,8 @@ El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitaria
 - Una fue una plaga cuarentenaria **A1** (ausente del país): un escarabajo en alimento para mascotas, capaz de afectar productos almacenados
 
 ### Mosca del Mediterráneo (*Ceratitis capitata*)
-- **2026-09-21**: se anuncia la liberación de moscas estériles (solo título) [Mi Diario, 2026-09-21](https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/) ([resumen](../summaries/20260921_midiario_panama-liberara-moscas-esteriles.md))
-- **2026-10-16**: primera liberación masiva del país, en Potrerillos Arriba ([Chiriquí](chirique.md)), con pupas de Guatemala y apoyo de FAO, OIRSA y OIEA [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936) ([resumen](../summaries/20261016_laestrella_liberacion-moscas-esteriles-chiriqui.md))
+- **2026-09-21**: se anuncia la liberación de moscas estériles para validar la técnica en Panamá (proyecto PAN 5031) [La Estrella de Panamá, 2026-09-21](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-combatir-la-mosca-de-la-fruta-JJ25860955) ([resumen](../summaries/20260921_laestrella_anuncio-moscas-esteriles-pan5031.md)); [Mi Diario, 2026-09-21](https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/) ([resumen](../summaries/20260921_midiario_panama-liberara-moscas-esteriles.md))
+- **2026-10-16**: primera liberación masiva del país, en Potrerillos Arriba ([Chiriquí](chirique.md)), con pupas de Guatemala y apoyo de FAO, OIRSA y OIEA [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936) ([resumen](../summaries/20261016_laestrella_liberacion-moscas-esteriles-chiriqui.md)); [Panamá América, 2026-10-21](https://www.panamaamerica.com.pa/economia/liberan-moscas-del-mediterraneo-esteriles-en-potrerillos-1280846) ([resumen](../summaries/20261021_panamaamerica_moscas-esteriles-potrerillos.md))
 - El café la hospeda sin sufrir daño; amenaza cítricos, papaya, guayaba y mango
 
 ## Tendencias (2015–2025)
@@ -92,4 +94,4 @@ El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitaria
 - [Avicultura](avicultura.md)
 - [Frutas](frutas.md)
 - [Comercio Exterior](comercio_exterior.md)
-- [MIDA](../entities/mida.md) | [IDIAP](../entities/idiap.md)
+- [MIDA](../entities/mida.md) | [IDIAP](../entities/idiap.md) | [FAO](../entities/fao_panama.md)
