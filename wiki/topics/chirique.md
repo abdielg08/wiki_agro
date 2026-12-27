@@ -2,13 +2,16 @@
 title: Chiriquí — Agro en la Principal Zona Agrícola de Panamá
 type: topic
 tags: [chiriqui, boquete, hortalizas, cafe, ganaderia, mida, cambio-climatico, covid19]
-last_updated: 2026-12-26
-article_count: 6
+last_updated: 2026-12-27
+article_count: 9
 sources:
   - "https://www.prensa.com/economia/boquete-mida-inicia-evaluacion-de-areas-afectadas-tras-las-lluvias/"
   - "https://www.prensa.com/provincias/fijan-medidas-para-prevenir-casos-de-la-covid-19-en-la-proxima-cosecha-de-cafe/"
   - "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936"
-related: [topics/cambio_climatico.md, topics/hortalizas.md, topics/cafe_cacao.md, entities/mida.md, topics/plagas_enfermedades.md]
+  - "https://www.panamaamerica.com.pa/variedades/idalides-calderon-una-heroina-del-agro-recibe-reconocimiento-de-la-fao-1267668"
+  - "https://www.panamaamerica.com.pa/economia/liberan-moscas-del-mediterraneo-esteriles-en-potrerillos-1280846"
+  - "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-combatir-la-mosca-de-la-fruta-JJ25860955"
+related: [topics/cambio_climatico.md, topics/hortalizas.md, topics/cafe_cacao.md, entities/mida.md, topics/plagas_enfermedades.md, topics/seguridad_alimentaria.md, entities/fao_panama.md]
 ---
 
 # Chiriquí — Agro en la Principal Zona Agrícola de Panamá
@@ -19,7 +22,8 @@ Chiriquí es la principal provincia agrícola de Panamá, con producción divers
 
 ## Hechos Clave
 
-- **2026-10-16**: Potrerillos Arriba acoge la primera liberación masiva de moscas del Mediterráneo estériles del país (ver [Plagas y Enfermedades](plagas_enfermedades.md)) [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936) ([resumen](../summaries/20261016_laestrella_liberacion-moscas-esteriles-chiriqui.md))
+- **2026-10-20**: la FAO reconoce a Idalides Calderón, de Barú, fundadora de una asociación de unas **18 agroartesanas** y presidenta de una red de cerca de 3,000 productoras rurales [Panamá América, 2026-10-20](https://www.panamaamerica.com.pa/variedades/idalides-calderon-una-heroina-del-agro-recibe-reconocimiento-de-la-fao-1267668) ([resumen](../summaries/20261020_panamaamerica_idalides-calderon-reconocimiento-fao.md))
+- **2026-10-16**: Potrerillos Arriba acoge la primera liberación masiva de moscas del Mediterráneo estériles del país (ver [Plagas y Enfermedades](plagas_enfermedades.md)) [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936) ([resumen](../summaries/20261016_laestrella_liberacion-moscas-esteriles-chiriqui.md)); [Panamá América, 2026-10-21](https://www.panamaamerica.com.pa/economia/liberan-moscas-del-mediterraneo-esteriles-en-potrerillos-1280846) ([resumen](../summaries/20261021_panamaamerica_moscas-esteriles-potrerillos.md)). El proyecto PAN 5031 ya se había anunciado en septiembre [La Estrella de Panamá, 2026-09-21](https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-combatir-la-mosca-de-la-fruta-JJ25860955) ([resumen](../summaries/20260921_laestrella_anuncio-moscas-esteriles-pan5031.md))
 - **2023-11-22**: el MIDA Chiriquí reporta la siembra de **19,313 ha de arroz** en la provincia y el avance de la cosecha (solo extracto; cifra adicional truncada en la fuente) [MIDA, 2023-11-22](https://mida.gob.pa/2023/11/22/avanza-la-cosecha-de-arroz-en-chiriqui/)
 - **2025-06-19**: el MIDA destaca que su asistencia técnica contribuye al éxito de productores arroceros en Chiriquí (caso del productor Lozada; solo extracto, sin cifras) [MIDA, 2025-06-19](https://mida.gob.pa/2025/06/19/asesoria-del-mida-contribuye-al-exito-arrocero-del-productor-lozada-en-chiriqui/)
 - **Octubre 2025**: lluvias intensas afectaron Chiriquí, con impacto reportado en el distrito de **Boquete**; técnicos del MIDA se trasladaron a evaluar en campo las plantaciones agropecuarias afectadas [La Prensa, 2025-10-07](https://www.prensa.com/economia/boquete-mida-inicia-evaluacion-de-areas-afectadas-tras-las-lluvias/)
@@ -47,4 +51,5 @@ Chiriquí es la principal provincia agrícola de Panamá, con producción divers
 
 - [Cambio Climático](cambio_climatico.md)
 - [Café y Cacao](cafe_cacao.md)
-- [MIDA](../entities/mida.md)
+- [Seguridad Alimentaria](seguridad_alimentaria.md)
+- [MIDA](../entities/mida.md) | [FAO](../entities/fao_panama.md)

@@ -2,11 +2,12 @@
 title: Azuero — Ganadería, Sequía Estructural y Arroz
 type: topic
 tags: [azuero, los-santos, herrera, sequia, ganaderia, arroz]
-last_updated: 2026-12-26
-article_count: 2
+last_updated: 2026-12-27
+article_count: 3
 sources:
   - "https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html"
   - "https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384"
+  - "https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067"
 related: [topics/cambio_climatico.md, topics/agua_riego.md, topics/ganaderia_bovina.md, topics/arroz.md, entities/mida.md, topics/frutas.md]
 ---
 
@@ -22,6 +23,7 @@ Azuero (provincias de Los Santos y Herrera) es la región agropecuaria panameña
 - El Niño 2015-2016: más de **15,000 cabezas de ganado** murieron por deshidratación y falta de forraje en Azuero; **65%** de caída en rendimientos de arroz en Los Santos [TVN, 2016-03-01] (ver [Cambio Climático](cambio_climatico.md))
 - El Plan Nacional Agropecuario 2024-2029 destina **25,000 hectáreas** nuevas de riego con foco en Azuero (ver [Políticas Agropecuarias](politicas_agropecuarias.md))
 - **2026-10-09**: un terremoto hundió el suelo en **Isla Cañas** y el mar cubrió campos listos para cosechar; quedaron arena y sal. La agricultura fue afectada «casi al 100%», según un morador; se perdieron sandía, arroz y maíz, sin pérdidas totales contabilizadas [La Estrella de Panamá, 2026-11-25](https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384) ([resumen](../summaries/20261125_laestrella_isla-canas-campos-salados-terremoto.md))
+- **2026-10-22**: Azuero concentra **2,400 de los 2,750** productores de leche grado C que dependen de la compra estatal de queso, según Proleche. En **Tonosí**, los cortes de luz y vías tras el terremoto causaron la pérdida de 35,000 litros de leche [Panamá América, 2026-10-22](https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067) ([resumen](../summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md))
 
 ## Retos
 

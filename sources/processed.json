@@ -1138,7 +1138,8 @@
     "title": "Mulino se reúne con CEO globales del Foro Económico Mundial para impulsar inversiones en energía , logística y centros de datos",
     "date": "2026-10-23",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T08:10:18.637033"
   },
   "https://www.prensa.com/economia/el-legado-como-comenzo-la-revolucion-del-cafe-de-especialidad-en-panama/": {
     "saved_at": "2026-12-25T17:34:16.827060",
@@ -1155,7 +1156,8 @@
     "title": "Ganaderos de Azuero responden a Betserai Richards :  Con el pan de los productores no se hace politiquería  ",
     "date": "2026-10-22",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T08:10:18.636986"
   },
   "https://www.panamaamerica.com.pa/economia/liberan-moscas-del-mediterraneo-esteriles-en-potrerillos-1280846": {
     "saved_at": "2026-12-25T17:34:35.451934",
@@ -1163,7 +1165,8 @@
     "title": "Liberan moscas del Mediterráneo estériles en Potrerillos",
     "date": "2026-10-21",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T08:10:18.281425"
   },
   "https://www.panamaamerica.com.pa/variedades/idalides-calderon-una-heroina-del-agro-recibe-reconocimiento-de-la-fao-1267668": {
     "saved_at": "2026-12-25T17:34:48.978572",
@@ -1171,7 +1174,8 @@
     "title": "Idalides Calderón , una heroína del agro , recibe reconocimiento de la FAO",
     "date": "2026-10-20",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T08:10:18.281411"
   },
   "https://www.critica.com.pa/nacional/sismo-afecta-puentes-y-complica-el-traslado-de-arroz-los-molinos-518286": {
     "saved_at": "2026-12-25T17:35:09.527628",
@@ -1188,7 +1192,8 @@
     "title": "World of Coffee Panamá donará parte de sus ganancias a la Cruz Roja",
     "date": "2026-10-18",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T08:10:18.281396"
   },
   "https://www.prensa.com/economia/terremoto-en-panama-camara-de-comercio-y-asociacion-de-cafes-especiales-donaran-un-porcentaje-del-world-of-coffee-panama-2026/": {
     "saved_at": "2026-12-25T17:35:13.175054",
@@ -1241,7 +1246,8 @@
     "title": "IMA aclara que compra de queso nacional no utiliza fondos de emergencia por sismo",
     "date": "2026-10-15",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T08:10:18.281379"
   },
   "https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento": {
     "saved_at": "2026-12-25T17:36:23.308159",
@@ -1267,7 +1273,8 @@
     "title": " ¡ A guardar $15 palitos ! IMA prepara 500 mil para Navidad",
     "date": "2026-09-30",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T08:10:18.281342"
   },
   "https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288": {
     "saved_at": "2026-12-25T17:36:56.431543",
@@ -1320,7 +1327,8 @@
     "title": "Panamá libera moscas estériles para combatir la mosca de la fruta",
     "date": "2026-09-21",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T08:10:18.637059"
   },
   "_gdelt_windows_v2": [
     "20260920_20261219"

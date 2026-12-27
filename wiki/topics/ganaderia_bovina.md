@@ -2,12 +2,14 @@
 title: Ganadería Bovina en Panamá
 type: topic
 tags: [ganaderia-bovina, hato-ganadero, panama-este, darien, azuero, sequia]
-last_updated: 2026-12-26
-article_count: 2
+last_updated: 2026-12-27
+article_count: 4
 sources:
   - "https://www.prensa.com/opinion/Horizonte-agropecuario_0_5380711932.html"
   - "https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y"
-related: [topics/cambio_climatico.md, topics/darien_comarca.md, topics/azuero.md]
+  - "https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789"
+  - "https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067"
+related: [topics/cambio_climatico.md, topics/darien_comarca.md, topics/azuero.md, topics/precios_mercados.md, entities/ima.md]
 ---
 
 # Ganadería Bovina en Panamá
@@ -24,6 +26,12 @@ La ganadería bovina panameña se concentra de forma importante en Panamá Este 
 - El texto de 2019 sobre Panamá Este/Darién no detalla pérdidas económicas ni mortalidad específica de esa sequía — se documenta esta limitación en vez de especular
 - **2026-09-29**: el plan de emergencia del MIDA ante El Niño destina **$2.4 millones** a heno, henolaje, silo de maíz, melaza y alfalfa para **3,106 ganaderos**, más maquinaria y herramientas [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
 
+### Leche y Queso (2026)
+- **2026-10-15**: el IMA compra queso nacional a través de APROQUELPA con **B/. 1.5 millones** del MIDA, para evitar pérdidas de leche y caídas de precio [La Estrella de Panamá, 2026-10-15](https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789) ([resumen](../summaries/20261015_laestrella_ima-compra-queso-nacional.md))
+- **2026-10-22**: unos **2,750 productores de leche grado C** (2,400 en Azuero) dependen de esas compras, según Proleche. Anagán atribuye el excedente a que Nestlé dejó de comprar a más de 350 lecheros en 2025 [Panamá América, 2026-10-22](https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067) ([resumen](../summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md))
+- **Versiones opuestas**: el IMA habla de sobreproducción; Anagán la niega y señala las importaciones y los sucedáneos
+- El terremoto causó en **Tonosí** la pérdida de 35,000 litros de leche y la muerte de más de 10 reses, según Anagán
+
 ## Regiones Ganaderas Principales
 
 - **Panamá Este y Darién**: ~30% del hato nacional (2019), agricultura de frontera
@@ -31,6 +39,7 @@ La ganadería bovina panameña se concentra de forma importante en Panamá Este 
 
 ## Retos
 
+- Costo de producir leche grado C superior al precio de venta, según los productores (2026)
 - Alta concentración regional del hato (Panamá Este/Darién, Azuero) que amplifica el impacto de sequías localizadas
 - Falta de sistemas de alerta temprana y de abastecimiento hídrico de emergencia para ganado en zonas de frontera
 - Fuentes disponibles (2019) severamente truncadas: no permiten cuantificar pérdidas de la sequía 2018-2019 en Panamá Este/Darién
@@ -40,4 +49,5 @@ La ganadería bovina panameña se concentra de forma importante en Panamá Este 
 - [Cambio Climático](cambio_climatico.md)
 - [Darién y Comarcas](darien_comarca.md)
 - [Azuero](azuero.md)
-- [MIDA](../entities/mida.md)
+- [Precios y Mercados](precios_mercados.md)
+- [MIDA](../entities/mida.md) | [IMA](../entities/ima.md)
