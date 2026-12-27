@@ -1057,7 +1057,8 @@
     "title": "Panamá activa escudo institucional para que sus productos agrícolas no pierdan el mercado europeo",
     "date": "2026-11-28",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T00:10:08.542731"
   },
   "https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597": {
     "saved_at": "2026-12-25T17:32:54.071190",
@@ -1074,7 +1075,8 @@
     "title": "Pescadores denuncian restricciones en áreas protegidas y piden diálogo con MiAmbiente",
     "date": "2026-11-26",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T00:10:08.542717"
   },
   "https://www.panamaamerica.com.pa/provincias/guandu-de-veraguas-llegara-merca-panama-y-supermercados-desde-diciembre-1282536": {
     "saved_at": "2026-12-25T17:33:07.356382",
@@ -1082,7 +1084,8 @@
     "title": "Guandú de Veraguas llegará a Merca Panamá y supermercados desde diciembre",
     "date": "2026-11-25",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T00:10:08.542700"
   },
   "https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384": {
     "saved_at": "2026-12-25T17:33:13.463141",
@@ -1099,7 +1102,8 @@
     "title": "Hallan muerto a trabajador bananero en finca de Changuinola",
     "date": "2026-11-25",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T00:10:08.542666"
   },
   "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411": {
     "saved_at": "2026-12-25T17:33:30.977372",
@@ -1116,7 +1120,8 @@
     "title": " ¡ Huele a Navidad ! Los primeros árboles naturales ya están en Panamá",
     "date": "2026-11-08",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T00:09:04.321817"
   },
   "https://www.prensa.com/vivir/entre-puertos-cultivos-y-urbanizaciones-la-presion-sobre-los-manglares-panamenos/": {
     "saved_at": "2026-12-25T17:33:44.568409",
@@ -1124,7 +1129,8 @@
     "title": "Entre puertos , cultivos y urbanizaciones : la presión sobre los manglares panameños",
     "date": "2026-11-06",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T00:09:04.169234"
   },
   "https://www.panamaamerica.com.pa/economia/mulino-se-reune-con-ceo-globales-del-foro-economico-mundial-para-impulsar-inversiones-en-energia-logistica-y-centros-de-datos-1281099": {
     "saved_at": "2026-12-25T17:34:05.666535",
@@ -1287,7 +1293,8 @@
     "title": "Estudiantes de Ciencias Agropecuarias aplican técnicas en fincas de Colón",
     "date": "2026-09-27",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-27T00:10:08.542744"
   },
   "https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/": {
     "saved_at": "2026-12-25T17:39:08.869620",

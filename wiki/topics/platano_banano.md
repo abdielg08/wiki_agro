@@ -2,10 +2,11 @@
 title: Plátano y Banano en Panamá
 type: topic
 tags: [platano, banano, exportaciones, sigatoka, fusarium, bocas-del-toro, chiquita, tr4, iica]
-last_updated: 2026-05-24
-article_count: 1
+last_updated: 2026-12-27
+article_count: 2
 sources:
   - "https://www.iica.int/es/prensa/noticias/panama-banana-fusarium-tr4-2022"
+  - "https://www.critica.com.pa/sucesos/hallan-muerto-trabajador-bananero-en-finca-de-changuinola-520449"
 related: [topics/plagas_enfermedades.md, topics/comercio_exterior.md, entities/mida.md, entities/idiap.md, entities/iica_panama.md]
 ---
 
@@ -41,6 +42,9 @@ El banano y el plátano son cultivos de alta importancia económica y social en 
 - El Cavendish (variedad dominante en exportación) **no tiene resistencia genética** al TR4
 - Medidas preventivas: inspecciones semanales en fronteras, restricción de material vegetal de zonas afectadas
 - Un brote sería devastador para Bocas del Toro dado su alta dependencia económica del banano
+
+### Seguridad Laboral en Fincas Bananeras (2026)
+- **2026-11-24**: un trabajador fue hallado muerto en una finca de Changuinola (Bocas del Toro) tras labores de fumigación, según compañeros. El sindicato Sitraibana pide aclarar si hubo intoxicación; causa **sin determinar** a la fecha de la nota [Crítica, 2026-11-25](https://www.critica.com.pa/sucesos/hallan-muerto-trabajador-bananero-en-finca-de-changuinola-520449) ([resumen](../summaries/20261125_critica_muerte-trabajador-bananero-changuinola.md))
 
 ### Sigatoka Negra (*Mycosphaerella fijiensis*)
 - Afecta plantaciones en todo el país de forma crónica
