@@ -1884,3 +1884,9 @@ INGEST: 3 artículos marcados como ingestados por sesión Claude Code
 - **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (última corrida: 2026-12-26 16:43 UTC, success, 0 artículos). Días sin descargas nuevas: 2. Ventanas GDELT v2: 1 de ~40.
 - **Sigue sin corregirse** el límite de tiempo que descarta los artículos de GDELT (sesión 263). Con 0 pendientes, si la corrida de hoy vuelve a guardar 0, la próxima sesión no tendrá qué ingestar. Requiere un cambio en `scripts/` y `config/`, fuera del alcance de esta routine.
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md`, `topics/arroz.md` y `topics/cambio_climatico.md` por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).
+
+## [2026-12-27] routine | sesión 265 — diagnóstico (0 pendientes)
+- Pendientes: 0 (107/107 procesados). Sin ingesta ni falsos positivos: la cola quedó vacía en la sesión 264.
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 16:08 UTC (las dos últimas corridas empezaron a las 16:43 y 17:26 UTC). Días sin descargas nuevas: 2. Ventanas GDELT v2: 1 de ~40 (`20260920_20261219`), sin avance.
+- **Causa confirmada en el log de la corrida 51977190370 (2026-12-26)**: dos ventanas GDELT bloqueadas (403/429) consumieron unos 13 de los 15 minutos; la tercera terminó con el plazo vencido y no se guardó nada. IICA y La Prensa también devolvieron 403/429. `scripts/` y `config/` no han cambiado desde el PR #421 y no hay un PR abierto reciente que lo corrija.
+- **Requiere intervención humana**: el arreglo (sesión 263) consiste en acotar los reintentos por ventana y no descartar un lote ya descargado, en `iter_gdelt_windows` (`scripts/fetch_news.py:463`). Alternativa rápida: subir `max_minutes` en `config/sources.yaml:244`.
