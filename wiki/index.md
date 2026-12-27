@@ -2,7 +2,7 @@
 title: Índice del Wiki Agropecuario de Panamá
 type: overview
 tags: [indice, navegacion]
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 article_count: 0
 ---
 
@@ -40,7 +40,7 @@ article_count: 0
 | [ganaderia_bovina.md](topics/ganaderia_bovina.md) | Cría, leche, carne; regiones ganaderas |
 | [porcicultura.md](topics/porcicultura.md) | Producción porcina nacional |
 | [avicultura.md](topics/avicultura.md) | Pollos de engorde, huevos, industria avícola |
-| [acuicultura_pesca.md](topics/acuicultura_pesca.md) | Camarones, tilapia, pesca artesanal |
+| [acuicultura_pesca.md](topics/acuicultura_pesca.md) | Pesca artesanal e industrial, áreas protegidas, arroz con peces |
 
 ### Retos Sectoriales
 | Página | Descripción |
@@ -157,7 +157,12 @@ article_count: 0
 | 2026-10-16 | Panamá América | [Consorcio presenta al MIDA planes de cannabis medicinal](summaries/20261016_panamaamerica_consorcio-cannabis-medicinal-mida.md) | Cultivo en interiores en Panamá Pacífico; pide importar semillas |
 | 2026-10-19 | Crítica | [Sismo afecta puentes y complica el traslado de arroz](summaries/20261019_critica_sismo-puentes-traslado-arroz-veraguas.md) | Mariato y Soná, Veraguas; cultivos sin daños devastadores |
 | 2026-10-22 | La Prensa | [El legado: la revolución del café de especialidad](summaries/20261022_prensacom_legado-cafe-especialidad.md) | Solo título |
+| 2026-09-27 | Crítica | [Estudiantes de Zootecnia practican en fincas ovinas y caprinas](summaries/20260927_critica_estudiantes-zootecnia-ovinos-caprinos.md) | Universidad de Panamá; Caimitillo y Salamanca (Colón) |
+| 2026-11-25 | Crítica | [Muere un trabajador en una finca bananera de Changuinola](summaries/20261125_critica_muerte-trabajador-bananero-changuinola.md) | Causa sin determinar; Sitraibana pide aclararla |
+| 2026-11-25 | Panamá América | [Guandú de Cañaveral llegará a Merca Panamá](summaries/20261125_panamaamerica_guandu-canaveral-merca-panama.md) | 2,200 quintales proyectados en 44 ha, Veraguas |
+| 2026-11-26 | Panamá América | [Pescadores denuncian restricciones en áreas protegidas](summaries/20261126_panamaamerica_pescadores-restricciones-areas-protegidas.md) | Fenapesca pide diálogo con MiAmbiente; costos por El Niño |
+| 2026-11-28 | Panamá América | [Panamá crea la Comisión EUDR](summaries/20261128_panamaamerica_comision-eudr-mercado-europeo.md) | Decreto 18: café, cacao y otros libres de deforestación para la UE |
 
 ---
 
-*Última actualización del índice: 2026-12-26*
+*Última actualización del índice: 2026-12-27*

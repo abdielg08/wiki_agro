@@ -2,8 +2,8 @@
 title: "Veraguas — Diversidad Productiva y Caminos de Producción"
 type: topic
 tags: [veraguas, calobre, santa-fe, atalaya, arroz, maiz, guandu, caminos-de-produccion]
-last_updated: 2026-12-26
-article_count: 6
+last_updated: 2026-12-27
+article_count: 7
 sources:
   - "https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597"
   - "https://www.prensa.com/economia/evaluan-perdidas-en-produccion-de-arroz-maiz-y-ganaderia-por-las-inundaciones/"
@@ -11,6 +11,7 @@ sources:
   - "https://mida.gob.pa/2026/07/10/productores-de-guandu-morado-en-veraguas-logran-la-venta-de-cosecha/"
   - "https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento"
   - "https://www.critica.com.pa/nacional/sismo-afecta-puentes-y-complica-el-traslado-de-arroz-los-molinos-518286"
+  - "https://www.panamaamerica.com.pa/provincias/guandu-de-veraguas-llegara-merca-panama-y-supermercados-desde-diciembre-1282536"
 related: [topics/precios_mercados.md, topics/arroz.md, topics/maiz.md, topics/cambio_climatico.md, topics/credito_financiamiento.md, entities/mida.md]
 ---
 
@@ -20,6 +21,7 @@ related: [topics/precios_mercados.md, topics/arroz.md, topics/maiz.md, topics/ca
 En las fuentes del wiki, Veraguas aparece con arroz, maíz, ganadería y guandú, y con un peso importante de pequeños productores. Sus problemas documentados son las lluvias intensas y el mal estado de los caminos en la zona montañosa, que impide sacar las cosechas.
 
 ## Hechos Clave
+- **2026-11-25**: la Asociación de Productores de Cañaveral (48 miembros) proyecta **2,200 quintales de guandú** en unas 44 ha para Merca Panamá y tres cadenas de supermercados [Panamá América, 2026-11-25](https://www.panamaamerica.com.pa/provincias/guandu-de-veraguas-llegara-merca-panama-y-supermercados-desde-diciembre-1282536) ([resumen](../summaries/20261125_panamaamerica_guandu-canaveral-merca-panama.md))
 - **2026-11-27**: productores de El Alto de Santa Fe, Gatuncito y Chitra (Calobre) pierden cada año parte de sus cosechas por caminos intransitables; el MOP anuncia un plan de verano sin confirmar asfalto [Crítica, 2026-11-27](https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597) ([resumen](../summaries/20261127_critica_caminos-destruidos-cosechas-veraguas.md))
 - **2026-10-19**: puentes dañados por el terremoto del 9 de octubre impiden el paso de camiones pesados en **Mariato y Soná** y complican llevar el arroz a los molinos [Crítica, 2026-10-19](https://www.critica.com.pa/nacional/sismo-afecta-puentes-y-complica-el-traslado-de-arroz-los-molinos-518286) ([resumen](../summaries/20261019_critica_sismo-puentes-traslado-arroz-veraguas.md))
 - **2026-10-01**: el BDA recuperó **$3.0 millones** de cartera en la provincia entre enero y agosto de 2026 [Panamá América, 2026-10-01](https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento)

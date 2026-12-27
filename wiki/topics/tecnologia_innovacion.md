@@ -2,13 +2,14 @@
 title: Tecnología e Innovación en el Agro Panameño
 type: topic
 tags: [tecnologia, innovacion, agricultura-precision, agricultura-vertical, trazabilidad, iica, exportacion, politica-agropecuaria]
-last_updated: 2026-12-26
-article_count: 6
+last_updated: 2026-12-27
+article_count: 7
 sources:
   - "https://www.prensa.com/opinion/panama-de-la-agricultura-de-subsistencia-a-la-agricultura-de-precision-exportadora/"
   - "https://www.prensa.com/sociedad/agricultura-vertical-revoluciona-cultivo-en-panama-lechuga-en-30-dias-sin-sol-ni-tierra/"
   - "https://www.prensa.com/impresa/economia/rol-trazabilidad-agricultura-moderna_0_5358214179.html"
   - "https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691"
+  - "https://www.critica.com.pa/nacional/estudiantes-de-ciencias-agropecuarias-aplican-tecnicas-en-fincas-de-colon-517070"
 related: [topics/politicas_agropecuarias.md, topics/subsidios_programas.md, topics/hortalizas.md, topics/comercio_exterior.md, entities/mida.md, entities/idiap.md, entities/iica_panama.md]
 ---
 
@@ -25,6 +26,7 @@ Un debate recurrente en la política agropecuaria panameña es si el sector pued
 - **Julio 2019**: una nota anterior ya planteaba la **trazabilidad de alimentos** como requisito creciente de los consumidores internacionales, señal temprana de la presión tecnológica hacia la agricultura de exportación; el texto disponible se corta al introducir el caso panameño, sin precisar el nivel de adopción [La Prensa, 2019-07-26](https://www.prensa.com/impresa/economia/rol-trazabilidad-agricultura-moderna_0_5358214179.html) (ver [Comercio Exterior](comercio_exterior.md))
 - 2026-06-12: plan piloto del MIDA en Panamá Este combina arroz y cría de peces sin agroquímicos [MIDA, 2026-06-12](https://mida.gob.pa/2026/06/12/85651/)
 - **2026-12-15**: la cooperación con Marruecos incluye avances en el **Mapa de Fertilidad de los Suelos de Panamá**, bajo coordinación técnica del MIDA [Crítica, 2026-12-15](https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691) ([resumen](../summaries/20261215_critica_marruecos-dona-fertilizantes.md))
+- **2026-09-27**: unos 25 estudiantes de Zootecnia de la Universidad de Panamá practican evaluación sanitaria (FAMACHA) y ecografía de gestación en ovinos, y manejo caprino, en Panamá Norte y Colón [Crítica, 2026-09-27](https://www.critica.com.pa/nacional/estudiantes-de-ciencias-agropecuarias-aplican-tecnicas-en-fincas-de-colon-517070) ([resumen](../summaries/20260927_critica_estudiantes-zootecnia-ovinos-caprinos.md))
 
 ## Tendencias (2015–2025)
 

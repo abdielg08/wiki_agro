@@ -1837,3 +1837,26 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - **Solo título**: `prensa.com` y `midiario.com` no se pudieron abrir desde esta sesión (la política de red bloquea ambos dominios, 403 del proxy). Se registró únicamente lo que dice cada título.
 - **Fetch**: artículos nuevos hoy: 0. A las 16:09 UTC el Fetch Diario de hoy aún no aparece en GitHub Actions (cron 11:00 UTC; última corrida: 2026-12-25 17:26 UTC, success, 32 artículos). Está dentro del retraso habitual (hasta ~20 UTC). Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40.
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261) y `entities/mida.md` (~1,770 palabras) y `topics/arroz.md` (~885) por encima de 800 palabras.
+
+## 2026-12-27 00:10
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-27] routine | sesión 263 — ingesta de 5 artículos, 2 excluidos
+- **5 ingestados, 2 excluidos.** Pendientes: 15 → 8.
+  - 2026-11-25 Crítica — muerte de un trabajador en finca bananera de Changuinola → platano_banano. Es nota de sucesos; se ingestó por la seguridad laboral en fumigación bananera y el reclamo de Sitraibana. Causa sin determinar; se omite el nombre de la persona.
+  - 2026-11-25 Panamá América — guandú de Cañaveral a Merca Panamá → veraguas, precios_mercados, mida
+  - 2026-11-26 Panamá América — Fenapesca y áreas marinas protegidas → acuicultura_pesca (**página nueva**; el índice ya la enlazaba sin que existiera)
+  - 2026-11-28 Panamá América — Comisión EUDR (Decreto Ejecutivo No. 18) → comercio_exterior, cafe_cacao, politicas_agropecuarias, mida
+  - 2026-09-27 Crítica — estudiantes de Zootecnia en fincas ovinas y caprinas → tecnologia_innovacion
+- **EXCLUIDOS (sin página en el wiki)**:
+  - FALSO POSITIVO: 2026-11-08 Crítica — árboles de Navidad naturales. Trata de la importación de pinos ornamentales de Canadá y EE. UU.; no es producción panameña (solo menciona la inspección fitosanitaria del MIDA). https://www.critica.com.pa/nacional/huele-navidad-los-primeros-arboles-naturales-ya-estan-en-panama-519447
+  - RELEVANCIA NO VERIFICABLE: 2026-11-06 La Prensa — presión sobre los manglares. Solo título, de enfoque ambiental; `prensa.com` está bloqueado por la política de red de la sesión. https://www.prensa.com/vivir/entre-puertos-cultivos-y-urbanizaciones-la-presion-sobre-los-manglares-panamenos/
+  - Ambos se marcaron como procesados para sacarlos de la cola, por lo que `stats` los suma como «ingestados».
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario del 2026-12-27 aún no corre (00:10 UTC). El del 2026-12-26 sí corrió (16:43 UTC, success) pero guardó **0 artículos**. Días sin descargas nuevas: 2. Ventanas GDELT v2: 1 de ~40, sin avance.
+- **PROBLEMA EN EL BACKFILL (no corregido, requiere cambio en `scripts/`)**. En esa corrida:
+  - Las ventanas 2026-06-21→09-19 y 2026-03-22→06-20 fallaron por 403/429 de GDELT tras 9 y 4 minutos de reintentos.
+  - La ventana 2025-12-21→2026-03-21 devolvió **447 artículos y se descartaron todos**: el límite `max_minutes: 15` (`config/sources.yaml:244`) ya había vencido y `iter_gdelt_windows` (`scripts/fetch_news.py`) lo comprueba antes de entregar el primero.
+  - Puede repetirse en cada corrida mientras GDELT limite las consultas: las ventanas recientes consumen el tiempo antes de guardar nada.
+  - Arreglo propuesto: contar el tiempo de guardado aparte del de consulta (o garantizar un mínimo de artículos por lote) y acotar los reintentos por ventana.
+- **Pendientes a revisar antes de ingestar**: Mulino y el Foro Económico Mundial (Panamá América, 2026-10-23), World of Coffee (Crítica, 2026-10-18).
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md`, `topics/arroz.md` y `topics/cambio_climatico.md` por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro, fao_panama).

@@ -2,8 +2,8 @@
 title: MIDA — Ministerio de Desarrollo Agropecuario
 type: entity
 tags: [gobierno, ministerio, politica-agropecuaria, plan-mulino, semillas, fitosanitario, subsidios, transicion-gobierno, avicultura, presupuesto, ima, iica, cooperacion-internacional, hortalizas, gobernanza]
-last_updated: 2026-12-26
-article_count: 37
+last_updated: 2026-12-27
+article_count: 39
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
@@ -30,7 +30,9 @@ sources:
   - "https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627"
   - "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-proteger-la-produccion-fruticola-y-facilitar-las-exportaciones-KE26556936"
   - "https://www.panamaamerica.com.pa/sociedad/consorcio-panamericana-de-cannabis-presenta-al-mida-planes-para-cultivo-medicinal-en-panama"
-related: [entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md]
+  - "https://www.panamaamerica.com.pa/provincias/guandu-de-veraguas-llegara-merca-panama-y-supermercados-desde-diciembre-1282536"
+  - "https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702"
+related: [entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md, topics/comercio_exterior.md, topics/veraguas.md]
 ---
 
 # MIDA — Ministerio de Desarrollo Agropecuario
@@ -60,6 +62,8 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 - Plan de Semillas: **40,000 productores** con semillas certificadas
 
 ### Acciones Recientes (sep.-dic. 2026)
+- **2026-11-25**: asiste a los productores de guandú de Cañaveral, Veraguas [Panamá América, 2026-11-25](https://www.panamaamerica.com.pa/provincias/guandu-de-veraguas-llegara-merca-panama-y-supermercados-desde-diciembre-1282536) ([resumen](../summaries/20261125_panamaamerica_guandu-canaveral-merca-panama.md))
+- **2026-11-18**: promulga el decreto que crea la Comisión EUDR, con MiAmbiente y MICI [Panamá América, 2026-11-28](https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702) ([resumen](../summaries/20261128_panamaamerica_comision-eudr-mercado-europeo.md))
 - **2026-09-30**: el viceministro José Aníbal Rincón visita el proyecto de café robusta de Anconia Hub en Colón, que recibe asistencia técnica del MIDA [MIDA, 2026-09-30](https://mida.gob.pa/2026/09/30/viceministro-del-mida-visita-finca-productora-de-cafe-robusta-en-colon/); [Crítica, 2026-09-30](https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288) ([resumen](../summaries/20260930_critica_cafe-robusta-quebrada-bonita-colon.md))
 - **2026-10-16**: Cuarentena Agropecuaria reporta **961 intercepciones** de insectos en importaciones en el tercer trimestre [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627) ([resumen](../summaries/20261016_laestrella_961-plagas-interceptadas-importaciones.md))
 - **2026-09-29**: plan de emergencia de **$8.2 millones** ante El Niño para el Arco Seco y Bocas del Toro [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
