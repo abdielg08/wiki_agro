@@ -162,6 +162,12 @@ article_count: 0
 | 2026-11-25 | Panamá América | [Guandú de Cañaveral llegará a Merca Panamá](summaries/20261125_panamaamerica_guandu-canaveral-merca-panama.md) | 2,200 quintales proyectados en 44 ha, Veraguas |
 | 2026-11-26 | Panamá América | [Pescadores denuncian restricciones en áreas protegidas](summaries/20261126_panamaamerica_pescadores-restricciones-areas-protegidas.md) | Fenapesca pide diálogo con MiAmbiente; costos por El Niño |
 | 2026-11-28 | Panamá América | [Panamá crea la Comisión EUDR](summaries/20261128_panamaamerica_comision-eudr-mercado-europeo.md) | Decreto 18: café, cacao y otros libres de deforestación para la UE |
+| 2026-09-21 | La Estrella | [MIDA anuncia la primera liberación de moscas estériles](summaries/20260921_laestrella_anuncio-moscas-esteriles-pan5031.md) | Proyecto PAN 5031, Chiriquí |
+| 2026-09-30 | Crítica | [IMA prepara 500 mil jamones para las Naviferias](summaries/20260930_critica_ima-jamones-naviferias-2026.md) | Canasta de $15; unos $21 millones |
+| 2026-10-15 | La Estrella | [IMA aclara la compra de queso nacional](summaries/20261015_laestrella_ima-compra-queso-nacional.md) | B/. 1.5 millones del MIDA, mediante APROQUELPA |
+| 2026-10-20 | Panamá América | [Idalides Calderón, reconocida por la FAO](summaries/20261020_panamaamerica_idalides-calderon-reconocimiento-fao.md) | Productora de Barú; red de cerca de 3,000 mujeres rurales |
+| 2026-10-21 | Panamá América | [Liberan moscas estériles en Potrerillos](summaries/20261021_panamaamerica_moscas-esteriles-potrerillos.md) | Segunda fuente de la liberación del 16 de octubre |
+| 2026-10-22 | Panamá América | [Gremios lácteos defienden la compra de queso](summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md) | 2,750 productores de leche grado C; 2,400 en Azuero |
 
 ---
 

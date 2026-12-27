@@ -1860,3 +1860,27 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
   - Arreglo propuesto: contar el tiempo de guardado aparte del de consulta (o garantizar un mínimo de artículos por lote) y acotar los reintentos por ventana.
 - **Pendientes a revisar antes de ingestar**: Mulino y el Foro Económico Mundial (Panamá América, 2026-10-23), World of Coffee (Crítica, 2026-10-18).
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md`, `topics/arroz.md` y `topics/cambio_climatico.md` por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro, fao_panama).
+
+## 2026-12-27 08:10
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## 2026-12-27 08:10
+INGEST: 3 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-27] routine | sesión 264 — ingesta de 6 artículos, 2 falsos positivos
+- **6 ingestados, 2 excluidos.** Pendientes: 8 → 0. Se procesaron dos lotes (5 + 3) para vaciar la cola.
+  - 2026-09-21 La Estrella — anuncio de moscas estériles, proyecto PAN 5031 → plagas_enfermedades, chirique, fao_panama
+  - 2026-09-30 Crítica — jamones de las Naviferias 2026 → precios_mercados, ima
+  - 2026-10-15 La Estrella — compra de queso nacional → ganaderia_bovina, precios_mercados, ima
+  - 2026-10-20 Panamá América — Idalides Calderón, reconocida por la FAO → chirique, seguridad_alimentaria, fao_panama
+  - 2026-10-21 Panamá América — liberación de moscas estériles en Potrerillos (mismo hecho que La Estrella, 2026-10-16) → plagas_enfermedades, chirique, fao_panama
+  - 2026-10-22 Panamá América — gremios lácteos y la compra de queso → ganaderia_bovina, azuero, precios_mercados, ima
+- **Página nueva**: `entities/fao_panama.md`; el índice ya la enlazaba sin que existiera.
+- **Conflictos registrados con ambas versiones**: sobreproducción de leche (el IMA la afirma, Anagán la niega); monto de la compra de queso ($300 mil según la denuncia, fondo de B/. 1.5 millones según el IMA); contenido de la bolsa navideña (anuncio de septiembre frente al crédito de noviembre).
+- **FALSOS POSITIVOS (no ingestados, sin página en el wiki)**:
+  - 2026-10-18 Crítica — World of Coffee donará parte de sus ganancias a la Cruz Roja. Trata de solidaridad y turismo de eventos; mismo criterio que la nota de La Prensa (sesión 262). https://www.critica.com.pa/nacional/world-coffee-panama-donara-parte-de-sus-ganancias-la-cruz-roja-518265
+  - 2026-10-23 Panamá América — Mulino y directivos del Foro Económico Mundial. Trata de energía, logística y centros de datos; solo menciona la producción agrícola de pasada. https://www.panamaamerica.com.pa/economia/mulino-se-reune-con-ceo-globales-del-foro-economico-mundial-para-impulsar-inversiones-en-energia-logistica-y-centros-de-datos-1281099
+  - Ambos se marcaron como procesados para sacarlos de la cola, por lo que `stats` los suma como «ingestados».
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (última corrida: 2026-12-26 16:43 UTC, success, 0 artículos). Días sin descargas nuevas: 2. Ventanas GDELT v2: 1 de ~40.
+- **Sigue sin corregirse** el límite de tiempo que descarta los artículos de GDELT (sesión 263). Con 0 pendientes, si la corrida de hoy vuelve a guardar 0, la próxima sesión no tendrá qué ingestar. Requiere un cambio en `scripts/` y `config/`, fuera del alcance de esta routine.
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md`, `topics/arroz.md` y `topics/cambio_climatico.md` por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).

@@ -2,11 +2,12 @@
 title: Seguridad Alimentaria en Panamá
 type: topic
 tags: [seguridad-alimentaria, pobreza-rural, produccion-nacional, importaciones, agricultura-familiar]
-last_updated: 2026-10-12
-article_count: 2
+last_updated: 2026-12-27
+article_count: 3
 sources:
   - "https://www.prensa.com/impresa/economia/Impulsan-desarrollo-agricultura-familiar_0_5415958417.html"
-related: [topics/arroz.md, topics/maiz.md, topics/precios_mercados.md, topics/politicas_agropecuarias.md]
+  - "https://www.panamaamerica.com.pa/variedades/idalides-calderon-una-heroina-del-agro-recibe-reconocimiento-de-la-fao-1267668"
+related: [topics/arroz.md, topics/maiz.md, topics/precios_mercados.md, topics/politicas_agropecuarias.md, topics/chirique.md, entities/fao_panama.md]
 ---
 
 # Seguridad Alimentaria en Panamá
@@ -19,6 +20,7 @@ Panamá enfrenta una paradoja: es un país de ingresos medios-altos con alta des
 - Panamá tenía **246,000 productores** ligados al sector agropecuario en 2019, de los cuales **80%** correspondía a **agricultura familiar** (actividades realizadas por miembros de una misma unidad familiar), frente a 20% de agricultura comercial [La Prensa, 2019-10-11](https://www.prensa.com/impresa/economia/Impulsan-desarrollo-agricultura-familiar_0_5415958417.html)
 - Consistente con el dato posterior de que el **85%** de los productores panameños tiene fincas menores de 20 ha (ver [Políticas Agropecuarias](politicas_agropecuarias.md))
 - Fuente de 2019 truncada: no identifica el programa o institución responsable del "impulso" mencionado en el titular
+- **2026-10-20**: la Red Panameña de Asociaciones de Mujeres Rurales, impulsada por el MIDA, articula a cerca de **3,000 productoras**; su presidenta, Idalides Calderón, fue reconocida por la FAO [Panamá América, 2026-10-20](https://www.panamaamerica.com.pa/variedades/idalides-calderon-una-heroina-del-agro-recibe-reconocimiento-de-la-fao-1267668) ([resumen](../summaries/20261020_panamaamerica_idalides-calderon-reconocimiento-fao.md))
 
 ## Cultivos Estratégicos
 - **Arroz**: alimento básico de la dieta panameña, producción local subsidiada
@@ -40,3 +42,5 @@ Panamá enfrenta una paradoja: es un país de ingresos medios-altos con alta des
 - [Precios y Mercados](precios_mercados.md)
 - [Políticas Agropecuarias](politicas_agropecuarias.md)
 - [Cambio Climático](cambio_climatico.md)
+- [Chiriquí](chirique.md)
+- [FAO](../entities/fao_panama.md)

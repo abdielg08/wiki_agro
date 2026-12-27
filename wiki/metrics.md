@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-27 (sesión 263)
+last_updated: 2026-12-27 (sesión 264)
 ---
+
+> **Actualización 2026-12-27 (sesión 264, 08:10 UTC)**: 6 artículos ingestados, 2 falsos positivos excluidos (ver `log.md`). **Pendientes: 0** (107/107 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-26 16:43 UTC, success, 0 artículos). Con la cola vacía, el avance depende de corregir el límite de tiempo del fetch (ver `log.md`, sesión 263). Ventanas GDELT v2: 1 de ~40. Días sin descargas nuevas: 2. Páginas wiki: 105.
 
 > **Actualización 2026-12-27 (sesión 263, 00:10 UTC)**: 5 artículos ingestados, 2 excluidos (ver `log.md`). Pendientes: 8 (99/107 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre. **El del 2026-12-26 (16:43 UTC, success) guardó 0**: GDELT limitó dos ventanas (403/429) y los 447 artículos de una tercera se descartaron porque el límite de 15 minutos ya había vencido. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 2. Páginas wiki: 98.
 
@@ -668,11 +670,11 @@ last_updated: 2026-12-27 (sesión 263)
 | Métrica | Valor | Meta |
 |---------|-------|------|
 | Artículos en sources/ (descargados) | 107 | ↑ continuo |
-| Artículos reales ingestados (wiki) | 67 (resúmenes en `summaries/`) | = total sin falsos positivos |
-| Falsos positivos acumulados (documentados) | 28, más 2 excluidos por relevancia no verificable (2026-12-22 y 2026-12-27) | **0 nuevos** ingestados |
+| Artículos reales ingestados (wiki) | 73 (resúmenes en `summaries/`) | = total sin falsos positivos |
+| Falsos positivos acumulados (documentados) | 30, más 2 excluidos por relevancia no verificable (2026-12-22 y 2026-12-27) | **0 nuevos** ingestados |
 | Fuera de cobertura temporal (pre-2015) | 2 | — |
-| Pendientes de ingesta | 8 (2 por verificar como posibles falsos positivos, ver `log.md` sesión 263) | 0 |
-| Páginas en wiki/ | 98 (23 topics, 5 entidades, 67 resúmenes, 3 overview) | ↑ continuo |
+| Pendientes de ingesta | 0 | 0 |
+| Páginas en wiki/ | 105 (23 topics, 6 entidades, 73 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
 | Ventanas GDELT completadas (`_gdelt_windows_v2`) | 1 (2026-09-20 → 2026-12-19) | ~40 (2017 → hoy) |
 | Días sin artículos NUEVOS descargados | 2 (último: 2026-12-25) | máx 3 antes de diagnosticar |
@@ -983,6 +985,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-26 (sesión 261) | 5 | 22 | 0 falsos positivos. Fetch de hoy aún no corre a las 08:10 UTC; ventanas GDELT v2: 1; días sin descargas nuevas: 1. |
 | 2026-12-26 (sesión 262) | 5 | 15 | 2 falsos positivos excluidos (donación World of Coffee, Café Presidente). Fetch de hoy aún no corre a las 16:09 UTC; ventanas GDELT v2: 1; días sin descargas nuevas: 1. |
 | 2026-12-27 (sesión 263) | 5 | 8 | 2 excluidos (árboles de Navidad; manglares, no verificable). Fetch del 2026-12-26: 0 guardados, 447 descartados por límite de tiempo; ventanas GDELT v2: 1; días sin descargas nuevas: 2. |
+| 2026-12-27 (sesión 264) | 6 | 0 | 2 falsos positivos excluidos (donación World of Coffee; Mulino y el WEF). Fetch de hoy aún no corre a las 08:10 UTC; ventanas GDELT v2: 1; días sin descargas nuevas: 2. |
 
 ---
 
