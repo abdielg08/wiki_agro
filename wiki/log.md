@@ -1910,3 +1910,8 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (00:10 UTC). El del 2026-12-27 (17:12 UTC, corrida 52143149812, success, commit `545f79a`) guardó **6 artículos**. Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40, sin avance.
 - **El límite de tiempo sigue sin corregirse**: las ventanas 2026-06-21→09-19 y 2026-03-22→06-20 volvieron a bloquearse (403/429) y consumieron unos 8 de los 15 minutos. La ventana 2025-12-21→2026-03-21 solo tuvo unos 3 minutos para guardar, y muchas descargas fallaron con 403/429. Sigue abierta y se reintentará. Requiere un cambio en `scripts/` o `config/` (ver sesiones 263 y 265).
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md`, `topics/arroz.md` y `topics/cambio_climatico.md` por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).
+
+## [2026-12-28] routine | sesión 267 — diagnóstico (0 pendientes)
+- Pendientes: 0 (113/113 procesados). Sin ingesta ni falsos positivos: la cola quedó vacía en la sesión 266.
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 16:08 UTC. Está programado a las 11:00 UTC, pero las tres últimas corridas empezaron entre las 16:43 y las 17:26 UTC. La última (2026-12-27 17:12 UTC, success) guardó 6 artículos, ya procesados. Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40 (`20260920_20261219`), sin avance.
+- **Requiere intervención humana**: `scripts/` y `config/` no han cambiado desde el PR #421, así que sigue el límite de tiempo que frena el backfill (sesiones 263, 265 y 266).
