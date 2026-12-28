@@ -2,8 +2,8 @@
 title: MIDA — Ministerio de Desarrollo Agropecuario
 type: entity
 tags: [gobierno, ministerio, politica-agropecuaria, plan-mulino, semillas, fitosanitario, subsidios, transicion-gobierno, avicultura, presupuesto, ima, iica, cooperacion-internacional, hortalizas, gobernanza]
-last_updated: 2026-12-27
-article_count: 39
+last_updated: 2026-12-28
+article_count: 42
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
@@ -32,6 +32,9 @@ sources:
   - "https://www.panamaamerica.com.pa/sociedad/consorcio-panamericana-de-cannabis-presenta-al-mida-planes-para-cultivo-medicinal-en-panama"
   - "https://www.panamaamerica.com.pa/provincias/guandu-de-veraguas-llegara-merca-panama-y-supermercados-desde-diciembre-1282536"
   - "https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702"
+  - "https://www.diaadia.com.pa/el-pais/designan-nuevo-viceministro-de-desarrollo-agropecuario-788551"
+  - "https://www.critica.com.pa/nacional/panama-busca-genetica-gringa-para-levantar-la-ganaderia-chica-506041"
+  - "https://www.critica.com.pa/nacional/panama-presume-avances-en-seguridad-alimentaria-ante-la-fao-505612"
 related: [entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md, topics/comercio_exterior.md, topics/veraguas.md]
 ---
 
@@ -107,6 +110,11 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 
 ### Cambio de Viceministro (2026)
 - El presidente José Raúl Mulino nombró a **José Aníbal Rincón Stanziola** como nuevo viceministro del MIDA tras la renuncia de Francisco José Ameglio [La Prensa, 2026-03-03](https://www.prensa.com/politica/nombran-a-nuevo-viceministro-del-mida-tras-renuncia-de-francisco-ameglio/)
+- Es ingeniero industrial (UTP) con maestría del INCAE y fue consultor de la industria agroalimentaria [Día a Día, 2026-03-04](https://www.diaadia.com.pa/el-pais/designan-nuevo-viceministro-de-desarrollo-agropecuario-788551) ([resumen](../summaries/20260304_diaadia_designan-viceministro-rincon.md))
+
+### Cooperación Internacional (marzo de 2026)
+- Acuerdo de genética ganadera con la USLGE [Crítica, 2026-03-13](https://www.critica.com.pa/nacional/panama-busca-genetica-gringa-para-levantar-la-ganaderia-chica-506041) ([resumen](../summaries/20260313_critica_genetica-ganado-uslge.md))
+- Intervención ante la Conferencia Regional de la FAO [Crítica, 2026-03-05](https://www.critica.com.pa/nacional/panama-presume-avances-en-seguridad-alimentaria-ante-la-fao-505612) ([resumen](../summaries/20260305_critica_seguridad-alimentaria-conferencia-fao.md))
 
 ### Evaluación de Daños por Lluvias — Boquete, Chiriquí (2025)
 - Técnicos del MIDA se trasladaron a Boquete (Chiriquí) para evaluar en campo plantaciones agropecuarias afectadas por lluvias intensas [La Prensa, 2025-10-07](https://www.prensa.com/economia/boquete-mida-inicia-evaluacion-de-areas-afectadas-tras-las-lluvias/)

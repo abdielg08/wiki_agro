@@ -1444,7 +1444,8 @@
     "title": "Se quedaron sin mamá cuando tenían 1 mes … hoy llegan a los 15 con fuerza",
     "date": "2026-03-22",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-28T00:10:01.815670"
   },
   "https://www.panamaamerica.com.pa/economia/recolectan-la-primera-cosecha-de-miel-de-manglar-en-paris-y-santa-ana-en-panama-1259887": {
     "saved_at": "2026-12-27T17:24:57.786219",
@@ -1452,7 +1453,8 @@
     "title": "Recolectan la primera cosecha de  miel de manglar  en París y Santa Ana en Panamá",
     "date": "2026-03-22",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-28T00:10:01.582799"
   },
   "https://www.prensa.com/opinion/chiriqui-donde-el-orgullo-se-siembra-y-la-resiliencia-se-cosecha/": {
     "saved_at": "2026-12-27T17:25:19.857052",
@@ -1460,7 +1462,8 @@
     "title": "Chiriquí : donde el orgullo se siembra … y la resiliencia se cosecha",
     "date": "2026-03-20",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-28T00:10:01.582784"
   },
   "https://www.critica.com.pa/nacional/panama-busca-genetica-gringa-para-levantar-la-ganaderia-chica-506041": {
     "saved_at": "2026-12-27T17:26:52.335435",
@@ -1468,7 +1471,8 @@
     "title": "Panamá busca genética gringa para levantar la ganadería chica",
     "date": "2026-03-13",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-28T00:10:01.582750"
   },
   "https://www.critica.com.pa/nacional/panama-presume-avances-en-seguridad-alimentaria-ante-la-fao-505612": {
     "saved_at": "2026-12-27T17:27:57.232137",
@@ -1476,7 +1480,8 @@
     "title": "Panamá presume avances en seguridad alimentaria ante la FAO",
     "date": "2026-03-05",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-28T00:10:01.582822"
   },
   "https://www.diaadia.com.pa/el-pais/designan-nuevo-viceministro-de-desarrollo-agropecuario-788551": {
     "saved_at": "2026-12-27T17:28:17.763860",
@@ -1484,6 +1489,7 @@
     "title": "Designan nuevo viceministro de Desarrollo Agropecuario",
     "date": "2026-03-04",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-28T00:10:01.582810"
   }
 }

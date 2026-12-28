@@ -1890,3 +1890,23 @@ INGEST: 3 artículos marcados como ingestados por sesión Claude Code
 - **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 16:08 UTC (las dos últimas corridas empezaron a las 16:43 y 17:26 UTC). Días sin descargas nuevas: 2. Ventanas GDELT v2: 1 de ~40 (`20260920_20261219`), sin avance.
 - **Causa confirmada en el log de la corrida 51977190370 (2026-12-26)**: dos ventanas GDELT bloqueadas (403/429) consumieron unos 13 de los 15 minutos; la tercera terminó con el plazo vencido y no se guardó nada. IICA y La Prensa también devolvieron 403/429. `scripts/` y `config/` no han cambiado desde el PR #421 y no hay un PR abierto reciente que lo corrija.
 - **Requiere intervención humana**: el arreglo (sesión 263) consiste en acotar los reintentos por ventana y no descartar un lote ya descargado, en `iter_gdelt_windows` (`scripts/fetch_news.py:463`). Alternativa rápida: subir `max_minutes` en `config/sources.yaml:244`.
+
+## 2026-12-28 00:10
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## 2026-12-28 00:10
+INGEST: 1 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-28] routine | sesión 266 — ingesta de 4 artículos, 2 excluidos
+- **4 ingestados, 2 excluidos.** Pendientes: 6 → 0. Se procesaron dos lotes (5 + 1) para vaciar la cola.
+  - 2026-03-04 Día a Día — designación del viceministro Rincón Stanziola (mismo hecho que La Prensa, 2026-03-03) → politicas_agropecuarias, mida
+  - 2026-03-05 Crítica — Conferencia Regional de la FAO → seguridad_alimentaria, comercio_exterior, fao_panama, mida
+  - 2026-03-13 Crítica — acuerdo de genética ganadera con la USLGE → ganaderia_bovina, tecnologia_innovacion, mida
+  - 2026-03-22 Panamá América — primera cosecha de miel de manglar → tecnologia_innovacion, idiap
+- **EXCLUIDOS (sin página en el wiki)**:
+  - FALSO POSITIVO: 2026-03-22 Crítica — gemelas que cumplen 15 años. Historia familiar; solo menciona que la madre murió trabajando en la cosecha de arroz. https://www.critica.com.pa/nacional/se-quedaron-sin-mama-cuando-tenian-1-mes-hoy-llegan-los-15-con-fuerza-506517
+  - RELEVANCIA NO VERIFICABLE: 2026-03-20 La Prensa — columna de opinión sobre Chiriquí. Solo título; `prensa.com` está bloqueado por la política de red de la sesión. Una búsqueda web sugiere que trata del regionalismo chiricano y el desarrollo, no de agro en concreto. https://www.prensa.com/opinion/chiriqui-donde-el-orgullo-se-siembra-y-la-resiliencia-se-cosecha/
+  - Ambos se marcaron como procesados para sacarlos de la cola, por lo que `stats` los suma como «ingestados».
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (00:10 UTC). El del 2026-12-27 (17:12 UTC, corrida 52143149812, success, commit `545f79a`) guardó **6 artículos**. Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40, sin avance.
+- **El límite de tiempo sigue sin corregirse**: las ventanas 2026-06-21→09-19 y 2026-03-22→06-20 volvieron a bloquearse (403/429) y consumieron unos 8 de los 15 minutos. La ventana 2025-12-21→2026-03-21 solo tuvo unos 3 minutos para guardar, y muchas descargas fallaron con 403/429. Sigue abierta y se reintentará. Requiere un cambio en `scripts/` o `config/` (ver sesiones 263 y 265).
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md`, `topics/arroz.md` y `topics/cambio_climatico.md` por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).
