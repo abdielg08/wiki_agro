@@ -2,9 +2,10 @@
 title: IDIAP — Instituto de Investigación Agropecuaria de Panamá
 type: entity
 tags: [investigacion, semillas, tecnologia-agricola]
-last_updated: 2025-05-24
-article_count: 0
-sources: []
+last_updated: 2026-12-28
+article_count: 1
+sources:
+  - "https://www.panamaamerica.com.pa/economia/recolectan-la-primera-cosecha-de-miel-de-manglar-en-paris-y-santa-ana-en-panama-1259887"
 related: [entities/mida.md, topics/tecnologia_innovacion.md]
 ---
 
@@ -27,7 +28,7 @@ El Instituto de Investigación Agropecuaria de Panamá (IDIAP) es la institució
 *(Se completará automáticamente durante la ingesta)*
 
 ## Hechos Clave
-*(Se completará automáticamente durante la ingesta)*
+- **2026-03-22**: el proyecto de apicultura en manglares con la Universidad Nacional de Tumbes (Perú) y la AECID logra su primera cosecha en París y Santa Ana, con unos 22.7 litros de miel por colmena (dato preliminar). La nota llama a la entidad «Instituto de *Innovación* Agropecuaria» [Panamá América, 2026-03-22](https://www.panamaamerica.com.pa/economia/recolectan-la-primera-cosecha-de-miel-de-manglar-en-paris-y-santa-ana-en-panama-1259887) ([resumen](../summaries/20260322_panamaamerica_miel-manglar-paris-santa-ana.md))
 
 ## Ver también
 - [MIDA](mida.md) — política agropecuaria

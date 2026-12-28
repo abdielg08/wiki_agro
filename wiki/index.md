@@ -2,7 +2,7 @@
 title: Índice del Wiki Agropecuario de Panamá
 type: overview
 tags: [indice, navegacion]
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 article_count: 0
 ---
 
@@ -168,7 +168,11 @@ article_count: 0
 | 2026-10-20 | Panamá América | [Idalides Calderón, reconocida por la FAO](summaries/20261020_panamaamerica_idalides-calderon-reconocimiento-fao.md) | Productora de Barú; red de cerca de 3,000 mujeres rurales |
 | 2026-10-21 | Panamá América | [Liberan moscas estériles en Potrerillos](summaries/20261021_panamaamerica_moscas-esteriles-potrerillos.md) | Segunda fuente de la liberación del 16 de octubre |
 | 2026-10-22 | Panamá América | [Gremios lácteos defienden la compra de queso](summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md) | 2,750 productores de leche grado C; 2,400 en Azuero |
+| 2026-03-04 | Día a Día | [Designan nuevo viceministro del MIDA](summaries/20260304_diaadia_designan-viceministro-rincon.md) | Perfil de José Aníbal Rincón Stanziola |
+| 2026-03-05 | Crítica | [Panamá expone avances en seguridad alimentaria ante la FAO](summaries/20260305_critica_seguridad-alimentaria-conferencia-fao.md) | Inseguridad alimentaria del 21% (2002) al 5.5% |
+| 2026-03-13 | Crítica | [Acuerdo de genética ganadera con la USLGE](summaries/20260313_critica_genetica-ganado-uslge.md) | Bovinos, ovinos y caprinos; pequeños productores |
+| 2026-03-22 | Panamá América | [Primera cosecha de miel de manglar](summaries/20260322_panamaamerica_miel-manglar-paris-santa-ana.md) | IDIAP; unos 22.7 litros por colmena |
 
 ---
 
-*Última actualización del índice: 2026-12-27*
+*Última actualización del índice: 2026-12-28*
