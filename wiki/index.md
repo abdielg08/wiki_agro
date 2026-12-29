@@ -182,6 +182,11 @@ article_count: 0
 | 2026-09-04 | La Estrella | [El Niño reduciría hasta 20% la producción de arroz](summaries/20260904_laestrella_el-nino-arroz-fondo-80-millones.md) | Fideicomiso de hasta $80 millones; cebolla −15% |
 | 2026-09-09 | Panamá América | [Bancos forrajeros en Coclé ante la sequía](summaries/20260909_panamaamerica_bancos-forrajeros-cocle.md) | 24 ganaderos capacitados en Pocrí; pasto Capiazú |
 | 2026-09-10 | Panamá América | [MIDA actualiza datos de arroceros en Tonosí](summaries/20260910_panamaamerica_registro-arroceros-tonosi.md) | Registro previo para los incentivos de la Ley 107 |
+| 2026-08-28 | Crítica | [Panamá y FAO trazan plan hasta 2030](summaries/20260828_critica_fao-marco-programacion-2026-2030.md) | Marco de Programación por País 2026-2030; firma prevista el 31 de agosto |
+| 2026-08-28 | Crítica | [Comisión de Presupuesto aprueba fondos para arroz](summaries/20260828_critica_credito-ima-arroz-22-millones.md) | B/. 22.1 millones al IMA para arroz nacional |
+| 2026-08-28 | Panamá América | [Café panameño gana terreno dentro y fuera](summaries/20260828_panamaamerica_cafe-panameno-mercado-local.md) | Más café de calidad en el mercado local |
+| 2026-08-28 | Panamá América | [Cobre Emprende fortalece Café Tulú](summaries/20260828_panamaamerica_cafe-tulu-capital-semilla.md) | Planta de procesamiento en Penonomé con $7,000 de capital semilla |
+| 2026-08-29 | Día a Día | [Plátano en tres bolillos en Nuevo Tonosí](summaries/20260829_diaadia_platano-tres-bolillos-nuevo-tonosi.md) | Parcela de 150 plantas en Portobelo, Colón |
 
 ---
 

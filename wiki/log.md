@@ -1932,3 +1932,18 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - **Ventanas GDELT v2**: 1 de ~40, sin avance. La consulta de esa ventana tardó unos 9.5 minutos y dejó unos 3.5 para descargar antes de agotar el tiempo. RSS de IICA y La Prensa: bloqueados (403/429). El límite de tiempo sigue sin corregirse (sesiones 263 y 265); requiere un cambio en `scripts/` o `config/`.
 - **Revisar con cuidado en la próxima ingesta**: por el título, varios de los 19 pendientes podrían no ser de agro (p. ej. «Desconectarán suministro eléctrico…», 2026-09-04, y «Cobre Emprende», 2026-08-28).
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261; también en el del 2026-09-04); `entities/mida.md` muy por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).
+
+## 2026-12-29 08:09
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-29] routine | sesión 269 — ingesta de 5 artículos
+- **5 ingestados, 0 falsos positivos.** Pendientes: 19 → 14 (123/137 procesados).
+  - 2026-08-28 Crítica — Marco de Programación FAO-Panamá 2026-2030 → seguridad_alimentaria, fao_panama
+  - 2026-08-28 Crítica — crédito de B/. 22.1 millones al IMA para arroz nacional → arroz, subsidios_programas, ima. La nota cubre también partidas ajenas al agro; solo se registró la del IMA
+  - 2026-08-28 Panamá América — café panameño en el mercado local → cafe_cacao
+  - 2026-08-28 Panamá América — Café Tulú (Penonomé) y capital semilla → cafe_cacao. Se verificó el texto completo: trata de un caficultor de Coclé. Tono promocional hacia Cobre Panamá, señalado en el resumen
+  - 2026-08-29 Día a Día — plátano en tres bolillos en Nuevo Tonosí, Colón → platano_banano, mida
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (08:08 UTC; las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-28 21:16 UTC, success) guardó 24. Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40, sin avance; el límite de tiempo sigue sin corregirse (sesiones 263 y 265).
+- La tabla «Estado Actual» de `metrics.md` seguía con las cifras del 2026-12-28; se puso al día.
+- **Revisar con cuidado en la próxima ingesta**: por el título, «428 jóvenes de Darién… Mi Primer Empleo» y «Desconectarán suministro eléctrico…» podrían no ser de agro.
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md` muy por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).

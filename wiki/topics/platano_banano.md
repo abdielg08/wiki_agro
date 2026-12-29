@@ -3,11 +3,12 @@ title: Plátano y Banano en Panamá
 type: topic
 tags: [platano, banano, exportaciones, sigatoka, fusarium, bocas-del-toro, chiquita, tr4, iica]
 last_updated: 2026-12-29
-article_count: 3
+article_count: 4
 sources:
   - "https://www.iica.int/es/prensa/noticias/panama-banana-fusarium-tr4-2022"
   - "https://www.critica.com.pa/sucesos/hallan-muerto-trabajador-bananero-en-finca-de-changuinola-520449"
   - "https://www.critica.com.pa/nacional/mida-expone-b821-millones-para-enfrentar-emergencia-por-el-nino-515769"
+  - "https://www.diaadia.com.pa/el-pais/productores-de-nuevo-tonosi-apuestan-por-el-cultivo-de-platano-con-la-tecnica-de-tres"
 related: [topics/cambio_climatico.md, topics/plagas_enfermedades.md, topics/comercio_exterior.md, entities/mida.md, entities/idiap.md, entities/iica_panama.md]
 ---
 
@@ -43,6 +44,9 @@ El banano y el plátano son cultivos de alta importancia económica y social en 
 - El Cavendish (variedad dominante en exportación) **no tiene resistencia genética** al TR4
 - Medidas preventivas: inspecciones semanales en fronteras, restricción de material vegetal de zonas afectadas
 - Un brote sería devastador para Bocas del Toro dado su alta dependencia económica del banano
+
+### Plátano en la Costa Arriba de Colón (2026)
+- **2026-08-29**: el MIDA asesora una parcela en **tres bolillos** en Nuevo Tonosí (Portobelo): 75 plantones iniciales y otros 75 un mes después [Día a Día, 2026-08-29](https://www.diaadia.com.pa/el-pais/productores-de-nuevo-tonosi-apuestan-por-el-cultivo-de-platano-con-la-tecnica-de-tres) ([resumen](../summaries/20260829_diaadia_platano-tres-bolillos-nuevo-tonosi.md))
 
 ### Afectación por Lluvias (2026)
 - **2026-09-03**: el MIDA informa de daños al plátano en Bocas del Toro por exceso de lluvias, sin cifras [Crítica, 2026-09-03](https://www.critica.com.pa/nacional/mida-expone-b821-millones-para-enfrentar-emergencia-por-el-nino-515769) ([resumen](../summaries/20260903_critica_mida-expone-8-21-millones-el-nino.md))
