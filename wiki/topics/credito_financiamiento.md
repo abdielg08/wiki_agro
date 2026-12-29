@@ -2,13 +2,14 @@
 title: Crédito y Financiamiento Agropecuario en Panamá
 type: topic
 tags: [credito, financiamiento, bda, pandemia, covid19, ganaderia, arroz, tasas, digitalizacion, banco-nacional]
-last_updated: 2026-12-26
-article_count: 4
+last_updated: 2026-12-29
+article_count: 5
 sources:
   - "https://www.bda.gob.pa/noticias/credito-agropecuario-pandemia-resultados-2021"
   - "https://www.prensa.com/economia/cartera-de-credito-agropecuario-de-banco-nacional-de-panama-alcanzo-los-7141-millones-en-2024/"
   - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
   - "https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento"
+  - "https://www.diaadia.com.pa/el-pais/caf-concede-prestamo-de-500-millones-de-dolares-banco-de-panama-para-el-sector-agricola"
 related: [topics/ganaderia_bovina.md, topics/arroz.md, topics/seguridad_alimentaria.md, topics/darien_comarca.md, entities/bda.md, entities/mida.md]
 ---
 
@@ -54,6 +55,9 @@ El Banco de Desarrollo Agropecuario (BDA) es el principal instrumento de financi
 - Refuerzo BDA: **B/. 150 millones** adicionales [MIDA, 2024-03-05]
 - Crédito especial jóvenes y mujeres: **3% anual** (nuevo fondo)
 - Fondo de Modernización Agropecuaria: **B/. 200 millones**
+
+### Préstamo de CAF al Banco Nacional (2026)
+- **2026-09-11**: CAF presta **$500 millones** al Banco Nacional de Panamá; al menos **la mitad** es para actividades agropecuarias y agroindustriales, y el resto para pymes [Día a Día, 2026-09-11](https://www.diaadia.com.pa/el-pais/caf-concede-prestamo-de-500-millones-de-dolares-banco-de-panama-para-el-sector-agricola) ([resumen](../summaries/20260911_diaadia_caf-prestamo-banco-nacional-agro.md))
 
 ### Crédito Suplementario al BDA ante El Niño (2026)
 - **2026-11-12**: el Gabinete aprobó hasta **B/. 8 millones** para el BDA, destinados a más de **325 créditos** a micro y pequeños productores rurales [Día a Día, 2026-11-12](https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411) ([resumen](../summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md))

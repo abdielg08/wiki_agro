@@ -187,6 +187,11 @@ article_count: 0
 | 2026-08-28 | Panamá América | [Café panameño gana terreno dentro y fuera](summaries/20260828_panamaamerica_cafe-panameno-mercado-local.md) | Más café de calidad en el mercado local |
 | 2026-08-28 | Panamá América | [Cobre Emprende fortalece Café Tulú](summaries/20260828_panamaamerica_cafe-tulu-capital-semilla.md) | Planta de procesamiento en Penonomé con $7,000 de capital semilla |
 | 2026-08-29 | Día a Día | [Plátano en tres bolillos en Nuevo Tonosí](summaries/20260829_diaadia_platano-tres-bolillos-nuevo-tonosi.md) | Parcela de 150 plantas en Portobelo, Colón |
+| 2026-08-27 | Día a Día | [Mi Primer Empleo Agro en Darién y Panamá Este](summaries/20260827_diaadia_mi-primer-empleo-agro-darien.md) | 428 jóvenes en prácticas; 80 productores participantes |
+| 2026-09-07 | La Estrella | [Bancos forrajeros en Aguadulce](summaries/20260907_laestrella_bancos-forrajeros-aguadulce.md) | Misma jornada que la nota del 2026-09-09; 24 productores, pasto capiazú |
+| 2026-09-07 | Panamá América | [Gobierno no renovará el control de precios](summaries/20260907_panamaamerica_fin-control-precios.md) | Vigente desde 2014; lo reemplazaría la Canasta Panamá Pa' Ti |
+| 2026-09-11 | Crítica | [Capacitación en café robusta en Buena Vista, Colón](summaries/20260911_critica_cafe-robusta-buena-vista-colon.md) | 25 participantes; cosecha, postcosecha y manejo de plagas |
+| 2026-09-11 | Día a Día | [CAF presta $500 millones al Banco Nacional](summaries/20260911_diaadia_caf-prestamo-banco-nacional-agro.md) | Al menos la mitad para agro y agroindustria |
 
 ---
 
