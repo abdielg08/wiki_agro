@@ -2,13 +2,14 @@
 title: Hortalizas en Panamá
 type: topic
 tags: [hortalizas, cebolla, lechuga, chirique, azuero, importaciones, tecnologia]
-last_updated: 2026-10-31
-article_count: 3
+last_updated: 2026-12-29
+article_count: 4
 sources:
   - "https://www.prensa.com/sociedad/agricultura-vertical-revoluciona-cultivo-en-panama-lechuga-en-30-dias-sin-sol-ni-tierra/"
   - "https://www.prensa.com/economia/mida-confirma-la-llegada-de-20-mil-quintales-de-cebolla-importada/"
   - "https://mida.gob.pa/2026/09/21/aji-trompito-la-produccion-que-impulsa-la-economia-de-un-productor-en-panama-este/"
-related: [topics/precios_mercados.md, topics/tecnologia_innovacion.md, topics/chirique.md, entities/mida.md, entities/iica_panama.md]
+  - "https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966"
+related: [topics/cambio_climatico.md, topics/precios_mercados.md, topics/tecnologia_innovacion.md, topics/chirique.md, entities/mida.md, entities/iica_panama.md]
 ---
 
 # Hortalizas en Panamá
@@ -22,6 +23,7 @@ El subsector de hortalizas en Panamá (tomate, cebolla, lechuga y tubérculos, c
 - **Julio 2020**: el MIDA anunció la llegada de un cargamento de cebolla importada para normalizar el abastecimiento nacional; la fuente reporta la cifra en dos unidades distintas sin conciliarlas — **20,000 quintales** (titular) y **10 contenedores** (cuerpo del texto) [La Prensa, 2020-07-31](https://www.prensa.com/economia/mida-confirma-la-llegada-de-20-mil-quintales-de-cebolla-importada/)
 - **Agosto 2024**: el IICA instaló en Panamá un prototipo de **agricultura vertical en ambiente controlado** que produce lechuga en 30 días sin suelo ni luz solar, buscando demostrar la tecnología y sensibilizar al sector [La Prensa, 2024-08-28](https://www.prensa.com/sociedad/agricultura-vertical-revoluciona-cultivo-en-panama-lechuga-en-30-dias-sin-sol-ni-tierra/)
 - **Septiembre 2026**: tras el acompañamiento técnico del MIDA, el productor Roberto Domínguez (Guacuco, Tortí, Panamá Este) impulsa su economía con la producción de ají trompito (solo extracto; sin cifras) [MIDA, 2026-09-21](https://mida.gob.pa/2026/09/21/aji-trompito-la-produccion-que-impulsa-la-economia-de-un-productor-en-panama-este/)
+- **2026-09-03**: el MIDA proyecta una caída cercana al **15%** en la cosecha de cebolla por la falta de agua de El Niño [La Estrella de Panamá, 2026-09-04](https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966) ([resumen](../summaries/20260904_laestrella_el-nino-arroz-fondo-80-millones.md))
 
 ## Tendencias (2015–2025)
 
@@ -32,6 +34,7 @@ El subsector de hortalizas en Panamá (tomate, cebolla, lechuga y tubérculos, c
 
 - Dependencia de importaciones para estabilizar el abastecimiento de productos como la cebolla
 - Falta de información pública verificable sobre el origen exacto y las cuotas de importación de hortalizas
+- Producción de cebolla expuesta a la sequía (2026)
 - La agricultura vertical se documenta hasta ahora solo como prototipo demostrativo, sin datos disponibles sobre viabilidad de escalamiento comercial
 
 ## Referencias
@@ -45,5 +48,6 @@ El subsector de hortalizas en Panamá (tomate, cebolla, lechuga y tubérculos, c
 - [Precios y Mercados](precios_mercados.md)
 - [Tecnología e Innovación](tecnologia_innovacion.md)
 - [Chiriquí](chirique.md)
+- [Cambio Climático](cambio_climatico.md)
 - [MIDA](../entities/mida.md)
 - [IICA Panamá](../entities/iica_panama.md)

@@ -1609,7 +1609,8 @@
     "title": "Arroz en Panamá : MIDA actualiza datos de productores en Tonosí",
     "date": "2026-09-10",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T00:10:16.445478"
   },
   "https://www.laestrella.com.pa/economia/panama-amplia-el-uso-de-copernicus-para-el-monitoreo-del-sector-agropecuario-AF25572211": {
     "saved_at": "2026-12-28T21:28:06.154895",
@@ -1625,7 +1626,8 @@
     "title": "Productores de Coclé implementan bancos forrajeros ante la sequía por El Niño",
     "date": "2026-09-09",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T00:10:16.445467"
   },
   "https://www.diaadia.com.pa/el-pais/los-pozos-exige-atencion-urgente-para-rehabilitar-carretera-y-puente-791520": {
     "saved_at": "2026-12-28T21:28:47.432633",
@@ -1681,7 +1683,8 @@
     "title": "El Niño reduciría hasta 20 % la producción de arroz mientras crecen dudas por fondo de $80 millones",
     "date": "2026-09-04",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T00:10:16.445422"
   },
   "https://www.critica.com.pa/nacional/mida-expone-b821-millones-para-enfrentar-emergencia-por-el-nino-515769": {
     "saved_at": "2026-12-28T21:30:26.697514",
@@ -1689,7 +1692,8 @@
     "title": "MIDA expone B /. 8 . 21 millones para enfrentar emergencia por El Niño",
     "date": "2026-09-03",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T00:10:16.445452"
   },
   "https://www.laestrella.com.pa/economia/la-prevalencia-de-subalimentacion-ha-bajado-en-panama-pero-hay-que-hacer-un-esfuerzo-mayor-rene-orellana-EC25360444": {
     "saved_at": "2026-12-28T21:30:43.902822",
@@ -1777,6 +1781,7 @@
     "title": "Ganaderos del Oeste exigen fondos de emergencia al MIDA",
     "date": "2026-08-27",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T00:10:16.445489"
   }
 }
