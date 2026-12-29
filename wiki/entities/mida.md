@@ -2,8 +2,8 @@
 title: MIDA — Ministerio de Desarrollo Agropecuario
 type: entity
 tags: [gobierno, ministerio, politica-agropecuaria, plan-mulino, semillas, fitosanitario, subsidios, transicion-gobierno, avicultura, presupuesto, ima, iica, cooperacion-internacional, hortalizas, gobernanza]
-last_updated: 2026-12-28
-article_count: 42
+last_updated: 2026-12-29
+article_count: 47
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
@@ -35,7 +35,12 @@ sources:
   - "https://www.diaadia.com.pa/el-pais/designan-nuevo-viceministro-de-desarrollo-agropecuario-788551"
   - "https://www.critica.com.pa/nacional/panama-busca-genetica-gringa-para-levantar-la-ganaderia-chica-506041"
   - "https://www.critica.com.pa/nacional/panama-presume-avances-en-seguridad-alimentaria-ante-la-fao-505612"
-related: [entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md, topics/comercio_exterior.md, topics/veraguas.md]
+  - "https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966"
+  - "https://www.critica.com.pa/nacional/mida-expone-b821-millones-para-enfrentar-emergencia-por-el-nino-515769"
+  - "https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149"
+  - "https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192"
+  - "https://www.critica.com.pa/nacional/ganaderos-del-oeste-exigen-fondos-de-emergencia-al-mida-515365"
+related: [entities/anagan.md, entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md, topics/comercio_exterior.md, topics/veraguas.md]
 ---
 
 # MIDA — Ministerio de Desarrollo Agropecuario
@@ -64,7 +69,11 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 - Presupuesto IDIAP triplicado: B/. 15M → **B/. 45M/año**
 - Plan de Semillas: **40,000 productores** con semillas certificadas
 
-### Acciones Recientes (sep.-dic. 2026)
+### Acciones Recientes (ago.-dic. 2026)
+- **2026-08-27**: ANAGAN Panamá Oeste le pide fondos de emergencia [Crítica, 2026-08-27](https://www.critica.com.pa/nacional/ganaderos-del-oeste-exigen-fondos-de-emergencia-al-mida-515365) ([resumen](../summaries/20260827_critica_ganaderos-panama-oeste-fondos-emergencia.md))
+- **2026-09-03**: el ministro Linares comparece ante la Asamblea: **B/. 8.21 millones** para El Niño [Crítica, 2026-09-03](https://www.critica.com.pa/nacional/mida-expone-b821-millones-para-enfrentar-emergencia-por-el-nino-515769) ([resumen](../summaries/20260903_critica_mida-expone-8-21-millones-el-nino.md)); admite limitaciones en las regionales [La Estrella de Panamá, 2026-09-04](https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966) ([resumen](../summaries/20260904_laestrella_el-nino-arroz-fondo-80-millones.md))
+- **2026-09-09**: capacita en bancos forrajeros en Coclé [Panamá América, 2026-09-09](https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149) ([resumen](../summaries/20260909_panamaamerica_bancos-forrajeros-cocle.md))
+- **2026-09-10**: actualiza el registro de arroceros de Tonosí [Panamá América, 2026-09-10](https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192) ([resumen](../summaries/20260910_panamaamerica_registro-arroceros-tonosi.md))
 - **2026-11-25**: asiste a los productores de guandú de Cañaveral, Veraguas [Panamá América, 2026-11-25](https://www.panamaamerica.com.pa/provincias/guandu-de-veraguas-llegara-merca-panama-y-supermercados-desde-diciembre-1282536) ([resumen](../summaries/20261125_panamaamerica_guandu-canaveral-merca-panama.md))
 - **2026-11-18**: promulga el decreto que crea la Comisión EUDR, con MiAmbiente y MICI [Panamá América, 2026-11-28](https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702) ([resumen](../summaries/20261128_panamaamerica_comision-eudr-mercado-europeo.md))
 - **2026-09-30**: el viceministro José Aníbal Rincón visita el proyecto de café robusta de Anconia Hub en Colón, que recibe asistencia técnica del MIDA [MIDA, 2026-09-30](https://mida.gob.pa/2026/09/30/viceministro-del-mida-visita-finca-productora-de-cafe-robusta-en-colon/); [Crítica, 2026-09-30](https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288) ([resumen](../summaries/20260930_critica_cafe-robusta-quebrada-bonita-colon.md))
