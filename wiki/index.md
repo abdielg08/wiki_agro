@@ -2,7 +2,7 @@
 title: Índice del Wiki Agropecuario de Panamá
 type: overview
 tags: [indice, navegacion]
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 article_count: 0
 ---
 
@@ -88,6 +88,11 @@ article_count: 0
 | [iica_panama.md](entities/iica_panama.md) | IICA — oficina Panamá |
 | [fao_panama.md](entities/fao_panama.md) | FAO Panamá |
 
+### Gremios
+| Página | Descripción |
+|--------|-------------|
+| [anagan.md](entities/anagan.md) | Asociación Nacional de Ganaderos |
+
 ---
 
 ## Artículos procesados
@@ -172,7 +177,12 @@ article_count: 0
 | 2026-03-05 | Crítica | [Panamá expone avances en seguridad alimentaria ante la FAO](summaries/20260305_critica_seguridad-alimentaria-conferencia-fao.md) | Inseguridad alimentaria del 21% (2002) al 5.5% |
 | 2026-03-13 | Crítica | [Acuerdo de genética ganadera con la USLGE](summaries/20260313_critica_genetica-ganado-uslge.md) | Bovinos, ovinos y caprinos; pequeños productores |
 | 2026-03-22 | Panamá América | [Primera cosecha de miel de manglar](summaries/20260322_panamaamerica_miel-manglar-paris-santa-ana.md) | IDIAP; unos 22.7 litros por colmena |
+| 2026-08-27 | Crítica | [Ganaderos de Panamá Oeste exigen fondos de emergencia](summaries/20260827_critica_ganaderos-panama-oeste-fondos-emergencia.md) | ANAGAN; sector valorado en $46.8 millones anuales |
+| 2026-09-03 | Crítica | [MIDA expone B/. 8.21 millones ante El Niño](summaries/20260903_critica_mida-expone-8-21-millones-el-nino.md) | Meta de 200 abrevaderos y 30 minipresas en 12 meses |
+| 2026-09-04 | La Estrella | [El Niño reduciría hasta 20% la producción de arroz](summaries/20260904_laestrella_el-nino-arroz-fondo-80-millones.md) | Fideicomiso de hasta $80 millones; cebolla −15% |
+| 2026-09-09 | Panamá América | [Bancos forrajeros en Coclé ante la sequía](summaries/20260909_panamaamerica_bancos-forrajeros-cocle.md) | 24 ganaderos capacitados en Pocrí; pasto Capiazú |
+| 2026-09-10 | Panamá América | [MIDA actualiza datos de arroceros en Tonosí](summaries/20260910_panamaamerica_registro-arroceros-tonosi.md) | Registro previo para los incentivos de la Ley 107 |
 
 ---
 
-*Última actualización del índice: 2026-12-28*
+*Última actualización del índice: 2026-12-29*

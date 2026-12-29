@@ -1915,3 +1915,20 @@ INGEST: 1 artículos marcados como ingestados por sesión Claude Code
 - Pendientes: 0 (113/113 procesados). Sin ingesta ni falsos positivos: la cola quedó vacía en la sesión 266.
 - **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 16:08 UTC. Está programado a las 11:00 UTC, pero las tres últimas corridas empezaron entre las 16:43 y las 17:26 UTC. La última (2026-12-27 17:12 UTC, success) guardó 6 artículos, ya procesados. Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40 (`20260920_20261219`), sin avance.
 - **Requiere intervención humana**: `scripts/` y `config/` no han cambiado desde el PR #421, así que sigue el límite de tiempo que frena el backfill (sesiones 263, 265 y 266).
+
+## 2026-12-29 00:10
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-29] routine | sesión 268 — ingesta de 5 artículos
+- **5 ingestados, 0 falsos positivos.** Pendientes: 24 → 19 (118/137 procesados).
+  - 2026-08-27 Crítica — ANAGAN Panamá Oeste pide fondos de emergencia → ganaderia_bovina, agua_riego, anagan, mida
+  - 2026-09-03 Crítica — MIDA expone B/. 8.21 millones ante El Niño → agua_riego, cambio_climatico, platano_banano, mida
+  - 2026-09-04 La Estrella — proyección de −15-20% en arroz y fideicomiso de $80 millones → cambio_climatico, arroz, hortalizas, mida
+  - 2026-09-09 Panamá América — bancos forrajeros en Coclé → ganaderia_bovina, cambio_climatico, mida
+  - 2026-09-10 Panamá América — registro de arroceros en Tonosí → arroz, subsidios_programas, azuero, mida
+- **Página nueva**: `entities/anagan.md` (también en el índice, sección Gremios).
+- `topics/arroz.md` y `topics/cambio_climatico.md` se condensaron y ya cumplen el máximo de 800 palabras (sin contar el frontmatter).
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (00:10 UTC). El del 2026-12-28 (21:16 UTC, corrida 52387246979, success, commit `c9f51d0`) guardó **24 artículos** de la ventana 2026-06-21 → 2026-09-19. Días sin descargas nuevas: 1.
+- **Ventanas GDELT v2**: 1 de ~40, sin avance. La consulta de esa ventana tardó unos 9.5 minutos y dejó unos 3.5 para descargar antes de agotar el tiempo. RSS de IICA y La Prensa: bloqueados (403/429). El límite de tiempo sigue sin corregirse (sesiones 263 y 265); requiere un cambio en `scripts/` o `config/`.
+- **Revisar con cuidado en la próxima ingesta**: por el título, varios de los 19 pendientes podrían no ser de agro (p. ej. «Desconectarán suministro eléctrico…», 2026-09-04, y «Cobre Emprende», 2026-08-28).
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261; también en el del 2026-09-04); `entities/mida.md` muy por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).
