@@ -3,7 +3,7 @@ title: MIDA — Ministerio de Desarrollo Agropecuario
 type: entity
 tags: [gobierno, ministerio, politica-agropecuaria, plan-mulino, semillas, fitosanitario, subsidios, transicion-gobierno, avicultura, presupuesto, ima, iica, cooperacion-internacional, hortalizas, gobernanza]
 last_updated: 2026-12-29
-article_count: 47
+article_count: 48
 sources:
   - "https://www.mida.gob.pa/noticias/produccion-arroz-panama-2023"
   - "https://www.mida.gob.pa/noticias/plan-agropecuario-gobierno-mulino-2024"
@@ -40,6 +40,7 @@ sources:
   - "https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149"
   - "https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192"
   - "https://www.critica.com.pa/nacional/ganaderos-del-oeste-exigen-fondos-de-emergencia-al-mida-515365"
+  - "https://www.diaadia.com.pa/el-pais/productores-de-nuevo-tonosi-apuestan-por-el-cultivo-de-platano-con-la-tecnica-de-tres"
 related: [entities/anagan.md, entities/idiap.md, entities/bda.md, entities/iica_panama.md, topics/politicas_agropecuarias.md, topics/arroz.md, topics/subsidios_programas.md, topics/precios_mercados.md, topics/plagas_enfermedades.md, topics/avicultura.md, topics/hortalizas.md, topics/chirique.md, topics/agua_riego.md, topics/azuero.md, topics/comercio_exterior.md, topics/veraguas.md]
 ---
 
@@ -71,6 +72,7 @@ El Ministerio de Desarrollo Agropecuario (MIDA) es la institución rectora del s
 
 ### Acciones Recientes (ago.-dic. 2026)
 - **2026-08-27**: ANAGAN Panamá Oeste le pide fondos de emergencia [Crítica, 2026-08-27](https://www.critica.com.pa/nacional/ganaderos-del-oeste-exigen-fondos-de-emergencia-al-mida-515365) ([resumen](../summaries/20260827_critica_ganaderos-panama-oeste-fondos-emergencia.md))
+- **2026-08-29**: asesora una parcela de plátano en Nuevo Tonosí, Colón [Día a Día, 2026-08-29](https://www.diaadia.com.pa/el-pais/productores-de-nuevo-tonosi-apuestan-por-el-cultivo-de-platano-con-la-tecnica-de-tres) ([resumen](../summaries/20260829_diaadia_platano-tres-bolillos-nuevo-tonosi.md))
 - **2026-09-03**: el ministro Linares comparece ante la Asamblea: **B/. 8.21 millones** para El Niño [Crítica, 2026-09-03](https://www.critica.com.pa/nacional/mida-expone-b821-millones-para-enfrentar-emergencia-por-el-nino-515769) ([resumen](../summaries/20260903_critica_mida-expone-8-21-millones-el-nino.md)); admite limitaciones en las regionales [La Estrella de Panamá, 2026-09-04](https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966) ([resumen](../summaries/20260904_laestrella_el-nino-arroz-fondo-80-millones.md))
 - **2026-09-09**: capacita en bancos forrajeros en Coclé [Panamá América, 2026-09-09](https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149) ([resumen](../summaries/20260909_panamaamerica_bancos-forrajeros-cocle.md))
 - **2026-09-10**: actualiza el registro de arroceros de Tonosí [Panamá América, 2026-09-10](https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192) ([resumen](../summaries/20260910_panamaamerica_registro-arroceros-tonosi.md))
