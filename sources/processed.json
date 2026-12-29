@@ -1593,7 +1593,8 @@
     "title": "CAF concede préstamo de 500 millones de dólares a banco de Panamá para el sector agrícola",
     "date": "2026-09-11",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T16:10:13.867950"
   },
   "https://www.critica.com.pa/nacional/impulsan-el-cultivo-y-cuidado-del-cafe-robusta-en-buena-vista-colon-516168": {
     "saved_at": "2026-12-28T21:28:01.708481",
@@ -1601,7 +1602,8 @@
     "title": "Impulsan el cultivo y cuidado del café robusta en Buena Vista , Colón",
     "date": "2026-09-11",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T16:10:13.867937"
   },
   "https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192": {
     "saved_at": "2026-12-28T21:28:03.824196",
@@ -1651,7 +1653,8 @@
     "title": "Panamá impulsa bancos forrajeros para enfrentar la sequía",
     "date": "2026-09-07",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T16:10:13.867910"
   },
   "https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056": {
     "saved_at": "2026-12-28T21:29:28.018997",
@@ -1659,7 +1662,8 @@
     "title": "Gobierno no renovará el control de precios , reitera Moltó",
     "date": "2026-09-07",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T16:10:13.867925"
   },
   "https://www.panamaamerica.com.pa/sociedad/alimentos-en-riesgo-en-centroamerica-el-nino-amenaza-66-millones-de-personas-1266008": {
     "saved_at": "2026-12-28T21:30:01.887164",
@@ -1667,7 +1671,8 @@
     "title": "Alimentos en riesgo en Centroamérica : El Niño amenaza a 6 , 6 millones de personas",
     "date": "2026-09-06",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T16:10:13.867882"
   },
   "https://www.critica.com.pa/nacional/desconectaran-suministro-electrico-usuarios-de-puerto-armuelles-desde-el-30-515831": {
     "saved_at": "2026-12-28T21:30:08.918190",
@@ -1778,7 +1783,8 @@
     "title": "428 jóvenes de Darién y Panamá Este dan sus primeros pasos laborales con  Mi Primer Empleo Agro  ",
     "date": "2026-08-27",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-29T16:10:13.867962"
   },
   "https://www.critica.com.pa/nacional/ganaderos-del-oeste-exigen-fondos-de-emergencia-al-mida-515365": {
     "saved_at": "2026-12-28T21:31:51.179511",

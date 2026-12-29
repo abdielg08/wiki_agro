@@ -3,7 +3,7 @@ title: IMA — Instituto de Mercadeo Agropecuario
 type: entity
 tags: [gobierno, mercadeo, ferias-alimentos, presupuesto, mida]
 last_updated: 2026-12-29
-article_count: 6
+article_count: 7
 sources:
   - "https://www.prensa.com/economia/el-mida-y-el-ima-quedan-con-presupuestos-reducidos-para-2023/"
   - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
@@ -11,6 +11,7 @@ sources:
   - "https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789"
   - "https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067"
   - "https://www.critica.com.pa/nacional/comision-de-presupuesto-da-luz-verde-fondos-para-ambiente-salud-y-arroz-515408"
+  - "https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056"
 related: [entities/mida.md, topics/subsidios_programas.md, topics/politicas_agropecuarias.md, topics/ganaderia_bovina.md, topics/precios_mercados.md]
 ---
 
@@ -28,6 +29,7 @@ El Instituto de Mercadeo Agropecuario (IMA) es la entidad estatal panameña enca
 
 ### Crédito para Arroz Nacional (2026)
 - **2026-08-28**: la Comisión de Presupuesto aprobó un crédito adicional de **B/. 22,133,574** para asegurar [arroz](../topics/arroz.md) nacional en los programas de apoyo social. La demanda del IMA pasó de unos 100,000 a **140,000 quintales mensuales** por nuevas agrotiendas y ferias [Crítica, 2026-08-28](https://www.critica.com.pa/nacional/comision-de-presupuesto-da-luz-verde-fondos-para-ambiente-salud-y-arroz-515408) ([resumen](../summaries/20260828_critica_credito-ima-arroz-22-millones.md))
+- **2026-09-07**: el Gobierno cita las ferias del IMA como apoyo a la población tras el fin del [control de precios](../topics/precios_mercados.md) [Panamá América, 2026-09-07](https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056) ([resumen](../summaries/20260907_panamaamerica_fin-control-precios.md))
 
 ### Crédito Suplementario para Bolsas Navideñas (2026)
 - **2026-11-12**: el Gabinete aprobó hasta **B/. 21,631,495** para comprar 500,000 unidades de jamón picnic, roscas, guandú, azúcar, sal y piña, además de sacos y transporte [Día a Día, 2026-11-12](https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411) ([resumen](../summaries/20261112_diaadia_creditos-suplementarios-mida-bda-ima.md))

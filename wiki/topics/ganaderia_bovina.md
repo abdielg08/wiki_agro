@@ -3,7 +3,7 @@ title: Ganadería Bovina en Panamá
 type: topic
 tags: [ganaderia-bovina, hato-ganadero, panama-este, darien, azuero, sequia]
 last_updated: 2026-12-29
-article_count: 7
+article_count: 8
 sources:
   - "https://www.prensa.com/opinion/Horizonte-agropecuario_0_5380711932.html"
   - "https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y"
@@ -12,6 +12,7 @@ sources:
   - "https://www.critica.com.pa/nacional/panama-busca-genetica-gringa-para-levantar-la-ganaderia-chica-506041"
   - "https://www.critica.com.pa/nacional/ganaderos-del-oeste-exigen-fondos-de-emergencia-al-mida-515365"
   - "https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149"
+  - "https://www.laestrella.com.pa/economia/panama-impulsa-bancos-forrajeros-para-enfrentar-la-sequia-EK25498048"
 related: [entities/anagan.md, topics/cambio_climatico.md, topics/darien_comarca.md, topics/azuero.md, topics/precios_mercados.md, entities/ima.md]
 ---
 
@@ -29,6 +30,7 @@ La ganadería bovina panameña se concentra de forma importante en Panamá Este 
 - El texto de 2019 sobre Panamá Este/Darién no detalla pérdidas económicas ni mortalidad específica de esa sequía — se documenta esta limitación en vez de especular
 - **2026-08-27**: [ANAGAN](../entities/anagan.md) Panamá Oeste pide inclusión prioritaria en el plan de emergencia, con agua, pacas, ensilaje y períodos de gracia [Crítica, 2026-08-27](https://www.critica.com.pa/nacional/ganaderos-del-oeste-exigen-fondos-de-emergencia-al-mida-515365) ([resumen](../summaries/20260827_critica_ganaderos-panama-oeste-fondos-emergencia.md))
 - **2026-09-09**: en Pocrí (Coclé), **24 ganaderos** se capacitan en bancos forrajeros con pasto Capiazú, con apoyo del MIDA y Wetlands International [Panamá América, 2026-09-09](https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149) ([resumen](../summaries/20260909_panamaamerica_bancos-forrajeros-cocle.md))
+- **2026-09-07**: La Estrella ubica esa capacitación en bancos forrajeros en la **Finca El Recreo** (Aguadulce) y precisa el pasto: capiazú, *Cenchrus purpureus* [La Estrella de Panamá, 2026-09-07](https://www.laestrella.com.pa/economia/panama-impulsa-bancos-forrajeros-para-enfrentar-la-sequia-EK25498048) ([resumen](../summaries/20260907_laestrella_bancos-forrajeros-aguadulce.md))
 - **2026-09-29**: el plan de emergencia del MIDA ante El Niño destina **$2.4 millones** a heno, henolaje, silo de maíz, melaza y alfalfa para **3,106 ganaderos**, más maquinaria y herramientas [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
 - **2026-03-13**: el MIDA firma un acuerdo con la **USLGE** (EE. UU.) para llevar genética bovina, ovina y caprina y reproducción asistida a pequeños productores [Crítica, 2026-03-13](https://www.critica.com.pa/nacional/panama-busca-genetica-gringa-para-levantar-la-ganaderia-chica-506041) ([resumen](../summaries/20260313_critica_genetica-ganado-uslge.md))
 - El Censo Agropecuario 2024 registra **1.4 millones** de vacunos, según la misma nota; la estimación de 2019 (1,650,000) procede de una columna de opinión, por lo que no son series comparables
