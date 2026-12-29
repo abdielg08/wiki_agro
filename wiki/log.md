@@ -1947,3 +1947,18 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - La tabla «Estado Actual» de `metrics.md` seguía con las cifras del 2026-12-28; se puso al día.
 - **Revisar con cuidado en la próxima ingesta**: por el título, «428 jóvenes de Darién… Mi Primer Empleo» y «Desconectarán suministro eléctrico…» podrían no ser de agro.
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md` muy por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).
+
+## 2026-12-29 16:10
+INGEST: 6 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-29] routine | sesión 270 — ingesta de 5 artículos, 1 falso positivo
+- **5 ingestados, 1 excluido.** Pendientes: 14 → 8 (129/137 procesados).
+  - 2026-08-27 Día a Día — Mi Primer Empleo Agro, 428 jóvenes → darien_comarca, subsidios_programas. La sesión 269 dudaba del título; el texto completo confirma que es un programa agropecuario
+  - 2026-09-07 La Estrella — bancos forrajeros en Aguadulce → ganaderia_bovina. Parece la misma jornada que la nota de Panamá América del 2026-09-09; se enlazaron para no contarla dos veces
+  - 2026-09-07 Panamá América — fin del control de precios → precios_mercados, ima
+  - 2026-09-11 Crítica — capacitación en café robusta en Buena Vista (Colón) → cafe_cacao
+  - 2026-09-11 Día a Día — préstamo de CAF por $500 millones al Banco Nacional → credito_financiamiento. El titular lo atribuye al agro, pero el texto le asigna al menos la mitad
+- **FALSO POSITIVO**: 2026-09-06 Panamá América — inseguridad alimentaria en Centroamérica. Los datos son de Guatemala, Honduras, El Salvador y Nicaragua; Panamá solo aparece como ruta migratoria. Se marcó como procesado para sacarlo de la cola, por lo que `stats` lo suma como «ingestado». https://www.panamaamerica.com.pa/sociedad/alimentos-en-riesgo-en-centroamerica-el-nino-amenaza-66-millones-de-personas-1266008
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (16:08 UTC; las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-28 21:16 UTC, success) guardó 24. Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40, sin avance; el límite de tiempo sigue sin corregirse (sesiones 263 y 265).
+- **Próxima ingesta** (texto ya leído): «Desconectarán suministro eléctrico…» (Crítica, 2026-09-04) es un falso positivo: trata del servicio eléctrico de Puerto Armuelles y el MIDA solo es dueño del medidor. «Los Pozos exige… carretera y puente» (Día a Día, 2026-09-09) es dudoso: es sobre todo vial. «IMA comprará mil cerdos» permitiría crear `topics/porcicultura.md`, que el índice enlaza y no existe.
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md` muy por encima de 800 palabras (no se amplió en esta sesión); el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).

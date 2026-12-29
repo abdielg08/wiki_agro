@@ -2,8 +2,8 @@
 title: Precios y Mercados Agropecuarios en Panamá
 type: topic
 tags: [precios, mercados, importaciones, arroz, cebolla, volatilidad, mida]
-last_updated: 2026-12-27
-article_count: 8
+last_updated: 2026-12-29
+article_count: 9
 sources:
   - "https://www.prensa.com/economia/que-ocurre-con-el-arroz-en-panama-productores-temen-perdidas-en-la-cosecha-mientras-la-industria-justifica-las-importaciones/"
   - "https://www.prensa.com/economia/mida-confirma-la-llegada-de-20-mil-quintales-de-cebolla-importada/"
@@ -12,6 +12,7 @@ sources:
   - "https://www.critica.com.pa/nacional/guardar-15-palitos-ima-prepara-500-mil-para-navidad-517278"
   - "https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789"
   - "https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067"
+  - "https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056"
 related: [topics/arroz.md, topics/hortalizas.md, topics/comercio_exterior.md, topics/credito_financiamiento.md, topics/subsidios_programas.md, entities/mida.md, topics/veraguas.md, topics/ganaderia_bovina.md, entities/ima.md]
 ---
 
@@ -30,6 +31,7 @@ Los precios agropecuarios en Panamá enfrentan volatilidad estructural derivada 
 - **2026-11-27**: en Calobre y Santa Fe (Veraguas), caminos intransitables impiden sacar la producción al mercado y causan pérdidas anuales de cosecha a pequeños productores [Crítica, 2026-11-27](https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597) ([resumen](../summaries/20261127_critica_caminos-destruidos-cosechas-veraguas.md))
 - **2026-11-25**: productores de Cañaveral (Veraguas) llevarán **2,200 quintales de guandú** proyectados directamente a Merca Panamá y tres cadenas de supermercados, para reducir intermediarios [Panamá América, 2026-11-25](https://www.panamaamerica.com.pa/provincias/guandu-de-veraguas-llegara-merca-panama-y-supermercados-desde-diciembre-1282536) ([resumen](../summaries/20261125_panamaamerica_guandu-canaveral-merca-panama.md))
 - **2026-10-15**: el IMA compra queso nacional para sostener el precio de la leche grado C [La Estrella de Panamá, 2026-10-15](https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789) ([resumen](../summaries/20261015_laestrella_ima-compra-queso-nacional.md)); los gremios lo respaldan, pero piden trazabilidad y critican las importaciones de lácteos [Panamá América, 2026-10-22](https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067) ([resumen](../summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md))
+- **2026-09-07**: el MICI reitera que no renovará el **control de precios**, vigente desde 2014. Según el ministro, había sacado del mercado el arroz de primera; lo reemplazaría un acuerdo voluntario, la «Canasta Panamá Pa' Ti» [Panamá América, 2026-09-07](https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056) ([resumen](../summaries/20260907_panamaamerica_fin-control-precios.md))
 - **2026-09-30**: el IMA anuncia **500,000 jamones** para las Naviferias, en canastas de $15 [Crítica, 2026-09-30](https://www.critica.com.pa/nacional/guardar-15-palitos-ima-prepara-500-mil-para-navidad-517278) ([resumen](../summaries/20260930_critica_ima-jamones-naviferias-2026.md))
 
 ## Tendencias (2015–2025)
