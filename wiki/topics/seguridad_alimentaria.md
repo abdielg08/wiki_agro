@@ -2,12 +2,13 @@
 title: Seguridad Alimentaria en Panamá
 type: topic
 tags: [seguridad-alimentaria, pobreza-rural, produccion-nacional, importaciones, agricultura-familiar]
-last_updated: 2026-12-28
-article_count: 4
+last_updated: 2026-12-29
+article_count: 5
 sources:
   - "https://www.prensa.com/impresa/economia/Impulsan-desarrollo-agricultura-familiar_0_5415958417.html"
   - "https://www.panamaamerica.com.pa/variedades/idalides-calderon-una-heroina-del-agro-recibe-reconocimiento-de-la-fao-1267668"
   - "https://www.critica.com.pa/nacional/panama-presume-avances-en-seguridad-alimentaria-ante-la-fao-505612"
+  - "https://www.critica.com.pa/nacional/agro-clima-y-comida-panama-y-fao-trazan-plan-hasta-2030-515448"
 related: [topics/arroz.md, topics/maiz.md, topics/precios_mercados.md, topics/politicas_agropecuarias.md, topics/chirique.md, entities/fao_panama.md]
 ---
 
@@ -26,6 +27,9 @@ Panamá enfrenta una paradoja: es un país de ingresos medios-altos con alta des
 ## Inseguridad Alimentaria
 - **2026-03-05**: ante la FAO, el ministro Linares afirmó que la población con problemas para acceder a alimentos bajó del **21% (2002)** a cerca del **5.5%**; la nota no cita la medición de origen [Crítica, 2026-03-05](https://www.critica.com.pa/nacional/panama-presume-avances-en-seguridad-alimentaria-ante-la-fao-505612) ([resumen](../summaries/20260305_critica_seguridad-alimentaria-conferencia-fao.md))
 - En la misma intervención vinculó la seguridad alimentaria con la **seguridad hídrica**, tras las sequías de El Niño (ver [Agua y Riego](agua_riego.md))
+
+## Cooperación con la FAO
+- **2026-08-28**: se anuncia para el 31 de agosto la firma del **Marco de Programación por País FAO-Panamá 2026-2030**, con foco en agricultura familiar, digitalización, pesca sostenible y alimentación saludable. La FAO advierte sobre desigualdades territoriales y efectos del clima [Crítica, 2026-08-28](https://www.critica.com.pa/nacional/agro-clima-y-comida-panama-y-fao-trazan-plan-hasta-2030-515448) ([resumen](../summaries/20260828_critica_fao-marco-programacion-2026-2030.md))
 
 ## Cultivos Estratégicos
 - **Arroz**: alimento básico de la dieta panameña, producción local subsidiada
