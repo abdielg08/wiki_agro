@@ -1980,3 +1980,15 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - **Ventanas GDELT v2**: 1 de ~40, sin avance. El límite de tiempo sigue sin corregirse (sesiones 263 y 265); requiere un cambio en `scripts/` o `config/`.
 - **Próxima ingesta** (texto ya leído): «Seis empresas pujan… caminos agrícolas» (Panamá América, 2026-09-09) es válido: 5.195 km de caminos de producción en Herrera. «Los Pozos exige… carretera y puente» (Día a Día, 2026-09-09) es dudoso: es sobre todo vial y solo menciona de paso a ganaderos y productores.
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261; también en los tres de hoy); `entities/mida.md` muy por encima de 800 palabras (no se amplió); el índice enlaza páginas inexistentes (cana_azucar, cocle, bocas_del_toro).
+
+## 2026-12-30 08:09
+INGEST: 2 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-30] routine | sesión 272 — ingesta de 1 artículo, 1 falso positivo
+- **1 ingestado, 1 excluido.** Pendientes: 2 → 0 (137/137 procesados). No se llegó a 5 porque la cola solo tenía 2.
+  - 2026-09-09 Panamá América — licitación de 5.195 km de caminos de producción en Herrera → azuero
+- **FALSO POSITIVO**: 2026-09-09 Día a Día — carretera Los Pozos-Macaracas. Es un reclamo vial y comunitario (también agua potable, colegio y turismo); ganaderos y productores solo se mencionan como usuarios, sin datos agropecuarios. A diferencia de la nota de Chumical (2026-08-28), no documenta efectos en ningún rubro. Se marcó como procesado para sacarlo de la cola, por lo que `stats` lo suma como «ingestado». https://www.diaadia.com.pa/el-pais/los-pozos-exige-atencion-urgente-para-rehabilitar-carretera-y-puente-791520
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (08:08 UTC; las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-29 18:25 UTC, success) guardó 0. Días sin descargas nuevas: 2; **mañana se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0.
+- **Ventanas GDELT v2**: 1 de ~40, sin avance. Con la cola vacía, no habrá qué ingestar hasta que el fetch guarde artículos. El límite de tiempo sigue sin corregirse (sesiones 263 y 265); **requiere intervención humana** en `scripts/` o `config/`.
+- Se agregó a la tabla de sesiones de `metrics.md` la fila de la sesión 271, que faltaba.
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md` muy por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, cocle, bocas_del_toro).

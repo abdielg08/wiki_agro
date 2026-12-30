@@ -3,13 +3,14 @@ title: Azuero — Ganadería, Sequía Estructural y Arroz
 type: topic
 tags: [azuero, los-santos, herrera, sequia, ganaderia, arroz]
 last_updated: 2026-12-30
-article_count: 5
+article_count: 6
 sources:
   - "https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html"
   - "https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384"
   - "https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067"
   - "https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192"
   - "https://www.critica.com.pa/nacional/van-7-crecidas-rio-parita-deja-incomunicado-al-pueblo-de-chumical-515379"
+  - "https://www.panamaamerica.com.pa/provincias/seis-empresas-pujan-por-la-rehabilitacion-de-caminos-agricolas-entre-el-pedregoso-y-la"
 related: [topics/cambio_climatico.md, topics/agua_riego.md, topics/ganaderia_bovina.md, topics/arroz.md, entities/mida.md, topics/frutas.md]
 ---
 
@@ -25,6 +26,7 @@ Azuero (provincias de Los Santos y Herrera) es la región agropecuaria panameña
 - El Niño 2015-2016: más de **15,000 cabezas de ganado** murieron por deshidratación y falta de forraje en Azuero; **65%** de caída en rendimientos de arroz en Los Santos [TVN, 2016-03-01] (ver [Cambio Climático](cambio_climatico.md))
 - El Plan Nacional Agropecuario 2024-2029 destina **25,000 hectáreas** nuevas de riego con foco en Azuero (ver [Políticas Agropecuarias](politicas_agropecuarias.md))
 - **2026-08-28**: una crecida del río Parita vuelve a destruir el vado de **Chumical** (Herrera), que ha cedido al menos siete veces, y dificulta sacar ñame, otoe, yuca y reses; los vecinos piden un puente [Crítica, 2026-08-28](https://www.critica.com.pa/nacional/van-7-crecidas-rio-parita-deja-incomunicado-al-pueblo-de-chumical-515379) ([resumen](../summaries/20260828_critica_chumical-rio-parita-vado.md))
+- **2026-09-09**: seis empresas participan en la homologación del MOP para rehabilitar **5.195 km** de caminos de producción entre El Pedregoso y La Candelaria (Herrera), con precio de referencia de B/. 2,107,354.31 [Panamá América, 2026-09-09](https://www.panamaamerica.com.pa/provincias/seis-empresas-pujan-por-la-rehabilitacion-de-caminos-agricolas-entre-el-pedregoso-y-la) ([resumen](../summaries/20260909_panamaamerica_caminos-pedregoso-candelaria.md))
 - **2026-09-10**: el MIDA actualiza el registro de arroceros de **Tonosí**, una de las zonas santeñas con mayor densidad de siembra [Panamá América, 2026-09-10](https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192) ([resumen](../summaries/20260910_panamaamerica_registro-arroceros-tonosi.md))
 - **2026-10-09**: un terremoto hundió el suelo en **Isla Cañas** y el mar cubrió campos listos para cosechar; quedaron arena y sal. La agricultura fue afectada «casi al 100%», según un morador; se perdieron sandía, arroz y maíz, sin pérdidas totales contabilizadas [La Estrella de Panamá, 2026-11-25](https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384) ([resumen](../summaries/20261125_laestrella_isla-canas-campos-salados-terremoto.md))
 - **2026-10-22**: Azuero concentra **2,400 de los 2,750** productores de leche grado C que dependen de la compra estatal de queso, según Proleche. En **Tonosí**, los cortes de luz y vías tras el terremoto causaron la pérdida de 35,000 litros de leche [Panamá América, 2026-10-22](https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067) ([resumen](../summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md))
