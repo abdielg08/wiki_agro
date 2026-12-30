@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-30 (sesión 272)
+last_updated: 2026-12-30 (sesión 273)
 ---
+
+> **Actualización 2026-12-30 (sesión 273, 16:08 UTC)**: Pendientes: 0 (137/137 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-29 18:25 UTC, success, 0 artículos); dentro del retraso habitual. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 2; **mañana se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0. Páginas wiki: 132. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
 > **Actualización 2026-12-30 (sesión 272, 08:08 UTC)**: 1 artículo ingestado, 1 falso positivo excluido (ver `log.md`); solo quedaban 2 en cola. **Pendientes: 0** (137/137 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-29 18:25 UTC, success, 0 artículos). Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 2; **mañana se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0. Páginas wiki: 132. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
@@ -1009,6 +1011,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-29 (sesión 270) | 5 | 8 | 1 falso positivo (inseguridad alimentaria en Centroamérica). Fetch de hoy aún no corre a las 16:08 UTC. |
 | 2026-12-30 (sesión 271) | 5 | 2 | 1 falso positivo (corte eléctrico en Puerto Armuelles). Fetch del 2026-12-29: 0 artículos. |
 | 2026-12-30 (sesión 272) | 1 | 0 | 1 falso positivo (carretera Los Pozos-Macaracas). Cola vacía. Fetch de hoy aún no corre a las 08:08 UTC. |
+| 2026-12-30 (sesión 273) | 0 | 0 | Diagnóstico; cola vacía. Fetch de hoy aún no corre a las 16:08 UTC. |
 
 ---
 
