@@ -1647,7 +1647,8 @@
     "title": "Los Pozos exige atención urgente para rehabilitar carretera y puente",
     "date": "2026-09-09",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-30T08:09:10.882106"
   },
   "https://www.panamaamerica.com.pa/provincias/seis-empresas-pujan-por-la-rehabilitacion-de-caminos-agricolas-entre-el-pedregoso-y-la": {
     "saved_at": "2026-12-28T21:28:59.480397",
@@ -1655,7 +1656,8 @@
     "title": "Seis empresas pujan por la rehabilitación de caminos agrícolas entre El Pedregoso y La Candelaria",
     "date": "2026-09-09",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-30T08:09:10.882153"
   },
   "https://www.laestrella.com.pa/economia/panama-impulsa-bancos-forrajeros-para-enfrentar-la-sequia-EK25498048": {
     "saved_at": "2026-12-28T21:29:24.297345",

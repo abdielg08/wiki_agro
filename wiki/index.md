@@ -197,6 +197,7 @@ article_count: 0
 | 2026-08-31 | Crítica | [IMA comprará mil cerdos](summaries/20260831_critica_ima-compra-mil-cerdos.md) | Acuerdo con la APUP ante la sobreproducción |
 | 2026-09-02 | La Estrella | [Entrevista a Rene Orellana (FAO)](summaries/20260902_laestrella_orellana-fao-subalimentacion.md) | Subalimentación en 4.7%; más de $20 millones previstos |
 | 2026-09-10 | La Estrella | [MIDA amplía el uso de Copernicus](summaries/20260910_laestrella_mida-copernicus-monitoreo.md) | Monitoreo satelital del agro con la Agencia Espacial Europea |
+| 2026-09-09 | Panamá América | [Licitación de caminos agrícolas en Herrera](summaries/20260909_panamaamerica_caminos-pedregoso-candelaria.md) | 5.195 km entre El Pedregoso y La Candelaria; B/. 2.1 millones de referencia |
 
 ---
 
