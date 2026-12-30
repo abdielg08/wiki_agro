@@ -2,7 +2,7 @@
 title: Índice del Wiki Agropecuario de Panamá
 type: overview
 tags: [indice, navegacion]
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 article_count: 0
 ---
 
@@ -38,7 +38,7 @@ article_count: 0
 | Página | Descripción |
 |--------|-------------|
 | [ganaderia_bovina.md](topics/ganaderia_bovina.md) | Cría, leche, carne; regiones ganaderas |
-| [porcicultura.md](topics/porcicultura.md) | Producción porcina nacional |
+| [porcicultura.md](topics/porcicultura.md) | Sobreproducción de cerdo y compra del IMA (2026) |
 | [avicultura.md](topics/avicultura.md) | Pollos de engorde, huevos, industria avícola |
 | [acuicultura_pesca.md](topics/acuicultura_pesca.md) | Pesca artesanal e industrial, áreas protegidas, arroz con peces |
 
@@ -192,7 +192,12 @@ article_count: 0
 | 2026-09-07 | Panamá América | [Gobierno no renovará el control de precios](summaries/20260907_panamaamerica_fin-control-precios.md) | Vigente desde 2014; lo reemplazaría la Canasta Panamá Pa' Ti |
 | 2026-09-11 | Crítica | [Capacitación en café robusta en Buena Vista, Colón](summaries/20260911_critica_cafe-robusta-buena-vista-colon.md) | 25 participantes; cosecha, postcosecha y manejo de plagas |
 | 2026-09-11 | Día a Día | [CAF presta $500 millones al Banco Nacional](summaries/20260911_diaadia_caf-prestamo-banco-nacional-agro.md) | Al menos la mitad para agro y agroindustria |
+| 2026-08-28 | Crítica | [Río Parita deja incomunicado a Chumical](summaries/20260828_critica_chumical-rio-parita-vado.md) | Vado destruido al menos siete veces; afecta ñame, otoe, yuca y reses en Herrera |
+| 2026-08-28 | La Estrella | [FAO y Panamá impulsan nuevo plan agroalimentario](summaries/20260828_laestrella_fao-panama-mpp-2026-2030.md) | Mismo anuncio que la nota de Crítica; cooperación técnica desde 1951 |
+| 2026-08-31 | Crítica | [IMA comprará mil cerdos](summaries/20260831_critica_ima-compra-mil-cerdos.md) | Acuerdo con la APUP ante la sobreproducción |
+| 2026-09-02 | La Estrella | [Entrevista a Rene Orellana (FAO)](summaries/20260902_laestrella_orellana-fao-subalimentacion.md) | Subalimentación en 4.7%; más de $20 millones previstos |
+| 2026-09-10 | La Estrella | [MIDA amplía el uso de Copernicus](summaries/20260910_laestrella_mida-copernicus-monitoreo.md) | Monitoreo satelital del agro con la Agencia Espacial Europea |
 
 ---
 
-*Última actualización del índice: 2026-12-29*
+*Última actualización del índice: 2026-12-30*
