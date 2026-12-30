@@ -1629,7 +1629,8 @@
     "title": "Panamá amplía el uso de Copernicus para el monitoreo del sector agropecuario",
     "date": "2026-09-10",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-30T00:10:24.478221"
   },
   "https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149": {
     "saved_at": "2026-12-28T21:28:36.735459",
@@ -1689,7 +1690,8 @@
     "title": "Desconectarán suministro eléctrico a usuarios de Puerto Armuelles desde el 30",
     "date": "2026-09-04",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-30T00:10:24.263544"
   },
   "https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966": {
     "saved_at": "2026-12-28T21:30:20.384375",
@@ -1715,7 +1717,8 @@
     "title": "  La prevalencia de subalimentación ha bajado en Panamá , pero  hay que hacer un esfuerzo mayor : Rene Orellana",
     "date": "2026-09-02",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-30T00:10:24.263523"
   },
   "https://www.critica.com.pa/nacional/ima-comprara-mil-cerdos-productores-nacionales-515549": {
     "saved_at": "2026-12-28T21:31:02.434302",
@@ -1723,7 +1726,8 @@
     "title": "IMA comprará mil cerdos a productores nacionales",
     "date": "2026-08-31",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-30T00:10:24.263501"
   },
   "https://www.diaadia.com.pa/el-pais/productores-de-nuevo-tonosi-apuestan-por-el-cultivo-de-platano-con-la-tecnica-de-tres": {
     "saved_at": "2026-12-28T21:31:10.972574",
@@ -1749,7 +1753,8 @@
     "title": "FAO y Panamá impulsan nuevo plan para transformar los sistemas agroalimentarios",
     "date": "2026-08-28",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-30T00:10:24.263468"
   },
   "https://www.critica.com.pa/nacional/comision-de-presupuesto-da-luz-verde-fondos-para-ambiente-salud-y-arroz-515408": {
     "saved_at": "2026-12-28T21:31:27.393601",
@@ -1766,7 +1771,8 @@
     "title": " ¡ Van 7 crecidas ! Río Parita deja incomunicado al pueblo de Chumical",
     "date": "2026-08-28",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-30T00:10:24.263411"
   },
   "https://www.panamaamerica.com.pa/sociedad/cobre-panama-con-su-programa-cobre-emprende-el-pitch-fortalece-cafe-tulu-1265679": {
     "saved_at": "2026-12-28T21:31:38.711423",

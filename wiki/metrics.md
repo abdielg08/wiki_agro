@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-29 (sesión 270)
+last_updated: 2026-12-30 (sesión 271)
 ---
+
+> **Actualización 2026-12-30 (sesión 271, 00:10 UTC)**: 5 artículos ingestados, 1 falso positivo excluido (ver `log.md`). **Pendientes: 2** (135/137 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre. **El del 2026-12-29 (18:25 UTC, success) guardó 0**: GDELT y RSS bloqueados (403/429) y tiempo agotado. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 2; **el 2026-12-31 se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0. Páginas wiki: 131. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
 > **Actualización 2026-12-29 (sesión 270, 16:08 UTC)**: 5 artículos ingestados, 1 falso positivo excluido (ver `log.md`). **Pendientes: 8** (129/137 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-28 21:16 UTC, success, 24 artículos); dentro del retraso habitual. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 1. Páginas wiki: 125. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
@@ -682,15 +684,15 @@ last_updated: 2026-12-29 (sesión 270)
 | Métrica | Valor | Meta |
 |---------|-------|------|
 | Artículos en sources/ (descargados) | 137 | ↑ continuo |
-| Artículos reales ingestados (wiki) | 92 (resúmenes en `summaries/`) | = total sin falsos positivos |
-| Falsos positivos acumulados (documentados) | 32, más 3 excluidos por relevancia no verificable (2026-12-22, 2026-12-27 y 2026-12-28) | **0 nuevos** ingestados |
+| Artículos reales ingestados (wiki) | 97 (resúmenes en `summaries/`) | = total sin falsos positivos |
+| Falsos positivos acumulados (documentados) | 33, más 3 excluidos por relevancia no verificable (2026-12-22, 2026-12-27 y 2026-12-28) | **0 nuevos** ingestados |
 | Fuera de cobertura temporal (pre-2015) | 2 | — |
-| Pendientes de ingesta | 8 | 0 |
-| Páginas en wiki/ | 125 (23 topics, 7 entidades, 92 resúmenes, 3 overview) | ↑ continuo |
+| Pendientes de ingesta | 2 | 0 |
+| Páginas en wiki/ | 131 (24 topics, 7 entidades, 97 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
 | Ventanas GDELT completadas (`_gdelt_windows_v2`) | 1 (2026-09-20 → 2026-12-19) | ~40 (2017 → hoy) |
-| Días sin artículos NUEVOS descargados | 1 (último: 2026-12-28) | máx 3 antes de diagnosticar |
-| Estado del job de fetch (GitHub Actions) | **Corre, con avance mínimo**: corrida del 2026-12-28 21:16 UTC, success, 24 artículos; tiempo agotado antes de completar la ventana 2026-06-21 → 2026-09-19. La Prensa e IICA suelen devolver 403/429 | corridas diarias exitosas + avance real de ventanas |
+| Días sin artículos NUEVOS descargados | 2 (último: 2026-12-28) | máx 3 antes de diagnosticar |
+| Estado del job de fetch (GitHub Actions) | **Corre, con avance mínimo**: corrida del 2026-12-29 18:25 UTC, success, 0 artículos; GDELT bloqueado (403/429) y tiempo agotado. La anterior (2026-12-28) guardó 24. La Prensa e IICA suelen devolver 403/429 | corridas diarias exitosas + avance real de ventanas |
 
 ---
 
