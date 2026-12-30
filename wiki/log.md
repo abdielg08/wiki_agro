@@ -1962,3 +1962,21 @@ INGEST: 6 artículos marcados como ingestados por sesión Claude Code
 - **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (16:08 UTC; las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-28 21:16 UTC, success) guardó 24. Días sin descargas nuevas: 1. Ventanas GDELT v2: 1 de ~40, sin avance; el límite de tiempo sigue sin corregirse (sesiones 263 y 265).
 - **Próxima ingesta** (texto ya leído): «Desconectarán suministro eléctrico…» (Crítica, 2026-09-04) es un falso positivo: trata del servicio eléctrico de Puerto Armuelles y el MIDA solo es dueño del medidor. «Los Pozos exige… carretera y puente» (Día a Día, 2026-09-09) es dudoso: es sobre todo vial. «IMA comprará mil cerdos» permitiría crear `topics/porcicultura.md`, que el índice enlaza y no existe.
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md` muy por encima de 800 palabras (no se amplió en esta sesión); el índice enlaza páginas inexistentes (cana_azucar, porcicultura, cocle, bocas_del_toro).
+
+## 2026-12-30 00:10
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-30] routine | sesión 271 — ingesta de 5 artículos, 1 falso positivo
+- **5 ingestados, 1 excluido.** Pendientes: 8 → 2 (135/137 procesados).
+  - 2026-08-28 Crítica — vado destruido en el río Parita, Chumical (Herrera) → azuero. Es una nota vial, pero documenta el efecto en ñame, otoe, yuca y reses
+  - 2026-08-28 La Estrella — Marco de Programación FAO-Panamá → seguridad_alimentaria, fao_panama. Mismo hecho que la nota de Crítica de ese día; se enlazaron para no contarlo dos veces
+  - 2026-08-31 Crítica — el IMA comprará mil cerdos → porcicultura, ima
+  - 2026-09-02 La Estrella — entrevista a Rene Orellana (FAO) → seguridad_alimentaria, agua_riego, fao_panama. Da por hecha la firma del marco
+  - 2026-09-10 La Estrella — Copernicus para monitoreo agropecuario → tecnologia_innovacion. Se adelantó en la cola para completar los 5
+- **FALSO POSITIVO**: 2026-09-04 Crítica — corte eléctrico en Puerto Armuelles. Trata del servicio eléctrico de usuarios urbanos; el MIDA solo es dueño del medidor. Se marcó como procesado para sacarlo de la cola, por lo que `stats` lo suma como «ingestado». https://www.critica.com.pa/nacional/desconectaran-suministro-electrico-usuarios-de-puerto-armuelles-desde-el-30-515831
+- **Página nueva**: `topics/porcicultura.md` (el índice ya la enlazaba y no existía).
+- **Discrepancias registradas**: subalimentación de 4.7% (FAO) frente al 5.5% citado por el ministro en marzo; vigencia del marco FAO de cuatro o cinco años según la nota.
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (00:10 UTC). El del 2026-12-29 (18:25 UTC, corrida 52585413923, success, commit `ea2b7a0`) guardó **0**: RSS de IICA y La Prensa bloqueados (403/429), DDG sin resultados y GDELT bloqueado (403/429) en las ventanas 2026-06-21→09-19 y 2026-03-22→06-20. En 2025-12-21→2026-03-21 se agotó el tiempo sin guardar nada. Días sin descargas nuevas: 2; **el 2026-12-31 se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0.
+- **Ventanas GDELT v2**: 1 de ~40, sin avance. El límite de tiempo sigue sin corregirse (sesiones 263 y 265); requiere un cambio en `scripts/` o `config/`.
+- **Próxima ingesta** (texto ya leído): «Seis empresas pujan… caminos agrícolas» (Panamá América, 2026-09-09) es válido: 5.195 km de caminos de producción en Herrera. «Los Pozos exige… carretera y puente» (Día a Día, 2026-09-09) es dudoso: es sobre todo vial y solo menciona de paso a ganaderos y productores.
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261; también en los tres de hoy); `entities/mida.md` muy por encima de 800 palabras (no se amplió); el índice enlaza páginas inexistentes (cana_azucar, cocle, bocas_del_toro).
