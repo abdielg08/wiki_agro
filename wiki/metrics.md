@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-31 (sesión 275)
+last_updated: 2026-12-31 (sesión 276)
 ---
+
+> **Actualización 2026-12-31 (sesión 276, 16:08 UTC)**: Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-30 18:11 UTC, success, 14 artículos, ya procesados); dentro del retraso habitual. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 1. Páginas wiki: 143. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
 > **Actualización 2026-12-31 (sesión 275, 08:08 UTC)**: 6 artículos ingestados (3 de ellos solo título), 1 falso positivo excluido (ver `log.md`). **Pendientes: 0** (151/151 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-30 18:11 UTC, success, 14 artículos). Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 1. Páginas wiki: 143. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
@@ -1018,6 +1020,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-30 (sesión 273) | 0 | 0 | Diagnóstico; cola vacía. Fetch de hoy aún no corre a las 16:08 UTC. |
 | 2026-12-31 (sesión 274) | 5 | 7 | 2 falsos positivos (estafas con mascotas, dos notas del mismo hecho). Fetch del 2026-12-30: 14 artículos. |
 | 2026-12-31 (sesión 275) | 6 | 0 | 1 falso positivo (bambú en Coclé del Norte). Cola vacía. Fetch de hoy aún no corre a las 08:08 UTC. |
+| 2026-12-31 (sesión 276) | 0 | 0 | Diagnóstico; cola vacía. Fetch de hoy aún no corre a las 16:08 UTC. |
 
 ---
 
