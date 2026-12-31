@@ -2035,3 +2035,8 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. Con la cola vacía, el avance depende del próximo fetch. El límite de tiempo sigue sin corregirse (sesiones 263, 265 y 274); **requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml`.
 - Se separaron en `metrics.md` las filas de las sesiones 273 y 274, que estaban unidas en una sola línea.
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md` muy por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, cocle, bocas_del_toro).
+
+## [2026-12-31] routine | sesión 276 — diagnóstico (0 pendientes)
+- Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos: la cola quedó vacía en la sesión 275. No se ejecutó `mark-all-ingested` porque no había lote.
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 16:08 UTC (las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-30 18:11 UTC, corrida 52810160412, success) guardó 14, ya procesados. Días sin descargas nuevas: 1.
+- **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. El límite de tiempo sigue sin corregirse (sesiones 263, 265 y 274); **requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml`.
