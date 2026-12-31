@@ -1905,7 +1905,8 @@
     "title": "Entre montañas y selvas : Los cultivos que están reescribiendo el desarrollo panameño",
     "date": "2026-02-25",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T08:09:48.627413"
   },
   "https://www.critica.com.pa/nacional/cocle-del-norte-apuesta-por-la-conservacion-con-proyecto-de-bambu-504948": {
     "saved_at": "2026-12-30T18:24:19.635320",
@@ -1913,7 +1914,8 @@
     "title": "Coclé del Norte apuesta por la conservación con proyecto de bambú",
     "date": "2026-02-22",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T08:09:48.962055"
   },
   "https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941": {
     "saved_at": "2026-12-30T18:24:22.710605",
@@ -1921,7 +1923,8 @@
     "title": "Productores molestos exigen retirar cebolla importada de supermercados",
     "date": "2026-02-22",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T08:09:48.794524"
   },
   "https://www.prensa.com/opinion/herencia-campesina-suelo-ordenado-el-rescate-de-la-tierra-agricola-en-herrera/": {
     "saved_at": "2026-12-30T18:24:36.990649",
@@ -1929,7 +1932,8 @@
     "title": "Herencia campesina , suelo ordenado : el rescate de la tierra agrícola en Herrera",
     "date": "2026-02-21",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T08:09:48.627466"
   },
   "https://www.diaadia.com.pa/el-pais/operacion-vertice-deja-tres-aprehendidos-por-delitos-contra-la-administracion-publica": {
     "saved_at": "2026-12-30T18:24:42.630434",
@@ -1937,7 +1941,8 @@
     "title": "Operación Vértice deja tres aprehendidos por delitos contra la administración pública",
     "date": "2026-02-20",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T08:09:48.627448"
   },
   "https://www.telemetro.com/nacionales/detienen-funcionario-peculado-proyecto-cacao-panama-n6070471": {
     "saved_at": "2026-12-30T18:24:44.839941",
@@ -1945,7 +1950,8 @@
     "title": "Detienen a funcionario por peculado en proyecto de cacao en Panamá",
     "date": "2026-02-20",
     "source": "telemetro.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T08:09:48.627376"
   },
   "https://www.panamaamerica.com.pa/sociedad/ima-anuncia-nueva-tienda-del-pueblo-en-el-mercado-municipal-de-alcalde-diaz-1258735": {
     "saved_at": "2026-12-30T18:25:03.538037",
@@ -1953,7 +1959,8 @@
     "title": "Ima anuncia nueva Tienda del Pueblo en el Mercado Municipal de Alcalde Díaz",
     "date": "2026-02-18",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T08:09:48.627432"
   },
   "https://www.laestrella.com.pa/economia/arroceros-advierten-distorsiones-en-el-mercado-por-sobreoferta-y-sospechas-de-contrabando-FE19845213": {
     "saved_at": "2026-12-30T18:25:38.006841",

@@ -3,7 +3,7 @@ title: Café y Cacao en Panamá
 type: topic
 tags: [cafe, cacao, chiriqui, covid19, bioseguridad, cosecha]
 last_updated: 2026-12-31
-article_count: 12
+article_count: 14
 sources:
   - "https://www.midiario.com/nacionales/presentan-plan-para-potenciar-el-cacao-panameno-en-expo-de-cafe-en-chiriqui/"
   - "https://www.prensa.com/provincias/fijan-medidas-para-prevenir-casos-de-la-covid-19-en-la-proxima-cosecha-de-cafe/"
@@ -14,7 +14,9 @@ sources:
   - "https://www.panamaamerica.com.pa/economia/cafe-panameno-gana-terreno-dentro-y-fuera-1265671"
   - "https://www.panamaamerica.com.pa/sociedad/cobre-panama-con-su-programa-cobre-emprende-el-pitch-fortalece-cafe-tulu-1265679"
   - "https://www.critica.com.pa/nacional/impulsan-el-cultivo-y-cuidado-del-cafe-robusta-en-buena-vista-colon-516168"
-related: [topics/chirique.md, topics/comercio_exterior.md]
+  - "https://www.diaadia.com.pa/el-pais/operacion-vertice-deja-tres-aprehendidos-por-delitos-contra-la-administracion-publica"
+  - "https://www.telemetro.com/nacionales/detienen-funcionario-peculado-proyecto-cacao-panama-n6070471"
+related: [topics/credito_financiamiento.md, topics/chirique.md, topics/comercio_exterior.md]
 ---
 
 # Café y Cacao en Panamá
@@ -40,6 +42,7 @@ El café de altura se cultiva principalmente en las tierras altas de la provinci
 - **2026-10-22**: La Prensa publica una nota sobre el inicio de la «revolución» del café de especialidad en Panamá (solo título) [La Prensa, 2026-10-22](https://www.prensa.com/economia/el-legado-como-comenzo-la-revolucion-del-cafe-de-especialidad-en-panama/) ([resumen](../summaries/20261022_prensacom_legado-cafe-especialidad.md))
 - **2026-11-18**: Panamá crea una comisión para que café y cacao cumplan el reglamento europeo de productos libres de deforestación (EUDR), que exige geolocalizar las parcelas [Panamá América, 2026-11-28](https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702) ([resumen](../summaries/20261128_panamaamerica_comision-eudr-mercado-europeo.md))
 - **2026-02-05**: se presenta en una expo de café en Chiriquí un plan para potenciar el **cacao** panameño (solo título) [Mi Diario, 2026-02-05](https://www.midiario.com/nacionales/presentan-plan-para-potenciar-el-cacao-panameno-en-expo-de-cafe-en-chiriqui/) ([resumen](../summaries/20260205_midiario_plan-cacao-expo-cafe-chiriqui.md))
+- **2026-02-20**: tres aprehendidos por una supuesta lesión de más de **$650 mil** al Instituto de Seguro Agropecuario (ISA), vinculada a un proyecto de plantas de cacao; el caso está en investigación [Día a Día, 2026-02-20](https://www.diaadia.com.pa/el-pais/operacion-vertice-deja-tres-aprehendidos-por-delitos-contra-la-administracion-publica) ([resumen](../summaries/20260220_diaadia_operacion-vertice-isa-cacao.md)). Telemetro informa el mismo día de un funcionario detenido por peculado en un proyecto de cacao (solo título; posible mismo caso) [Telemetro, 2026-02-20](https://www.telemetro.com/nacionales/detienen-funcionario-peculado-proyecto-cacao-panama-n6070471) ([resumen](../summaries/20260220_telemetro_peculado-proyecto-cacao.md))
 
 ## Tendencias (2015–2025)
 
@@ -60,4 +63,5 @@ El café de altura se cultiva principalmente en las tierras altas de la provinci
 
 - [Chiriquí](chirique.md)
 - [Comercio Exterior](comercio_exterior.md)
+- [Crédito y Financiamiento](credito_financiamiento.md)
 - [MIDA](../entities/mida.md)

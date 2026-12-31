@@ -2017,3 +2017,21 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - **Ventanas GDELT v2**: 1 de ~40, sin avance. La ventana 2025-12-21→2026-03-21 devolvió 447 resultados, pero llegó a los 12 minutos de corrida y solo quedaron unos 3 para descargar. Las dos ventanas bloqueadas consumieron unos 7 minutos antes. **Requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml` (sesiones 263 y 265).
 - **Próxima ingesta** (texto ya leído): válidos «cebolla importada» (Crítica, 02-22) y «Tienda del Pueblo» (Panamá América, 02-18). «Operación Vértice» (Día a Día) y «peculado en proyecto de cacao» (Telemetro, solo título), ambos del 02-20, parecen el mismo caso: lesión de más de 650 mil dólares al ISA. «Bambú en Coclé del Norte» (Crítica, 02-22) es dudoso: sobre todo ambiental. Las dos columnas de La Prensa (02-21 y 02-25) son solo título.
 - Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261; también en los de hoy); `entities/mida.md` muy por encima de 800 palabras (no se amplió); el índice enlaza páginas inexistentes (cana_azucar, cocle, bocas_del_toro).
+
+## 2026-12-31 08:09
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-31] routine | sesión 275 — ingesta de 6 artículos, 1 falso positivo
+- **6 ingestados, 1 excluido.** Pendientes: 7 → 0 (151/151 procesados). El lote era de 5; se añadieron los 2 restantes para vaciar la cola.
+  - 2026-02-18 Panamá América — Tienda del Pueblo en Alcalde Díaz y venta de poroto de Los Pozos → ima, azuero
+  - 2026-02-20 Día a Día — Operación Vértice, supuesta lesión al ISA por un proyecto de cacao → cafe_cacao, credito_financiamiento
+  - 2026-02-20 Telemetro — funcionario detenido por peculado en proyecto de cacao → cafe_cacao. **Solo título**; se enlazó con la anterior como posible mismo caso, sin confirmar
+  - 2026-02-21 La Prensa — columna sobre la tierra agrícola en Herrera → azuero. **Solo título**
+  - 2026-02-22 Crítica — productores piden retirar la cebolla importada → hortalizas, precios_mercados, azuero
+  - 2026-02-25 La Prensa — columna sobre cultivos y desarrollo → **solo título**; no se actualizó ningún tema porque no dice qué cultivos trata
+- **Solo título**: se intentó abrir las tres URL, pero la red de esta sesión no permite acceder a prensa.com ni a telemetro.com.
+- **FALSO POSITIVO**: 2026-02-22 Crítica — proyecto de bambú en Coclé del Norte. Participa la Unidad Agroambiental del MIDA, pero trata de conservación de cuenca (agua, erosión, carbono), sin producción agropecuaria. Se marcó como procesado para sacarlo de la cola, por lo que `stats` lo suma como «ingestado». https://www.critica.com.pa/nacional/cocle-del-norte-apuesta-por-la-conservacion-con-proyecto-de-bambu-504948
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (08:08 UTC; las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-30 18:11 UTC, corrida 52810160412, success) guardó 14. Días sin descargas nuevas: 1.
+- **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. Con la cola vacía, el avance depende del próximo fetch. El límite de tiempo sigue sin corregirse (sesiones 263, 265 y 274); **requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml`.
+- Se separaron en `metrics.md` las filas de las sesiones 273 y 274, que estaban unidas en una sola línea.
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261); `entities/mida.md` muy por encima de 800 palabras; el índice enlaza páginas inexistentes (cana_azucar, cocle, bocas_del_toro).

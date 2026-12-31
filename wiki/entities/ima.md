@@ -2,8 +2,8 @@
 title: IMA — Instituto de Mercadeo Agropecuario
 type: entity
 tags: [gobierno, mercadeo, ferias-alimentos, presupuesto, mida]
-last_updated: 2026-12-30
-article_count: 8
+last_updated: 2026-12-31
+article_count: 9
 sources:
   - "https://www.prensa.com/economia/el-mida-y-el-ima-quedan-con-presupuestos-reducidos-para-2023/"
   - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
@@ -13,7 +13,8 @@ sources:
   - "https://www.critica.com.pa/nacional/comision-de-presupuesto-da-luz-verde-fondos-para-ambiente-salud-y-arroz-515408"
   - "https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056"
   - "https://www.critica.com.pa/nacional/ima-comprara-mil-cerdos-productores-nacionales-515549"
-related: [topics/porcicultura.md, entities/mida.md, topics/subsidios_programas.md, topics/politicas_agropecuarias.md, topics/ganaderia_bovina.md, topics/precios_mercados.md]
+  - "https://www.panamaamerica.com.pa/sociedad/ima-anuncia-nueva-tienda-del-pueblo-en-el-mercado-municipal-de-alcalde-diaz-1258735"
+related: [topics/azuero.md, topics/porcicultura.md, entities/mida.md, topics/subsidios_programas.md, topics/politicas_agropecuarias.md, topics/ganaderia_bovina.md, topics/precios_mercados.md]
 ---
 
 # IMA — Instituto de Mercadeo Agropecuario
@@ -43,6 +44,9 @@ El Instituto de Mercadeo Agropecuario (IMA) es la entidad estatal panameña enca
 - **2026-10-15**: aclara que compra queso mediante APROQUELPA con un fondo de **B/. 1.5 millones** trasladado por el MIDA, sin recursos de la emergencia por el terremoto; el programa existe desde 2017 [La Estrella de Panamá, 2026-10-15](https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789) ([resumen](../summaries/20261015_laestrella_ima-compra-queso-nacional.md))
 - **2026-10-22**: Anagán, Proleche y APROQUELPA defienden la compra ante las denuncias del diputado Betserai Richards por **$300 mil** en queso blanco, y piden transparencia [Panamá América, 2026-10-22](https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067) ([resumen](../summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md))
 
+### Tienda del Pueblo en Alcalde Díaz (2026)
+- **2026-02-18**: anuncia una tienda permanente en el Mercado Municipal de Alcalde Díaz, con la Alcaldía de Panamá; **75%** de avance y unas **2,000 personas diarias** previstas. También facilitó la venta en Chitré de 1,000 libras de poroto de Los Pozos (ver [Azuero](../topics/azuero.md)) [Panamá América, 2026-02-18](https://www.panamaamerica.com.pa/sociedad/ima-anuncia-nueva-tienda-del-pueblo-en-el-mercado-municipal-de-alcalde-diaz-1258735) ([resumen](../summaries/20260218_panamaamerica_tienda-del-pueblo-alcalde-diaz.md))
+
 ## Retos
 
 - Trazabilidad de la compra de queso: los gremios exigen que el beneficio llegue al productor primario
@@ -58,6 +62,7 @@ El Instituto de Mercadeo Agropecuario (IMA) es la entidad estatal panameña enca
 
 - [Ganadería Bovina](../topics/ganaderia_bovina.md)
 - [Porcicultura](../topics/porcicultura.md)
+- [Azuero](../topics/azuero.md)
 - [Precios y Mercados](../topics/precios_mercados.md)
 - [MIDA](mida.md)
 - [Subsidios y Programas](../topics/subsidios_programas.md)
