@@ -3,7 +3,7 @@ title: Precios y Mercados Agropecuarios en Panamá
 type: topic
 tags: [precios, mercados, importaciones, arroz, cebolla, volatilidad, mida]
 last_updated: 2026-12-31
-article_count: 11
+article_count: 12
 sources:
   - "https://www.laestrella.com.pa/economia/alarma-en-el-mercado-sobreabastecimiento-de-arroz-apunta-a-posible-contrabando-AC19822398"
   - "https://www.laestrella.com.pa/economia/arroceros-advierten-distorsiones-en-el-mercado-por-sobreoferta-y-sospechas-de-contrabando-FE19845213"
@@ -15,6 +15,7 @@ sources:
   - "https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789"
   - "https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067"
   - "https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056"
+  - "https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941"
 related: [topics/arroz.md, topics/hortalizas.md, topics/comercio_exterior.md, topics/credito_financiamiento.md, topics/subsidios_programas.md, entities/mida.md, topics/veraguas.md, topics/ganaderia_bovina.md, entities/ima.md]
 ---
 
@@ -36,6 +37,7 @@ Los precios agropecuarios en Panamá enfrentan volatilidad estructural derivada 
 - **2026-09-07**: el MICI reitera que no renovará el **control de precios**, vigente desde 2014. Según el ministro, había sacado del mercado el arroz de primera; lo reemplazaría un acuerdo voluntario, la «Canasta Panamá Pa' Ti» [Panamá América, 2026-09-07](https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056) ([resumen](../summaries/20260907_panamaamerica_fin-control-precios.md))
 - **2026-09-30**: el IMA anuncia **500,000 jamones** para las Naviferias, en canastas de $15 [Crítica, 2026-09-30](https://www.critica.com.pa/nacional/guardar-15-palitos-ima-prepara-500-mil-para-navidad-517278) ([resumen](../summaries/20260930_critica_ima-jamones-naviferias-2026.md))
 - **2026-02-10**: arroceros de Veraguas denuncian un sobrevolumen de arroz que no concuerda con el consumo y **sospechan contrabando** (sin confirmar); muchos vendieron cerca o por debajo del costo [La Estrella de Panamá, 2026-02-10](https://www.laestrella.com.pa/economia/alarma-en-el-mercado-sobreabastecimiento-de-arroz-apunta-a-posible-contrabando-AC19822398) ([resumen](../summaries/20260210_laestrella_sobreabastecimiento-arroz-contrabando.md)); [La Estrella de Panamá, 2026-02-11](https://www.laestrella.com.pa/economia/arroceros-advierten-distorsiones-en-el-mercado-por-sobreoferta-y-sospechas-de-contrabando-FE19845213) ([resumen](../summaries/20260211_laestrella_arroceros-sobreoferta-contrabando.md))
+- **2026-02-22**: productores de Herrera piden a Acodeco una revisión nacional de anaqueles para retirar la **cebolla importada**, que según ellos frena la venta de la cosecha local [Crítica, 2026-02-22](https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941) ([resumen](../summaries/20260222_critica_productores-cebolla-importada-acodeco.md))
 
 ## Tendencias (2015–2025)
 

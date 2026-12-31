@@ -203,6 +203,12 @@ article_count: 0
 | 2026-02-10 | La Estrella de Panamá | [Alarma en el mercado: sobreabastecimiento de arroz apunta a posible contrabando](summaries/20260210_laestrella_sobreabastecimiento-arroz-contrabando.md) | arroceros de Veraguas sospechan contrabando ante un sobrevolumen (sin confirmar) |
 | 2026-02-10 | Panamá América | [Panamá está caminando a ser autosuficiente en la generación de arroz](summaries/20260210_panamaamerica_flar-semilla-certificada-arroz.md) | FLAR: 100 quintales/ha de promedio; 160 para no importar; semilla certificada |
 | 2026-02-11 | La Estrella de Panamá | [Arroceros advierten distorsiones en el mercado por sobreoferta y sospechas de contrabando](summaries/20260211_laestrella_arroceros-sobreoferta-contrabando.md) | segunda nota sobre la reunión del 10 de febrero; rentabilidad del productor |
+| 2026-02-18 | Panamá América | [IMA anuncia nueva Tienda del Pueblo en el Mercado Municipal de Alcalde Díaz](summaries/20260218_panamaamerica_tienda-del-pueblo-alcalde-diaz.md) | Tienda con 75% de avance; 1,000 libras de poroto de Los Pozos vendidas en Chitré |
+| 2026-02-20 | Día a Día | [Operación Vértice: tres aprehendidos por presunta lesión al Instituto de Seguro Agropecuario](summaries/20260220_diaadia_operacion-vertice-isa-cacao.md) | Supuesta lesión de más de $650 mil al ISA por un proyecto de cacao; en investigación |
+| 2026-02-20 | Telemetro | [Detienen a funcionario por peculado en proyecto de cacao en Panamá](summaries/20260220_telemetro_peculado-proyecto-cacao.md) | Solo título; posible mismo caso que la Operación Vértice |
+| 2026-02-21 | La Prensa | [Herencia campesina, suelo ordenado: el rescate de la tierra agrícola en Herrera](summaries/20260221_prensacom_opinion-tierra-agricola-herrera.md) | Columna de opinión sobre la tierra agrícola en Herrera (solo título) |
+| 2026-02-22 | Crítica | [Productores exigen retirar cebolla importada de supermercados](summaries/20260222_critica_productores-cebolla-importada-acodeco.md) | Herrera pide a Acodeco revisar anaqueles; cosecha local sin vender |
+| 2026-02-25 | La Prensa | [Entre montañas y selvas: los cultivos que están reescribiendo el desarrollo panameño](summaries/20260225_prensacom_opinion-cultivos-desarrollo-panameno.md) | Columna de opinión sobre cultivos y desarrollo (solo título) |
 
 ---
 

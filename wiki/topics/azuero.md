@@ -3,7 +3,7 @@ title: Azuero — Ganadería, Sequía Estructural y Arroz
 type: topic
 tags: [azuero, los-santos, herrera, sequia, ganaderia, arroz]
 last_updated: 2026-12-31
-article_count: 7
+article_count: 10
 sources:
   - "https://www.panamaamerica.com.pa/provincias/panama-impulsa-exportacion-de-mas-de-700-contenedores-de-sandia-y-melon-hacia-europa"
   - "https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html"
@@ -12,7 +12,10 @@ sources:
   - "https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192"
   - "https://www.critica.com.pa/nacional/van-7-crecidas-rio-parita-deja-incomunicado-al-pueblo-de-chumical-515379"
   - "https://www.panamaamerica.com.pa/provincias/seis-empresas-pujan-por-la-rehabilitacion-de-caminos-agricolas-entre-el-pedregoso-y-la"
-related: [topics/cambio_climatico.md, topics/agua_riego.md, topics/ganaderia_bovina.md, topics/arroz.md, entities/mida.md, topics/frutas.md]
+  - "https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941"
+  - "https://www.panamaamerica.com.pa/sociedad/ima-anuncia-nueva-tienda-del-pueblo-en-el-mercado-municipal-de-alcalde-diaz-1258735"
+  - "https://www.prensa.com/opinion/herencia-campesina-suelo-ordenado-el-rescate-de-la-tierra-agricola-en-herrera/"
+related: [topics/hortalizas.md, entities/ima.md, topics/cambio_climatico.md, topics/agua_riego.md, topics/ganaderia_bovina.md, topics/arroz.md, entities/mida.md, topics/frutas.md]
 ---
 
 # Azuero — Ganadería, Sequía Estructural y Arroz
@@ -32,6 +35,9 @@ Azuero (provincias de Los Santos y Herrera) es la región agropecuaria panameña
 - **2026-10-09**: un terremoto hundió el suelo en **Isla Cañas** y el mar cubrió campos listos para cosechar; quedaron arena y sal. La agricultura fue afectada «casi al 100%», según un morador; se perdieron sandía, arroz y maíz, sin pérdidas totales contabilizadas [La Estrella de Panamá, 2026-11-25](https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384) ([resumen](../summaries/20261125_laestrella_isla-canas-campos-salados-terremoto.md))
 - **2026-10-22**: Azuero concentra **2,400 de los 2,750** productores de leche grado C que dependen de la compra estatal de queso, según Proleche. En **Tonosí**, los cortes de luz y vías tras el terremoto causaron la pérdida de 35,000 litros de leche [Panamá América, 2026-10-22](https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067) ([resumen](../summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md))
 - **2026-02-08**: tres plantas de **Herrera** proyectan enviar más de 700 contenedores de sandía y melón a Europa en tres meses [Panamá América, 2026-02-08](https://www.panamaamerica.com.pa/provincias/panama-impulsa-exportacion-de-mas-de-700-contenedores-de-sandia-y-melon-hacia-europa) ([resumen](../summaries/20260208_panamaamerica_exportacion-sandia-melon-europa.md)) (ver [Frutas](frutas.md))
+- **2026-02-18**: el IMA facilita la venta en Chitré de **1,000 libras de poroto** de siete familias de Palo Alto, Los Pozos [Panamá América, 2026-02-18](https://www.panamaamerica.com.pa/sociedad/ima-anuncia-nueva-tienda-del-pueblo-en-el-mercado-municipal-de-alcalde-diaz-1258735) ([resumen](../summaries/20260218_panamaamerica_tienda-del-pueblo-alcalde-diaz.md))
+- **2026-02-21**: columna de opinión sobre el rescate de la tierra agrícola en Herrera (solo título) [La Prensa, 2026-02-21](https://www.prensa.com/opinion/herencia-campesina-suelo-ordenado-el-rescate-de-la-tierra-agricola-en-herrera/) ([resumen](../summaries/20260221_prensacom_opinion-tierra-agricola-herrera.md))
+- **2026-02-22**: productores de Herrera piden retirar la cebolla importada de los comercios; su cosecha sigue almacenada [Crítica, 2026-02-22](https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941) ([resumen](../summaries/20260222_critica_productores-cebolla-importada-acodeco.md)) (ver [Hortalizas](hortalizas.md))
 
 ## Retos
 
@@ -48,4 +54,6 @@ Azuero (provincias de Los Santos y Herrera) es la región agropecuaria panameña
 - [Ganadería Bovina](ganaderia_bovina.md)
 - [Arroz en Panamá](arroz.md)
 - [Frutas](frutas.md)
+- [Hortalizas](hortalizas.md)
+- [IMA](../entities/ima.md)
 - [MIDA](../entities/mida.md)
