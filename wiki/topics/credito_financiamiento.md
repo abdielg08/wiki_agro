@@ -2,15 +2,16 @@
 title: Crédito y Financiamiento Agropecuario en Panamá
 type: topic
 tags: [credito, financiamiento, bda, pandemia, covid19, ganaderia, arroz, tasas, digitalizacion, banco-nacional]
-last_updated: 2026-12-29
-article_count: 5
+last_updated: 2026-12-31
+article_count: 6
 sources:
   - "https://www.bda.gob.pa/noticias/credito-agropecuario-pandemia-resultados-2021"
   - "https://www.prensa.com/economia/cartera-de-credito-agropecuario-de-banco-nacional-de-panama-alcanzo-los-7141-millones-en-2024/"
   - "https://www.diaadia.com.pa/el-pais/aprueban-credito-para-financiar-las-bolsas-navidenas-792411"
   - "https://www.panamaamerica.com.pa/economia/bda-recupera-228-millones-agosto-y-alista-su-transformacion-en-el-instituto-de-fomento"
   - "https://www.diaadia.com.pa/el-pais/caf-concede-prestamo-de-500-millones-de-dolares-banco-de-panama-para-el-sector-agricola"
-related: [topics/ganaderia_bovina.md, topics/arroz.md, topics/seguridad_alimentaria.md, topics/darien_comarca.md, entities/bda.md, entities/mida.md]
+  - "https://www.diaadia.com.pa/el-pais/operacion-vertice-deja-tres-aprehendidos-por-delitos-contra-la-administracion-publica"
+related: [topics/cafe_cacao.md, topics/ganaderia_bovina.md, topics/arroz.md, topics/seguridad_alimentaria.md, topics/darien_comarca.md, entities/bda.md, entities/mida.md]
 ---
 
 # Crédito y Financiamiento Agropecuario en Panamá
@@ -67,6 +68,9 @@ El Banco de Desarrollo Agropecuario (BDA) es el principal instrumento de financi
 - Proyección 2027: **$45.5 millones** en financiamiento para **2,940** micro y pequeños productores
 - El BDA se prepara para convertirse en el **Instituto de Fomento Agropecuario (IFA)**
 
+### Seguro Agropecuario (2026)
+- **2026-02-20**: tres aprehendidos por una supuesta lesión de más de **$650 mil** al Instituto de Seguro Agropecuario (ISA), vinculada a un proyecto de plantas de cacao; el caso está en investigación [Día a Día, 2026-02-20](https://www.diaadia.com.pa/el-pais/operacion-vertice-deja-tres-aprehendidos-por-delitos-contra-la-administracion-publica) ([resumen](../summaries/20260220_diaadia_operacion-vertice-isa-cacao.md))
+
 ## Tendencias (2015–2025)
 
 - Expansión del crédito agropecuario en crisis (pandemia, sequías) como instrumento contracíclico
@@ -92,6 +96,7 @@ El Banco de Desarrollo Agropecuario (BDA) es el principal instrumento de financi
 - [BDA](../entities/bda.md)
 - [Ganadería Bovina](ganaderia_bovina.md)
 - [Arroz en Panamá](arroz.md)
+- [Café y Cacao](cafe_cacao.md)
 - [Políticas Agropecuarias](politicas_agropecuarias.md)
 - [Darién y Comarca](darien_comarca.md)
 - [MIDA](../entities/mida.md)
