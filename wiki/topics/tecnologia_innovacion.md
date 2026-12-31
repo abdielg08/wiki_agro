@@ -2,9 +2,10 @@
 title: Tecnología e Innovación en el Agro Panameño
 type: topic
 tags: [tecnologia, innovacion, agricultura-precision, agricultura-vertical, trazabilidad, iica, exportacion, politica-agropecuaria]
-last_updated: 2026-12-30
-article_count: 10
+last_updated: 2026-12-31
+article_count: 11
 sources:
+  - "https://www.panamaamerica.com.pa/economia/panama-esta-caminando-ser-autosuficientes-en-la-generacion-de-arroz-1258428"
   - "https://www.prensa.com/opinion/panama-de-la-agricultura-de-subsistencia-a-la-agricultura-de-precision-exportadora/"
   - "https://www.prensa.com/sociedad/agricultura-vertical-revoluciona-cultivo-en-panama-lechuga-en-30-dias-sin-sol-ni-tierra/"
   - "https://www.prensa.com/impresa/economia/rol-trazabilidad-agricultura-moderna_0_5358214179.html"
@@ -33,6 +34,7 @@ Un debate recurrente en la política agropecuaria panameña es si el sector pued
 - **2026-09-10**: el MIDA y la Agencia Espacial Europea se reúnen para ampliar el uso de **Copernicus**; la oficina OSIGA ya usa sus imágenes en monitoreo agrícola, auditorías de campo y georreferenciación de fincas [La Estrella de Panamá, 2026-09-10](https://www.laestrella.com.pa/economia/panama-amplia-el-uso-de-copernicus-para-el-monitoreo-del-sector-agropecuario-AF25572211) ([resumen](../summaries/20260910_laestrella_mida-copernicus-monitoreo.md))
 - **2026-03-22**: primera cosecha de **miel de manglar** en París y Santa Ana, con colmenas equipadas con sensores; proyecto del IDIAP y la Universidad de Tumbes [Panamá América, 2026-03-22](https://www.panamaamerica.com.pa/economia/recolectan-la-primera-cosecha-de-miel-de-manglar-en-paris-y-santa-ana-en-panama-1259887) ([resumen](../summaries/20260322_panamaamerica_miel-manglar-paris-santa-ana.md))
 - **2026-03-13**: acuerdo MIDA–USLGE para difundir la reproducción asistida; la transferencia de embriones llega poco al pequeño productor [Crítica, 2026-03-13](https://www.critica.com.pa/nacional/panama-busca-genetica-gringa-para-levantar-la-ganaderia-chica-506041) ([resumen](../summaries/20260313_critica_genetica-ganado-uslge.md))
+- **2026-02-10**: el FLAR presenta su consultoría sobre **semilla certificada de arroz**; pide invertir en mejoramiento genético y alerta de semilla de contrabando [Panamá América, 2026-02-10](https://www.panamaamerica.com.pa/economia/panama-esta-caminando-ser-autosuficientes-en-la-generacion-de-arroz-1258428) ([resumen](../summaries/20260210_panamaamerica_flar-semilla-certificada-arroz.md)) (ver [Arroz](arroz.md))
 
 ## Tendencias (2015–2025)
 

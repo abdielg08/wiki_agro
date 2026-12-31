@@ -1961,7 +1961,8 @@
     "title": "Arroceros advierten distorsiones en el mercado por sobreoferta y sospechas de contrabando",
     "date": "2026-02-11",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T00:09:57.336332"
   },
   "https://www.laestrella.com.pa/economia/alarma-en-el-mercado-sobreabastecimiento-de-arroz-apunta-a-posible-contrabando-AC19822398": {
     "saved_at": "2026-12-30T18:25:47.525274",
@@ -1969,7 +1970,8 @@
     "title": "Alarma en el mercado : sobreabastecimiento de arroz apunta a posible contrabando",
     "date": "2026-02-10",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T00:09:57.021917"
   },
   "https://www.panamaamerica.com.pa/economia/panama-esta-caminando-ser-autosuficientes-en-la-generacion-de-arroz-1258428": {
     "saved_at": "2026-12-30T18:25:51.889057",
@@ -1977,7 +1979,8 @@
     "title": "Panamá está caminando a ser autosuficientes en la generación de arroz",
     "date": "2026-02-10",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T00:09:57.178774"
   },
   "https://www.panamaamerica.com.pa/provincias/panama-impulsa-exportacion-de-mas-de-700-contenedores-de-sandia-y-melon-hacia-europa": {
     "saved_at": "2026-12-30T18:26:13.287694",
@@ -1985,7 +1988,8 @@
     "title": "Panamá impulsa exportación de más de 700 contenedores de sandía y melón hacia Europa",
     "date": "2026-02-08",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T00:09:57.021901"
   },
   "https://www.laestrella.com.pa/panama/nacional/mida-advierte-sobre-fraude-que-usa-mascotas-retenidas-para-enganar-a-victimas-NL19749501": {
     "saved_at": "2026-12-30T18:26:20.264959",
@@ -1993,7 +1997,8 @@
     "title": "MIDA advierte sobre fraude que united states mascotas retenidas para engañar a víctimas",
     "date": "2026-02-07",
     "source": "laestrella.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T00:09:57.021883"
   },
   "https://www.critica.com.pa/nacional/cuarentena-agropecuaria-del-mida-alerta-sobre-estafas-504169": {
     "saved_at": "2026-12-30T18:26:40.785289",
@@ -2001,7 +2006,8 @@
     "title": "Cuarentena Agropecuaria del MIDA alerta sobre estafas",
     "date": "2026-02-07",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T00:09:57.021862"
   },
   "https://www.midiario.com/nacionales/presentan-plan-para-potenciar-el-cacao-panameno-en-expo-de-cafe-en-chiriqui/": {
     "saved_at": "2026-12-30T18:27:01.861812",
@@ -2009,6 +2015,7 @@
     "title": "Presentan plan para potenciar el cacao panameño en expo de café en Chiriquí",
     "date": "2026-02-05",
     "source": "midiario.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2026-12-31T00:09:57.021827"
   }
 }

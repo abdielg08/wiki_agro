@@ -2,9 +2,10 @@
 title: Azuero — Ganadería, Sequía Estructural y Arroz
 type: topic
 tags: [azuero, los-santos, herrera, sequia, ganaderia, arroz]
-last_updated: 2026-12-30
-article_count: 6
+last_updated: 2026-12-31
+article_count: 7
 sources:
+  - "https://www.panamaamerica.com.pa/provincias/panama-impulsa-exportacion-de-mas-de-700-contenedores-de-sandia-y-melon-hacia-europa"
   - "https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html"
   - "https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384"
   - "https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067"
@@ -30,6 +31,7 @@ Azuero (provincias de Los Santos y Herrera) es la región agropecuaria panameña
 - **2026-09-10**: el MIDA actualiza el registro de arroceros de **Tonosí**, una de las zonas santeñas con mayor densidad de siembra [Panamá América, 2026-09-10](https://www.panamaamerica.com.pa/economia/arroz-en-panama-mida-actualiza-datos-de-productores-en-tonosi-1266192) ([resumen](../summaries/20260910_panamaamerica_registro-arroceros-tonosi.md))
 - **2026-10-09**: un terremoto hundió el suelo en **Isla Cañas** y el mar cubrió campos listos para cosechar; quedaron arena y sal. La agricultura fue afectada «casi al 100%», según un morador; se perdieron sandía, arroz y maíz, sin pérdidas totales contabilizadas [La Estrella de Panamá, 2026-11-25](https://www.laestrella.com.pa/panama/nacional/campos-salados-y-turismo-cerrado-la-crisis-continua-en-isla-canas-II27587384) ([resumen](../summaries/20261125_laestrella_isla-canas-campos-salados-terremoto.md))
 - **2026-10-22**: Azuero concentra **2,400 de los 2,750** productores de leche grado C que dependen de la compra estatal de queso, según Proleche. En **Tonosí**, los cortes de luz y vías tras el terremoto causaron la pérdida de 35,000 litros de leche [Panamá América, 2026-10-22](https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067) ([resumen](../summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md))
+- **2026-02-08**: tres plantas de **Herrera** proyectan enviar más de 700 contenedores de sandía y melón a Europa en tres meses [Panamá América, 2026-02-08](https://www.panamaamerica.com.pa/provincias/panama-impulsa-exportacion-de-mas-de-700-contenedores-de-sandia-y-melon-hacia-europa) ([resumen](../summaries/20260208_panamaamerica_exportacion-sandia-melon-europa.md)) (ver [Frutas](frutas.md))
 
 ## Retos
 

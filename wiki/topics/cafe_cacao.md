@@ -2,9 +2,10 @@
 title: Café y Cacao en Panamá
 type: topic
 tags: [cafe, cacao, chiriqui, covid19, bioseguridad, cosecha]
-last_updated: 2026-12-29
-article_count: 11
+last_updated: 2026-12-31
+article_count: 12
 sources:
+  - "https://www.midiario.com/nacionales/presentan-plan-para-potenciar-el-cacao-panameno-en-expo-de-cafe-en-chiriqui/"
   - "https://www.prensa.com/provincias/fijan-medidas-para-prevenir-casos-de-la-covid-19-en-la-proxima-cosecha-de-cafe/"
   - "https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193"
   - "https://www.critica.com.pa/nacional/aroma-cafe-en-colon-producen-cafe-robusta-en-quebrada-bonita-517288"
@@ -38,6 +39,7 @@ El café de altura se cultiva principalmente en las tierras altas de la provinci
 - **2026-10-16**: el MIDA presenta un proyecto para renovar **10 ha** de café robusta con plantas clonales en El Congal, Ciricito (Colón), para **10 productores**, con participación de la ACP y la empresa Carpatos [Crítica, 2026-10-16](https://www.critica.com.pa/nacional/impulsan-renovacion-de-10-hectareas-de-cafe-robusta-en-colon-518193) ([resumen](../summaries/20261016_critica_renovacion-cafe-robusta-congal-colon.md))
 - **2026-10-22**: La Prensa publica una nota sobre el inicio de la «revolución» del café de especialidad en Panamá (solo título) [La Prensa, 2026-10-22](https://www.prensa.com/economia/el-legado-como-comenzo-la-revolucion-del-cafe-de-especialidad-en-panama/) ([resumen](../summaries/20261022_prensacom_legado-cafe-especialidad.md))
 - **2026-11-18**: Panamá crea una comisión para que café y cacao cumplan el reglamento europeo de productos libres de deforestación (EUDR), que exige geolocalizar las parcelas [Panamá América, 2026-11-28](https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702) ([resumen](../summaries/20261128_panamaamerica_comision-eudr-mercado-europeo.md))
+- **2026-02-05**: se presenta en una expo de café en Chiriquí un plan para potenciar el **cacao** panameño (solo título) [Mi Diario, 2026-02-05](https://www.midiario.com/nacionales/presentan-plan-para-potenciar-el-cacao-panameno-en-expo-de-cafe-en-chiriqui/) ([resumen](../summaries/20260205_midiario_plan-cacao-expo-cafe-chiriqui.md))
 
 ## Tendencias (2015–2025)
 
