@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-30 (sesión 273)
+last_updated: 2026-12-31 (sesión 274)
 ---
+
+> **Actualización 2026-12-31 (sesión 274, 00:08 UTC)**: 5 artículos ingestados, 2 falsos positivos excluidos (ver `log.md`). **Pendientes: 7** (144/151 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre. **El del 2026-12-30 (18:11 UTC, success) guardó 14** de febrero de 2026, así que no se alcanzó el umbral de fallo. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 1. Páginas wiki: 137. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
 > **Actualización 2026-12-30 (sesión 273, 16:08 UTC)**: Pendientes: 0 (137/137 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-29 18:25 UTC, success, 0 artículos); dentro del retraso habitual. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 2; **mañana se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0. Páginas wiki: 132. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
@@ -687,16 +689,16 @@ last_updated: 2026-12-30 (sesión 273)
 
 | Métrica | Valor | Meta |
 |---------|-------|------|
-| Artículos en sources/ (descargados) | 137 | ↑ continuo |
-| Artículos reales ingestados (wiki) | 98 (resúmenes en `summaries/`) | = total sin falsos positivos |
-| Falsos positivos acumulados (documentados) | 34, más 3 excluidos por relevancia no verificable (2026-12-22, 2026-12-27 y 2026-12-28) | **0 nuevos** ingestados |
+| Artículos en sources/ (descargados) | 151 | ↑ continuo |
+| Artículos reales ingestados (wiki) | 103 (resúmenes en `summaries/`) | = total sin falsos positivos |
+| Falsos positivos acumulados (documentados) | 36, más 3 excluidos por relevancia no verificable (2026-12-22, 2026-12-27 y 2026-12-28) | **0 nuevos** ingestados |
 | Fuera de cobertura temporal (pre-2015) | 2 | — |
-| Pendientes de ingesta | 0 | 0 |
-| Páginas en wiki/ | 132 (24 topics, 7 entidades, 98 resúmenes, 3 overview) | ↑ continuo |
+| Pendientes de ingesta | 7 | 0 |
+| Páginas en wiki/ | 137 (24 topics, 7 entidades, 103 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
 | Ventanas GDELT completadas (`_gdelt_windows_v2`) | 1 (2026-09-20 → 2026-12-19) | ~40 (2017 → hoy) |
-| Días sin artículos NUEVOS descargados | 2 (último: 2026-12-28) | máx 3 antes de diagnosticar |
-| Estado del job de fetch (GitHub Actions) | **Corre, con avance mínimo**: corrida del 2026-12-29 18:25 UTC, success, 0 artículos; GDELT bloqueado (403/429) y tiempo agotado. La anterior (2026-12-28) guardó 24. La Prensa e IICA suelen devolver 403/429 | corridas diarias exitosas + avance real de ventanas |
+| Días sin artículos NUEVOS descargados | 1 (último: 2026-12-30) | máx 3 antes de diagnosticar |
+| Estado del job de fetch (GitHub Actions) | **Corre, con avance mínimo**: corrida del 2026-12-30 18:11 UTC, success, 14 artículos antes de agotar el tiempo; GDELT bloqueado (403/429) en dos ventanas. La anterior (2026-12-29) guardó 0. La Prensa e IICA suelen devolver 403/429 | corridas diarias exitosas + avance real de ventanas |
 
 ---
 
@@ -1011,7 +1013,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-29 (sesión 270) | 5 | 8 | 1 falso positivo (inseguridad alimentaria en Centroamérica). Fetch de hoy aún no corre a las 16:08 UTC. |
 | 2026-12-30 (sesión 271) | 5 | 2 | 1 falso positivo (corte eléctrico en Puerto Armuelles). Fetch del 2026-12-29: 0 artículos. |
 | 2026-12-30 (sesión 272) | 1 | 0 | 1 falso positivo (carretera Los Pozos-Macaracas). Cola vacía. Fetch de hoy aún no corre a las 08:08 UTC. |
-| 2026-12-30 (sesión 273) | 0 | 0 | Diagnóstico; cola vacía. Fetch de hoy aún no corre a las 16:08 UTC. |
+| 2026-12-30 (sesión 273) | 0 | 0 | Diagnóstico; cola vacía. Fetch de hoy aún no corre a las 16:08 UTC. || 2026-12-31 (sesión 274) | 5 | 7 | 2 falsos positivos (estafas con mascotas, dos notas del mismo hecho). Fetch del 2026-12-30: 14 artículos. |
 
 ---
 

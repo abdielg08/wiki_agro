@@ -2,7 +2,7 @@
 title: Índice del Wiki Agropecuario de Panamá
 type: overview
 tags: [indice, navegacion]
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 article_count: 0
 ---
 
@@ -32,7 +32,7 @@ article_count: 0
 | [cafe_cacao.md](topics/cafe_cacao.md) | Café de altura Chiriquí, cacao fino de aroma |
 | [cana_azucar.md](topics/cana_azucar.md) | Ingenios azucareros, producción nacional |
 | [hortalizas.md](topics/hortalizas.md) | Tomate, cebolla, tubérculos en Chiriquí y Azuero |
-| [frutas.md](topics/frutas.md) | Piña (exportación a China desde La Chorrera), mango, melón, sandía |
+| [frutas.md](topics/frutas.md) | Piña (exportación a China), sandía y melón (Herrera a Europa), mango |
 
 ### Ganadería y Proteína Animal
 | Página | Descripción |
@@ -198,7 +198,12 @@ article_count: 0
 | 2026-09-02 | La Estrella | [Entrevista a Rene Orellana (FAO)](summaries/20260902_laestrella_orellana-fao-subalimentacion.md) | Subalimentación en 4.7%; más de $20 millones previstos |
 | 2026-09-10 | La Estrella | [MIDA amplía el uso de Copernicus](summaries/20260910_laestrella_mida-copernicus-monitoreo.md) | Monitoreo satelital del agro con la Agencia Espacial Europea |
 | 2026-09-09 | Panamá América | [Licitación de caminos agrícolas en Herrera](summaries/20260909_panamaamerica_caminos-pedregoso-candelaria.md) | 5.195 km entre El Pedregoso y La Candelaria; B/. 2.1 millones de referencia |
+| 2026-02-05 | Mi Diario | [Presentan plan para potenciar el cacao panameño en expo de café en Chiriquí](summaries/20260205_midiario_plan-cacao-expo-cafe-chiriqui.md) | plan para el cacao presentado en expo de café en Chiriquí (solo título) |
+| 2026-02-08 | Panamá América | [Panamá impulsa exportación de más de 700 contenedores de sandía y melón hacia Europa](summaries/20260208_panamaamerica_exportacion-sandia-melon-europa.md) | más de 700 contenedores proyectados desde Herrera a Europa en tres meses |
+| 2026-02-10 | La Estrella de Panamá | [Alarma en el mercado: sobreabastecimiento de arroz apunta a posible contrabando](summaries/20260210_laestrella_sobreabastecimiento-arroz-contrabando.md) | arroceros de Veraguas sospechan contrabando ante un sobrevolumen (sin confirmar) |
+| 2026-02-10 | Panamá América | [Panamá está caminando a ser autosuficiente en la generación de arroz](summaries/20260210_panamaamerica_flar-semilla-certificada-arroz.md) | FLAR: 100 quintales/ha de promedio; 160 para no importar; semilla certificada |
+| 2026-02-11 | La Estrella de Panamá | [Arroceros advierten distorsiones en el mercado por sobreoferta y sospechas de contrabando](summaries/20260211_laestrella_arroceros-sobreoferta-contrabando.md) | segunda nota sobre la reunión del 10 de febrero; rentabilidad del productor |
 
 ---
 
-*Última actualización del índice: 2026-12-30*
+*Última actualización del índice: 2026-12-31*

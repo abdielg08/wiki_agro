@@ -1997,3 +1997,23 @@ INGEST: 2 artículos marcados como ingestados por sesión Claude Code
 - Pendientes: 0 (137/137 procesados). Sin ingesta ni falsos positivos: la cola quedó vacía en la sesión 272. No se ejecutó `mark-all-ingested` porque no había lote.
 - **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 16:08 UTC (las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-29 18:25 UTC, corrida 52585413923, success) guardó 0. Días sin descargas nuevas: 2 (último: 2026-12-28); **mañana se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0.
 - **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. El límite de tiempo sigue sin corregirse (sesiones 263 y 265); **requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml`.
+
+## 2026-12-31 00:09
+INGEST: 5 artículos marcados como ingestados por sesión Claude Code
+
+## [2026-12-31] routine | sesión 274 — ingesta de 5 artículos, 2 falsos positivos
+- **5 ingestados, 2 excluidos.** Pendientes: 14 → 7 (144/151 procesados).
+  - 2026-02-05 Mi Diario — plan para el cacao en expo de café en Chiriquí → cafe_cacao. **Solo título**: la red de esta sesión no permite abrir el sitio
+  - 2026-02-08 Panamá América — sandía y melón de Herrera a Europa → frutas, comercio_exterior, azuero
+  - 2026-02-10 La Estrella — sobreabastecimiento de arroz y sospecha de contrabando → arroz, precios_mercados
+  - 2026-02-10 Panamá América — FLAR y semilla certificada de arroz → arroz, tecnologia_innovacion. Se adelantó en la cola para completar los 5
+  - 2026-02-11 La Estrella — segunda nota sobre la misma reunión arrocera → arroz, precios_mercados. También adelantada; se enlazó con la primera para no contar el hecho dos veces
+- **FALSOS POSITIVOS** (mismo hecho, dos medios): estafas con mascotas supuestamente retenidas en Tocumen. El MIDA solo aparece como institución suplantada; no hay contenido agropecuario. Se marcaron como procesados para sacarlos de la cola, por lo que `stats` los suma como «ingestados».
+  - https://www.critica.com.pa/nacional/cuarentena-agropecuaria-del-mida-alerta-sobre-estafas-504169
+  - https://www.laestrella.com.pa/panama/nacional/mida-advierte-sobre-fraude-que-usa-mascotas-retenidas-para-enganar-a-victimas-NL19749501
+- **Discrepancias registradas**: las notas de La Estrella citan 9,000 ha para más de 6 millones de quintales (inverosímil; probable error por 90,000) y las fechan una en «el año pasado» y otra en 2023. La cifra no se llevó a los topics.
+- **`topics/arroz.md` compactado** por el límite de 800 palabras: se unieron los datos de siembra 2022-2023, el caso Lozada pasó a Referencias y se quitaron líneas repetidas o sin fuente (costos, dependencia de importaciones, variedades de ciclo corto) y el detalle de 79,600 ha en secano.
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (00:08 UTC). El del 2026-12-30 (18:11 UTC, corrida 52810160412, success, commit `5b6ad84`) guardó **14**, todos de febrero de 2026. No se alcanzó el umbral de fallo; días sin descargas nuevas: 1. RSS de IICA y La Prensa bloqueados (403/429), igual que GDELT en las ventanas 2026-06-21→09-19 y 2026-03-22→06-20.
+- **Ventanas GDELT v2**: 1 de ~40, sin avance. La ventana 2025-12-21→2026-03-21 devolvió 447 resultados, pero llegó a los 12 minutos de corrida y solo quedaron unos 3 para descargar. Las dos ventanas bloqueadas consumieron unos 7 minutos antes. **Requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml` (sesiones 263 y 265).
+- **Próxima ingesta** (texto ya leído): válidos «cebolla importada» (Crítica, 02-22) y «Tienda del Pueblo» (Panamá América, 02-18). «Operación Vértice» (Día a Día) y «peculado en proyecto de cacao» (Telemetro, solo título), ambos del 02-20, parecen el mismo caso: lesión de más de 650 mil dólares al ISA. «Bambú en Coclé del Norte» (Crítica, 02-22) es dudoso: sobre todo ambiental. Las dos columnas de La Prensa (02-21 y 02-25) son solo título.
+- Siguen abiertos: tildes corruptas en artículos de La Estrella (sesión 261; también en los de hoy); `entities/mida.md` muy por encima de 800 palabras (no se amplió); el índice enlaza páginas inexistentes (cana_azucar, cocle, bocas_del_toro).

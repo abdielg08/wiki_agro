@@ -2,9 +2,11 @@
 title: Precios y Mercados Agropecuarios en Panamá
 type: topic
 tags: [precios, mercados, importaciones, arroz, cebolla, volatilidad, mida]
-last_updated: 2026-12-29
-article_count: 9
+last_updated: 2026-12-31
+article_count: 11
 sources:
+  - "https://www.laestrella.com.pa/economia/alarma-en-el-mercado-sobreabastecimiento-de-arroz-apunta-a-posible-contrabando-AC19822398"
+  - "https://www.laestrella.com.pa/economia/arroceros-advierten-distorsiones-en-el-mercado-por-sobreoferta-y-sospechas-de-contrabando-FE19845213"
   - "https://www.prensa.com/economia/que-ocurre-con-el-arroz-en-panama-productores-temen-perdidas-en-la-cosecha-mientras-la-industria-justifica-las-importaciones/"
   - "https://www.prensa.com/economia/mida-confirma-la-llegada-de-20-mil-quintales-de-cebolla-importada/"
   - "https://www.critica.com.pa/nacional/50-anos-en-el-olvido-caminos-destruidos-arruinan-cosechas-en-veraguas-520597"
@@ -33,6 +35,7 @@ Los precios agropecuarios en Panamá enfrentan volatilidad estructural derivada 
 - **2026-10-15**: el IMA compra queso nacional para sostener el precio de la leche grado C [La Estrella de Panamá, 2026-10-15](https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789) ([resumen](../summaries/20261015_laestrella_ima-compra-queso-nacional.md)); los gremios lo respaldan, pero piden trazabilidad y critican las importaciones de lácteos [Panamá América, 2026-10-22](https://www.panamaamerica.com.pa/economia/ganaderos-de-azuero-responden-betserai-richards-con-el-pan-de-los-productores-no-se-hace-politiqueria-1281067) ([resumen](../summaries/20261022_panamaamerica_gremios-lacteos-compra-queso-ima.md))
 - **2026-09-07**: el MICI reitera que no renovará el **control de precios**, vigente desde 2014. Según el ministro, había sacado del mercado el arroz de primera; lo reemplazaría un acuerdo voluntario, la «Canasta Panamá Pa' Ti» [Panamá América, 2026-09-07](https://www.panamaamerica.com.pa/economia/gobierno-no-renovara-el-control-de-precios-reitera-molto-1266056) ([resumen](../summaries/20260907_panamaamerica_fin-control-precios.md))
 - **2026-09-30**: el IMA anuncia **500,000 jamones** para las Naviferias, en canastas de $15 [Crítica, 2026-09-30](https://www.critica.com.pa/nacional/guardar-15-palitos-ima-prepara-500-mil-para-navidad-517278) ([resumen](../summaries/20260930_critica_ima-jamones-naviferias-2026.md))
+- **2026-02-10**: arroceros de Veraguas denuncian un sobrevolumen de arroz que no concuerda con el consumo y **sospechan contrabando** (sin confirmar); muchos vendieron cerca o por debajo del costo [La Estrella de Panamá, 2026-02-10](https://www.laestrella.com.pa/economia/alarma-en-el-mercado-sobreabastecimiento-de-arroz-apunta-a-posible-contrabando-AC19822398) ([resumen](../summaries/20260210_laestrella_sobreabastecimiento-arroz-contrabando.md)); [La Estrella de Panamá, 2026-02-11](https://www.laestrella.com.pa/economia/arroceros-advierten-distorsiones-en-el-mercado-por-sobreoferta-y-sospechas-de-contrabando-FE19845213) ([resumen](../summaries/20260211_laestrella_arroceros-sobreoferta-contrabando.md))
 
 ## Tendencias (2015–2025)
 
