@@ -2052,3 +2052,8 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos. No se ejecutó `mark-all-ingested` porque no había lote.
 - **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 08:08 UTC (las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-31 18:19 UTC, success) guardó 0. Días sin descargas nuevas: 2; el 2027-01-02 se alcanza el umbral de fallo (3) si la corrida de hoy guarda 0.
 - **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. Causa y corrección propuesta en la sesión 277; **requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml`.
+
+## [2027-01-01] routine | sesión 279 — diagnóstico (0 pendientes)
+- Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos. No se ejecutó `mark-all-ingested` porque no había lote.
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 16:08 UTC (verificado en la API de Actions; las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-31 18:19 UTC, success) guardó 0. Días sin descargas nuevas: 2; el 2027-01-02 se alcanza el umbral de fallo (3) si la corrida de hoy guarda 0.
+- **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. Causa y corrección propuesta en la sesión 277; **requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml`.
