@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2026-12-31 (sesión 276)
+last_updated: 2027-01-01 (sesión 277)
 ---
+
+> **Actualización 2027-01-01 (sesión 277, 00:08 UTC)**: Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre. **El del 2026-12-31 (18:19 UTC, success) guardó 0**: GDELT bloqueado (403/429) en tres ventanas y otros 447 resultados descartados por tiempo agotado. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 2; **mañana se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0. Páginas wiki: 143. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
 > **Actualización 2026-12-31 (sesión 276, 16:08 UTC)**: Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-30 18:11 UTC, success, 14 artículos, ya procesados); dentro del retraso habitual. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 1. Páginas wiki: 143. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
@@ -701,8 +703,8 @@ last_updated: 2026-12-31 (sesión 276)
 | Páginas en wiki/ | 143 (24 topics, 7 entidades, 109 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
 | Ventanas GDELT completadas (`_gdelt_windows_v2`) | 1 (2026-09-20 → 2026-12-19) | ~40 (2017 → hoy) |
-| Días sin artículos NUEVOS descargados | 1 (último: 2026-12-30) | máx 3 antes de diagnosticar |
-| Estado del job de fetch (GitHub Actions) | **Corre, con avance mínimo**: corrida del 2026-12-30 18:11 UTC, success, 14 artículos antes de agotar el tiempo; GDELT bloqueado (403/429) en dos ventanas. La anterior (2026-12-29) guardó 0. La Prensa e IICA suelen devolver 403/429 | corridas diarias exitosas + avance real de ventanas |
+| Días sin artículos NUEVOS descargados | 2 (último: 2026-12-30) | máx 3 antes de diagnosticar |
+| Estado del job de fetch (GitHub Actions) | **Corre, pero sin avance**: corrida del 2026-12-31 18:19 UTC, success, 0 artículos; GDELT bloqueado (403/429) en tres ventanas y tiempo agotado antes de guardar los 447 resultados de la cuarta. La anterior (2026-12-30) guardó 14. La Prensa e IICA suelen devolver 403/429 | corridas diarias exitosas + avance real de ventanas |
 
 ---
 
@@ -1021,6 +1023,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2026-12-31 (sesión 274) | 5 | 7 | 2 falsos positivos (estafas con mascotas, dos notas del mismo hecho). Fetch del 2026-12-30: 14 artículos. |
 | 2026-12-31 (sesión 275) | 6 | 0 | 1 falso positivo (bambú en Coclé del Norte). Cola vacía. Fetch de hoy aún no corre a las 08:08 UTC. |
 | 2026-12-31 (sesión 276) | 0 | 0 | Diagnóstico; cola vacía. Fetch de hoy aún no corre a las 16:08 UTC. |
+| 2027-01-01 (sesión 277) | 0 | 0 | Diagnóstico; cola vacía. Fetch del 2026-12-31: 0 artículos (447 resultados descartados por tiempo). |
 
 ---
 
