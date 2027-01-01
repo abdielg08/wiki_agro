@@ -2047,3 +2047,8 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - **Causa (log de la corrida)**: mismo fallo que el 2026-12-26. Las ventanas 2026-12-20→12-30, 2026-06-21→09-19 y 2026-03-22→06-20 terminaron bloqueadas (403/429) y consumieron unos 12 de los 15 minutos. La ventana 2025-12-21→2026-03-21 devolvió 447 resultados a las 18:36:47, con el plazo ya vencido, y no se guardó ninguno.
 - **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance.
 - **Requiere intervención humana** (sesiones 263, 265 y 274): en `iter_gdelt_windows` (`scripts/fetch_news.py`), acotar los reintentos por ventana y no descartar un lote ya descargado. Alternativa rápida: subir `max_minutes` en `config/sources.yaml:244` (hoy 15; el job admite 45).
+
+## [2027-01-01] routine | sesión 278 — diagnóstico (0 pendientes)
+- Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos. No se ejecutó `mark-all-ingested` porque no había lote.
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 08:08 UTC (las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-31 18:19 UTC, success) guardó 0. Días sin descargas nuevas: 2; el 2027-01-02 se alcanza el umbral de fallo (3) si la corrida de hoy guarda 0.
+- **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. Causa y corrección propuesta en la sesión 277; **requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml`.
