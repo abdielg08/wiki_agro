@@ -2,7 +2,7 @@
 title: Índice del Wiki Agropecuario de Panamá
 type: overview
 tags: [indice, navegacion]
-last_updated: 2026-12-31
+last_updated: 2027-01-02
 article_count: 0
 ---
 
@@ -209,7 +209,16 @@ article_count: 0
 | 2026-02-21 | La Prensa | [Herencia campesina, suelo ordenado: el rescate de la tierra agrícola en Herrera](summaries/20260221_prensacom_opinion-tierra-agricola-herrera.md) | Columna de opinión sobre la tierra agrícola en Herrera (solo título) |
 | 2026-02-22 | Crítica | [Productores exigen retirar cebolla importada de supermercados](summaries/20260222_critica_productores-cebolla-importada-acodeco.md) | Herrera pide a Acodeco revisar anaqueles; cosecha local sin vender |
 | 2026-02-25 | La Prensa | [Entre montañas y selvas: los cultivos que están reescribiendo el desarrollo panameño](summaries/20260225_prensacom_opinion-cultivos-desarrollo-panameno.md) | Columna de opinión sobre cultivos y desarrollo (solo título) |
+| 2026-06-10 | Crítica | [El Niño golpea la cosecha: Gobierno autoriza importar arroz en cáscara](summaries/20260610_critica_importacion-786-mil-quintales-arroz.md) | Gabinete aprueba importar 786,000 quintales de arroz en cáscara por El Niño |
+| 2026-06-16 | Crítica | [¿Alcanza el arroz? Arranca inventario para medir las reservas del país](summaries/20260616_critica_inventario-fisico-arroz.md) | Tercer inventario de arroz de 2026; el de marzo registró 4.81 millones de quintales |
+| 2026-06-17 | Crítica | [Garantizan calidad y seguridad en la exportación de piñas chorreranas](summaries/20260617_critica_exportacion-pina-chorrera.md) | Controles del MIDA a la piña de La Chorrera; 359,000 cajas exportadas de enero a mayo de 2026 |
+| 2026-06-17 | Mi Diario | [Nuevo plan convierte fincas en escuelas para modernizar la ganadería en Veraguas](summaries/20260617_midiario_fincas-escuelas-ganaderia-veraguas.md) | Plan de fincas-escuela para la ganadería de Veraguas (solo título) |
+| 2026-05-27 | Día a Día | [Mulino crea comisión interinstitucional para proteger al agro ante posibles efectos de El Niño](summaries/20260527_diaadia_comision-alto-nivel-el-nino.md) | Gabinete crea comisión de alto nivel por El Niño; el MIDA evalúa apoyo a ganaderos |
+| 2026-05-30 | Panamá América | [Linares recalca que el gobierno prioriza la producción nacional](summaries/20260530_panamaamerica_dia-internacional-papa-cerro-punta.md) | Día de la Papa en Cerro Punta: memorando IDIAP con productores de Tierras Altas |
+| 2026-06-02 | Panamá América | [Arroceros advierten que importaciones excesivas y sequía ponen en jaque la seguridad alimentaria](summaries/20260602_panamaamerica_arroceros-importaciones-sequia.md) | Gremios ven excesiva la importación de 786 mil quintales; siembra cae unas 2,500 ha |
+| 2026-06-09 | Día a Día | [Capturan 241 murciélagos hematófagos en Colón para prevenir la rabia](summaries/20260609_diaadia_murcielagos-hematofagos-colon-rabia.md) | MIDA captura 241 murciélagos hematófagos en Colón para prevenir la rabia en el ganado |
+| 2018-09-07 | La Prensa | [El valor de la agricultura familiar panameña](summaries/20180907_prensacom_valor-agricultura-familiar.md) | Aporte de la agricultura familiar a la canasta básica y al empleo rural (solo extracto) |
 
 ---
 
-*Última actualización del índice: 2026-12-31*
+*Última actualización del índice: 2027-01-02*

@@ -2146,7 +2146,8 @@
     "title": "El valor de la agricultura familiar panameña",
     "date": "2018-09-07",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:40.243518"
   },
   "https://www.critica.com.pa/nacional/garantizan-calidad-y-seguridad-en-la-exportacion-de-pinas-chorreranas-511109": {
     "saved_at": "2027-01-01T18:51:37.338498",
@@ -2154,7 +2155,8 @@
     "title": "Garantizan calidad y seguridad en la exportación de piñas chorreranas",
     "date": "2026-06-17",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:08:59.364490"
   },
   "https://www.midiario.com/nacionales/nuevo-plan-convierte-fincas-en-escuelas-para-modernizar-la-ganaderia-en-veraguas/": {
     "saved_at": "2027-01-01T18:51:43.343093",
@@ -2162,7 +2164,8 @@
     "title": "Nuevo plan convierte fincas en escuelas para modernizar la ganadería en Veraguas",
     "date": "2026-06-17",
     "source": "midiario.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:08:59.516070"
   },
   "https://www.prensa.com/vivir/panamena-se-corona-como-virreina-internacional-de-la-ganaderia-en-colombia/": {
     "saved_at": "2027-01-01T18:51:44.899564",
@@ -2170,7 +2173,8 @@
     "title": "Panameña se corona como Virreina Internacional de la Ganadería en Colombia",
     "date": "2026-06-16",
     "source": "prensa.com",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:08:59.213584"
   },
   "https://www.critica.com.pa/nacional/alcanza-el-arroz-arranca-inventario-para-medir-las-reservas-del-pais-511055": {
     "saved_at": "2027-01-01T18:51:46.723491",
@@ -2178,7 +2182,8 @@
     "title": " ¿ Alcanza el arroz ? Arranca inventario para medir las reservas del país",
     "date": "2026-06-16",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:08:59.059661"
   },
   "https://www.panamaamerica.com.pa/rumbos/rosa-de-damasco-una-joya-natural-repleta-de-aroma-y-tradicion-1262642": {
     "saved_at": "2027-01-01T18:52:13.467065",
@@ -2186,7 +2191,8 @@
     "title": "Rosa de Damasco , una joya natural repleta de aroma y tradición",
     "date": "2026-06-11",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:40.091980"
   },
   "https://www.critica.com.pa/nacional/el-nino-golpea-la-cosecha-gobierno-autoriza-importar-arroz-en-cascara-510707": {
     "saved_at": "2027-01-01T18:52:33.229372",
@@ -2194,7 +2200,8 @@
     "title": "  El Niño  golpea la cosecha : Gobierno autoriza importar arroz en cáscara",
     "date": "2026-06-10",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:08:58.909942"
   },
   "https://www.critica.com.pa/sucesos/bichos-contactan-hombre-para-comprar-equipos-agricolas-y-le-roban-510647": {
     "saved_at": "2027-01-01T18:52:44.584572",
@@ -2202,7 +2209,8 @@
     "title": "Bichos contactan a hombre para comprar equipos agrícolas y le roban",
     "date": "2026-06-09",
     "source": "critica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:39.790985"
   },
   "https://www.diaadia.com.pa/el-pais/capturan-241-murcielagos-hematofagos-en-colon-para-prevenir-la-rabia-790133": {
     "saved_at": "2027-01-01T18:52:47.646180",
@@ -2210,7 +2218,8 @@
     "title": "Capturan 241 murciélagos hematófagos en Colón para prevenir la rabia",
     "date": "2026-06-09",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:39.940544"
   },
   "https://www.panamaamerica.com.pa/economia/arroceros-advierten-que-importaciones-excesivas-y-sequia-ponen-en-jaque-la-seguridad": {
     "saved_at": "2027-01-01T18:53:38.317562",
@@ -2218,7 +2227,8 @@
     "title": "Arroceros advierten que importaciones excesivas y sequía ponen en jaque la seguridad alimentaria",
     "date": "2026-06-02",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:39.168472"
   },
   "https://www.panamaamerica.com.pa/economia/linares-recalca-que-el-gobierno-prioriza-la-produccion-nacional-1262247": {
     "saved_at": "2027-01-01T18:54:02.313852",
@@ -2226,7 +2236,8 @@
     "title": "Linares recalca que el gobierno prioriza la producción nacional",
     "date": "2026-05-30",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:39.014453"
   },
   "https://mire.gob.pa/panama-e-israel-firman-acuerdo-de-cooperacion-en-salud-agua-agricultura-y-tecnologia/": {
     "saved_at": "2027-01-01T18:54:15.644765",
@@ -2234,7 +2245,8 @@
     "title": "Panamá e Israel firman acuerdo de cooperación en salud , agua , agricultura y tecnología – Ministerio de Relaciones exteriores",
     "date": "2026-05-28",
     "source": "mire.gob.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:39.480950"
   },
   "https://www.panamaamerica.com.pa/sociedad/fallece-agricultor-en-herrera-por-hantavirus-refuerzan-medidas-preventivas-1262146": {
     "saved_at": "2027-01-01T18:54:30.152557",
@@ -2242,7 +2254,8 @@
     "title": "Fallece agricultor en Herrera por hantavirus ; refuerzan medidas preventivas",
     "date": "2026-05-28",
     "source": "panamaamerica.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:39.636469"
   },
   "https://www.diaadia.com.pa/el-pais/muere-hombre-de-42-anos-por-el-hantavirus-igm-en-herrera-789934": {
     "saved_at": "2027-01-01T18:54:44.945053",
@@ -2250,7 +2263,8 @@
     "title": "Muere hombre de 42 años por el hantavirus IgM en Herrera",
     "date": "2026-05-27",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:39.325979"
   },
   "https://www.diaadia.com.pa/el-pais/mulino-crea-comision-interinstitucional-para-proteger-al-agro-ante-posibles-efectos-del": {
     "saved_at": "2027-01-01T18:54:55.075347",
@@ -2258,6 +2272,7 @@
     "title": "Mulino crea comisión interinstitucional para proteger al agro ante posibles efectos del fenómeno de El Niño",
     "date": "2026-05-27",
     "source": "diaadia.com.pa",
-    "ingested": false
+    "ingested": true,
+    "ingested_at": "2027-01-02T08:10:38.864124"
   }
 }

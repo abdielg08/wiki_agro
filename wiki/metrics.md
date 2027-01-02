@@ -1,8 +1,10 @@
 ---
 title: "Dashboard de Métricas — Wiki Agropecuario"
 type: overview
-last_updated: 2027-01-01 (sesión 279)
+last_updated: 2027-01-02 (sesión 280)
 ---
+
+> **Actualización 2027-01-02 (sesión 280, 08:08 UTC)**: 9 artículos ingestados (1 solo título), 6 falsos positivos excluidos (ver `log.md`). **Pendientes: 0** (166/166 procesados). Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre. **El del 2027-01-01 (18:39 UTC, success) guardó 15**, así que no se alcanzó el umbral de fallo. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 1. Páginas wiki: 152. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
 > **Actualización 2027-01-01 (sesión 279, 16:08 UTC)**: Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos. Artículos nuevos hoy: 0 — el Fetch Diario de hoy aún no corre (último: 2026-12-31 18:19 UTC, success, 0 artículos); dentro del retraso habitual. Ventanas GDELT v2: 1 de ~40, sin avance. Días sin descargas nuevas: 2; **mañana se alcanza el umbral de fallo (3)** si la corrida de hoy guarda 0. Páginas wiki: 143. El límite de tiempo del fetch sigue sin corregirse (ver `log.md`).
 
@@ -699,16 +701,16 @@ last_updated: 2027-01-01 (sesión 279)
 
 | Métrica | Valor | Meta |
 |---------|-------|------|
-| Artículos en sources/ (descargados) | 151 | ↑ continuo |
-| Artículos reales ingestados (wiki) | 109 (resúmenes en `summaries/`) | = total sin falsos positivos |
-| Falsos positivos acumulados (documentados) | 37, más 3 excluidos por relevancia no verificable (2026-12-22, 2026-12-27 y 2026-12-28) | **0 nuevos** ingestados |
+| Artículos en sources/ (descargados) | 166 | ↑ continuo |
+| Artículos reales ingestados (wiki) | 118 (resúmenes en `summaries/`) | = total sin falsos positivos |
+| Falsos positivos acumulados (documentados) | 43, más 3 excluidos por relevancia no verificable (2026-12-22, 2026-12-27 y 2026-12-28) | **0 nuevos** ingestados |
 | Fuera de cobertura temporal (pre-2015) | 2 | — |
 | Pendientes de ingesta | 0 | 0 |
-| Páginas en wiki/ | 143 (24 topics, 7 entidades, 109 resúmenes, 3 overview) | ↑ continuo |
+| Páginas en wiki/ | 152 (24 topics, 7 entidades, 118 resúmenes, 3 overview) | ↑ continuo |
 | Cobertura temporal | 2015-2026 (parcial, concentrada en 2019-2026) | 2015-02-19 → hoy |
 | Ventanas GDELT completadas (`_gdelt_windows_v2`) | 1 (2026-09-20 → 2026-12-19) | ~40 (2017 → hoy) |
-| Días sin artículos NUEVOS descargados | 2 (último: 2026-12-30) | máx 3 antes de diagnosticar |
-| Estado del job de fetch (GitHub Actions) | **Corre, pero sin avance**: corrida del 2026-12-31 18:19 UTC, success, 0 artículos; GDELT bloqueado (403/429) en tres ventanas y tiempo agotado antes de guardar los 447 resultados de la cuarta. La anterior (2026-12-30) guardó 14. La Prensa e IICA suelen devolver 403/429 | corridas diarias exitosas + avance real de ventanas |
+| Días sin artículos NUEVOS descargados | 1 (último: 2027-01-01) | máx 3 antes de diagnosticar |
+| Estado del job de fetch (GitHub Actions) | **Corre, pero las ventanas no avanzan**: corrida del 2027-01-01 18:39 UTC, success, 15 artículos; tiempo agotado antes de terminar la ventana 2026-03-22→06-20 (528 resultados). La anterior (2026-12-31) guardó 0. La Prensa e IICA suelen devolver 403/429 | corridas diarias exitosas + avance real de ventanas |
 
 ---
 
@@ -1030,6 +1032,7 @@ fix de `scripts/` quedaría igual de atrapado en un PR sin mergear que el bug de
 | 2027-01-01 (sesión 277) | 0 | 0 | Diagnóstico; cola vacía. Fetch del 2026-12-31: 0 artículos (447 resultados descartados por tiempo). |
 | 2027-01-01 (sesión 278) | 0 | 0 | Diagnóstico; cola vacía. El Fetch Diario de hoy aún no corre. |
 | 2027-01-01 (sesión 279) | 0 | 0 | Diagnóstico; cola vacía. Fetch de hoy aún no corre a las 16:08 UTC. |
+| 2027-01-02 (sesión 280) | 9 | 0 | 6 falsos positivos (hantavirus ×2, MOU con Israel, robo, rosa de Damasco, virreina de la ganadería). Cola vacía. Fetch del 2027-01-01: 15 artículos. |
 
 ---
 

@@ -2,8 +2,8 @@
 title: Comercio Exterior Agropecuario de Panamá
 type: topic
 tags: [comercio-exterior, exportaciones, trazabilidad, competitividad]
-last_updated: 2026-12-31
-article_count: 6
+last_updated: 2027-01-02
+article_count: 7
 sources:
   - "https://www.panamaamerica.com.pa/provincias/panama-impulsa-exportacion-de-mas-de-700-contenedores-de-sandia-y-melon-hacia-europa"
   - "https://www.prensa.com/economia/Panama-empieza-exportacion-Chorrera-mercado_0_5409209053.html"
@@ -11,6 +11,7 @@ sources:
   - "https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627"
   - "https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702"
   - "https://www.critica.com.pa/nacional/panama-presume-avances-en-seguridad-alimentaria-ante-la-fao-505612"
+  - "https://www.critica.com.pa/nacional/garantizan-calidad-y-seguridad-en-la-exportacion-de-pinas-chorreranas-511109"
 related: [topics/tecnologia_innovacion.md, topics/politicas_agropecuarias.md, topics/frutas.md, topics/plagas_enfermedades.md, topics/cafe_cacao.md, entities/mida.md]
 ---
 
@@ -30,6 +31,7 @@ El acceso a mercados de exportación para productos agropecuarios panameños est
 - **2026-11-18**: el Decreto Ejecutivo No. 18 crea la **Comisión Nacional Interinstitucional EUDR** (MIDA, MiAmbiente, MICI) para cumplir el Reglamento (UE) 2023/1115: los envíos de café, cacao, ganado bovino, palma, madera y otros deben probar, con geolocalización de parcelas, que no proceden de tierras deforestadas después de 2020 [Panamá América, 2026-11-28](https://www.panamaamerica.com.pa/economia/panama-activa-escudo-institucional-para-que-sus-productos-agricolas-no-pierdan-el-mercado-europeo-1282702) ([resumen](../summaries/20261128_panamaamerica_comision-eudr-mercado-europeo.md))
 - **2026-03-05**: el ministro del MIDA señaló a **MERCOSUR** como oportunidad para abrir mercados y modernizar estándares, sin descuidar a los productores nacionales [Crítica, 2026-03-05](https://www.critica.com.pa/nacional/panama-presume-avances-en-seguridad-alimentaria-ante-la-fao-505612) ([resumen](../summaries/20260305_critica_seguridad-alimentaria-conferencia-fao.md))
 - **2026-02-08**: inicia la exportación de **sandía y melón** de Herrera a Holanda; se proyectan más de 700 contenedores en tres meses, también hacia Reino Unido y Portugal [Panamá América, 2026-02-08](https://www.panamaamerica.com.pa/provincias/panama-impulsa-exportacion-de-mas-de-700-contenedores-de-sandia-y-melon-hacia-europa) ([resumen](../summaries/20260208_panamaamerica_exportacion-sandia-melon-europa.md))
+- **2026-06-17**: el MIDA inspecciona fincas y empacadoras de **piña de La Chorrera** para cumplir los requisitos europeos de fitosanidad, buenas prácticas y trazabilidad [Crítica, 2026-06-17](https://www.critica.com.pa/nacional/garantizan-calidad-y-seguridad-en-la-exportacion-de-pinas-chorreranas-511109) ([resumen](../summaries/20260617_critica_exportacion-pina-chorrera.md))
 
 ## Retos
 
