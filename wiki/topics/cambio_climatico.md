@@ -2,8 +2,8 @@
 title: Cambio Climático e Impacto en el Agro Panameño
 type: topic
 tags: [cambio-climatico, sequia, el-nino, la-nina, inundaciones, adaptacion, resiliencia, azuero, veraguas, chiriqui, ganaderia]
-last_updated: 2026-12-29
-article_count: 11
+last_updated: 2027-01-02
+article_count: 13
 sources:
   - "https://www.tvn-2.com/nacionales/sequia-azuero-el-nino-2015-2016"
   - "https://www.prensa.com/economia/evaluan-perdidas-en-produccion-de-arroz-maiz-y-ganaderia-por-las-inundaciones/"
@@ -16,19 +16,19 @@ sources:
   - "https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966"
   - "https://www.critica.com.pa/nacional/mida-expone-b821-millones-para-enfrentar-emergencia-por-el-nino-515769"
   - "https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149"
+  - "https://www.diaadia.com.pa/el-pais/mulino-crea-comision-interinstitucional-para-proteger-al-agro-ante-posibles-efectos-del"
+  - "https://www.critica.com.pa/nacional/el-nino-golpea-la-cosecha-gobierno-autoriza-importar-arroz-en-cascara-510707"
 related: [topics/agua_riego.md, topics/seguridad_alimentaria.md, topics/arroz.md, topics/maiz.md, topics/chirique.md, topics/ganaderia_bovina.md, topics/plagas_enfermedades.md, entities/mida.md, entities/idiap.md]
 ---
 
 # Cambio Climático e Impacto en el Agro Panameño
 
 ## Resumen
-El cambio climático es uno de los principales retos del agro panameño. El Niño/La Niña generan ciclos de sequías e inundaciones que afectan sobre todo a Azuero, Coclé, Chiriquí, Veraguas y Panamá Este/Darién. La variabilidad climática impacta rendimientos, eleva costos y amenaza la seguridad alimentaria: El Niño 2015-2016 causó pérdidas de B/. 80 millones, y el IICA proyecta eventos cada vez más frecuentes.
+El cambio climático es uno de los principales retos del agro panameño. El Niño/La Niña generan ciclos de sequías e inundaciones que afectan sobre todo a Azuero, Coclé, Chiriquí, Veraguas y Panamá Este/Darién. El Niño 2015-2016 causó pérdidas de B/. 80 millones, y el IICA proyecta eventos cada vez más frecuentes.
 
 ## Fenómenos Principales
 - **El Niño**: sequías severas en Azuero y arco seco, pérdidas en ganadería y cultivos
 - **La Niña**: lluvias excesivas e inundaciones en Chiriquí, Veraguas y el Pacífico
-- **Aumento de temperatura**: estrés hídrico, más presión de plagas (gusano cogollero)
-- **Aridización progresiva**: desertificación estructural en Azuero
 
 ## Hechos Clave
 
@@ -42,6 +42,8 @@ El cambio climático es uno de los principales retos del agro panameño. El Niñ
 - Regiones más afectadas: Azuero (Los Santos), Coclé, Veraguas
 
 ### El Niño 2026 — Plan de Emergencia
+- **2026-05-27**: el Gabinete crea una **comisión de alto nivel**; Azuero y el Arco Seco, las zonas más golpeadas según el MIDA [Día a Día, 2026-05-27](https://www.diaadia.com.pa/el-pais/mulino-crea-comision-interinstitucional-para-proteger-al-agro-ante-posibles-efectos-del) ([resumen](../summaries/20260527_diaadia_comision-alto-nivel-el-nino.md))
+- **2026-06-10**: por el retraso de las siembras se autoriza importar **786,000 quintales** de arroz [Crítica, 2026-06-10](https://www.critica.com.pa/nacional/el-nino-golpea-la-cosecha-gobierno-autoriza-importar-arroz-en-cascara-510707) ([resumen](../summaries/20260610_critica_importacion-786-mil-quintales-arroz.md))
 - **2026-08-25**: el Gabinete declara la emergencia y autoriza un fideicomiso de hasta **$80 millones**. El MIDA proyecta caídas del **15-20%** en arroz y cerca del 15% en cebolla [La Estrella de Panamá, 2026-09-04](https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966) ([resumen](../summaries/20260904_laestrella_el-nino-arroz-fondo-80-millones.md))
 - **2026-09-03**: el MIDA dispone de **B/. 8.21 millones**, con prioridad en agua [Crítica, 2026-09-03](https://www.critica.com.pa/nacional/mida-expone-b821-millones-para-enfrentar-emergencia-por-el-nino-515769) ([resumen](../summaries/20260903_critica_mida-expone-8-21-millones-el-nino.md))
 - **2026-09-09**: ganaderos de Coclé ensayan bancos forrajeros [Panamá América, 2026-09-09](https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149) ([resumen](../summaries/20260909_panamaamerica_bancos-forrajeros-cocle.md))
@@ -61,12 +63,10 @@ El cambio climático es uno de los principales retos del agro panameño. El Niñ
 ## Regiones Más Vulnerables
 - **Azuero** (Los Santos, Herrera): sequía estructural, ganadería dependiente de lluvias
 - **Panamá Este y Darién**: ~30% del hato ganadero nacional, expuesto a sequías prolongadas
-- **Coclé y Veraguas**: arroz afectado por sequías e inundaciones
-- **Comarcas Indígenas**: alta vulnerabilidad, baja adaptación
+- **Coclé y Veraguas** (arroz) y **comarcas indígenas**
 
 ## Tendencias (2015–2026)
 
-- Sequías El Niño (2015-16, 2023, 2026) e inundaciones asociadas a La Niña (2024) impactan consistentemente la producción de arroz, maíz y ganadería
 - Aridización progresiva de Azuero: sequías extremas pasaron de ocurrir cada 15-20 años a cada 3-5 años (proyección IICA/FAO)
 - Mayor presión de plagas exóticas vinculada a temperaturas más altas (gusano cogollero desde 2018)
 - Plan Mulino 2024-2029 (B/. 850M) contempla 25,000 ha de riego en Azuero como respuesta estructural
@@ -75,12 +75,11 @@ El cambio climático es uno de los principales retos del agro panameño. El Niñ
 
 - Dependencia de lluvia natural en Azuero; infraestructura de riego mínima históricamente
 - Pequeños productores sin seguros agrícolas ni crédito de emergencia
-- Falta de sistemas de alerta temprana para sequías a escala predial
-- Variabilidad climática dificulta planificar siembras e inventario ganadero
+- Falta de alerta temprana a escala predial
 
 ## Iniciativas de Adaptación
 
-- **Plan Nacional de Atención a la Sequía** (2016): respuesta de emergencia post-El Niño 2015-2016
+- **Plan Nacional de Atención a la Sequía** (2016)
 - **IDIAP**: variedad de arroz tolerante a sequía IDIAP-Esperanza (desde 2020)
 - **MIDA**: planes de contingencia estacionales por provincia (documentados desde 2019 en Azuero) y plan piloto de cosecha de agua en Azuero (desde 2016)
 

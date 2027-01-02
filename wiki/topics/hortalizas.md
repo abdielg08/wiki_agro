@@ -2,14 +2,15 @@
 title: Hortalizas en Panamá
 type: topic
 tags: [hortalizas, cebolla, lechuga, chirique, azuero, importaciones, tecnologia]
-last_updated: 2026-12-31
-article_count: 5
+last_updated: 2027-01-02
+article_count: 6
 sources:
   - "https://www.prensa.com/sociedad/agricultura-vertical-revoluciona-cultivo-en-panama-lechuga-en-30-dias-sin-sol-ni-tierra/"
   - "https://www.prensa.com/economia/mida-confirma-la-llegada-de-20-mil-quintales-de-cebolla-importada/"
   - "https://mida.gob.pa/2026/09/21/aji-trompito-la-produccion-que-impulsa-la-economia-de-un-productor-en-panama-este/"
   - "https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966"
   - "https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941"
+  - "https://www.panamaamerica.com.pa/economia/linares-recalca-que-el-gobierno-prioriza-la-produccion-nacional-1262247"
 related: [topics/azuero.md, topics/cambio_climatico.md, topics/precios_mercados.md, topics/tecnologia_innovacion.md, topics/chirique.md, entities/mida.md, entities/iica_panama.md]
 ---
 
@@ -26,6 +27,7 @@ El subsector de hortalizas en Panamá (tomate, cebolla, lechuga y tubérculos, c
 - **Septiembre 2026**: tras el acompañamiento técnico del MIDA, el productor Roberto Domínguez (Guacuco, Tortí, Panamá Este) impulsa su economía con la producción de ají trompito (solo extracto; sin cifras) [MIDA, 2026-09-21](https://mida.gob.pa/2026/09/21/aji-trompito-la-produccion-que-impulsa-la-economia-de-un-productor-en-panama-este/)
 - **2026-09-03**: el MIDA proyecta una caída cercana al **15%** en la cosecha de cebolla por la falta de agua de El Niño [La Estrella de Panamá, 2026-09-04](https://www.laestrella.com.pa/panama/nacional/el-nino-reduciria-hasta-20-la-produccion-de-arroz-mientras-crecen-dudas-por-fondo-de-80-millones-NC25414966) ([resumen](../summaries/20260904_laestrella_el-nino-arroz-fondo-80-millones.md))
 - **2026-02-22**: productores de Herrera piden a Acodeco retirar la **cebolla importada** que sigue en los comercios; dicen tener sacos sin vender y haber pedido al MIDA desde el 24 de noviembre que no autorizara el ingreso [Crítica, 2026-02-22](https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941) ([resumen](../summaries/20260222_critica_productores-cebolla-importada-acodeco.md))
+- **2026-05-30**: en el Día Internacional de la **Papa** (Cerro Punta), el [IDIAP](../entities/idiap.md) firma un memorando con Cultivos Selectos y productores de Tierras Altas; se expusieron avances en semilla certificada [Panamá América, 2026-05-30](https://www.panamaamerica.com.pa/economia/linares-recalca-que-el-gobierno-prioriza-la-produccion-nacional-1262247) ([resumen](../summaries/20260530_panamaamerica_dia-internacional-papa-cerro-punta.md))
 
 ## Tendencias (2015–2025)
 

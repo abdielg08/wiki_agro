@@ -2,7 +2,7 @@
 title: Log de Actividad del Wiki
 type: overview
 tags: [log, actividad]
-last_updated: 2026-09-28
+last_updated: 2027-01-02
 ---
 
 # Log de Actividad
@@ -2057,3 +2057,25 @@ INGEST: 5 artículos marcados como ingestados por sesión Claude Code
 - Pendientes: 0 (151/151 procesados). Sin ingesta ni falsos positivos. No se ejecutó `mark-all-ingested` porque no había lote.
 - **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre a las 16:08 UTC (verificado en la API de Actions; las últimas corridas empezaron entre las 16:43 y las 21:16 UTC). La última (2026-12-31 18:19 UTC, success) guardó 0. Días sin descargas nuevas: 2; el 2027-01-02 se alcanza el umbral de fallo (3) si la corrida de hoy guarda 0.
 - **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. Causa y corrección propuesta en la sesión 277; **requiere intervención humana** en `scripts/fetch_news.py` o `config/sources.yaml`.
+
+## [2027-01-02] routine | sesión 280 — ingesta de 9 artículos, 6 falsos positivos
+- **9 ingestados, 6 excluidos.** Pendientes: 15 → 0 (166/166 procesados). El lote era de 5; se siguió con los 10 restantes para vaciar la cola. Se usó `mark-ingested <url>` en lugar de `mark-all-ingested`.
+  - 2018-09-07 La Prensa — valor de la agricultura familiar → seguridad_alimentaria. Solo extracto
+  - 2026-05-27 Día a Día — comisión de alto nivel por El Niño → cambio_climatico, ganaderia_bovina, azuero
+  - 2026-05-30 Panamá América — Día de la Papa en Cerro Punta → hortalizas, chirique, idiap
+  - 2026-06-02 Panamá América — arroceros contra importaciones excesivas → arroz, precios_mercados, seguridad_alimentaria
+  - 2026-06-09 Día a Día — murciélagos hematófagos en Colón → plagas_enfermedades, ganaderia_bovina
+  - 2026-06-10 Crítica — importación de 786,000 quintales de arroz → arroz, seguridad_alimentaria, cambio_climatico
+  - 2026-06-16 Crítica — tercer inventario de arroz → arroz, seguridad_alimentaria
+  - 2026-06-17 Crítica — exportación de piña de La Chorrera → frutas, comercio_exterior. Cifras de 2025 incoherentes entre sí; se registraron con la advertencia
+  - 2026-06-17 Mi Diario — fincas-escuela en Veraguas → veraguas, ganaderia_bovina. **Solo título**
+- **FALSOS POSITIVOS** (marcados como procesados para sacarlos de la cola, por lo que `stats` los suma como «ingestados»):
+  - 2026-05-27 Día a Día y 2026-05-28 Panamá América — muerte por hantavirus en Herrera (mismo caso). Nota de salud pública; la víctima era trabajador agropecuario. https://www.diaadia.com.pa/el-pais/muere-hombre-de-42-anos-por-el-hantavirus-igm-en-herrera-789934 y https://www.panamaamerica.com.pa/sociedad/fallece-agricultor-en-herrera-por-hantavirus-refuerzan-medidas-preventivas-1262146
+  - 2026-05-28 Cancillería — memorando Panamá-Israel. Cooperación general; la agricultura solo se menciona en la lista de áreas. https://mire.gob.pa/panama-e-israel-firman-acuerdo-de-cooperacion-en-salud-agua-agricultura-y-tecnologia/
+  - 2026-06-09 Crítica — robo a un hombre citado para una compra de equipos agrícolas en Chiriquí. Suceso policial. https://www.critica.com.pa/sucesos/bichos-contactan-hombre-para-comprar-equipos-agricolas-y-le-roban-510647
+  - 2026-06-11 Panamá América — rosa de Damasco. Trata de Turquía. https://www.panamaamerica.com.pa/rumbos/rosa-de-damasco-una-joya-natural-repleta-de-aroma-y-tradicion-1262642
+  - 2026-06-16 La Prensa — Virreina Internacional de la Ganadería en Colombia. Solo título; certamen, sin contenido agropecuario verificable. https://www.prensa.com/vivir/panamena-se-corona-como-virreina-internacional-de-la-ganaderia-en-colombia/
+- **Solo título**: se intentó abrir las dos URL, pero la red de esta sesión no permite acceder a prensa.com ni a midiario.com.
+- **Fetch**: artículos nuevos hoy: 0; el Fetch Diario de hoy aún no corre (08:08 UTC). El del 2027-01-01 (18:39 UTC, corrida 53181994406, success) guardó **15**, así que no se alcanzó el umbral de fallo. Días sin descargas nuevas: 1.
+- **Ventanas GDELT v2**: 1 de ~40 (`20260920_20261219`), sin avance. La ventana 2026-03-22→06-20 devolvió 528 resultados y el tiempo se agotó antes de terminarla. La 2026-06-21→09-19 quedó bloqueada (403/429) tras consumir casi 6 de los 15 minutos. **Requiere intervención humana**: corrección propuesta en la sesión 277 (`scripts/fetch_news.py` o `max_minutes` en `config/sources.yaml:244`).
+- Se condensaron `arroz.md` y `cambio_climatico.md` para acercarlas a las 800 palabras (siguen apenas por encima). Siguen abiertos: `entities/mida.md` muy por encima del límite (no se amplió); el índice enlaza páginas inexistentes (cana_azucar, cocle, bocas_del_toro); tildes corruptas en artículos de La Estrella (sesión 261).

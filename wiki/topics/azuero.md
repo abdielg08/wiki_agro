@@ -2,8 +2,8 @@
 title: Azuero — Ganadería, Sequía Estructural y Arroz
 type: topic
 tags: [azuero, los-santos, herrera, sequia, ganaderia, arroz]
-last_updated: 2026-12-31
-article_count: 10
+last_updated: 2027-01-02
+article_count: 11
 sources:
   - "https://www.panamaamerica.com.pa/provincias/panama-impulsa-exportacion-de-mas-de-700-contenedores-de-sandia-y-melon-hacia-europa"
   - "https://www.prensa.com/provincias/MIDA-presenta-plan-contingencia-verano_0_5419707981.html"
@@ -15,6 +15,7 @@ sources:
   - "https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941"
   - "https://www.panamaamerica.com.pa/sociedad/ima-anuncia-nueva-tienda-del-pueblo-en-el-mercado-municipal-de-alcalde-diaz-1258735"
   - "https://www.prensa.com/opinion/herencia-campesina-suelo-ordenado-el-rescate-de-la-tierra-agricola-en-herrera/"
+  - "https://www.diaadia.com.pa/el-pais/mulino-crea-comision-interinstitucional-para-proteger-al-agro-ante-posibles-efectos-del"
 related: [topics/hortalizas.md, entities/ima.md, topics/cambio_climatico.md, topics/agua_riego.md, topics/ganaderia_bovina.md, topics/arroz.md, entities/mida.md, topics/frutas.md]
 ---
 
@@ -38,6 +39,7 @@ Azuero (provincias de Los Santos y Herrera) es la región agropecuaria panameña
 - **2026-02-18**: el IMA facilita la venta en Chitré de **1,000 libras de poroto** de siete familias de Palo Alto, Los Pozos [Panamá América, 2026-02-18](https://www.panamaamerica.com.pa/sociedad/ima-anuncia-nueva-tienda-del-pueblo-en-el-mercado-municipal-de-alcalde-diaz-1258735) ([resumen](../summaries/20260218_panamaamerica_tienda-del-pueblo-alcalde-diaz.md))
 - **2026-02-21**: columna de opinión sobre el rescate de la tierra agrícola en Herrera (solo título) [La Prensa, 2026-02-21](https://www.prensa.com/opinion/herencia-campesina-suelo-ordenado-el-rescate-de-la-tierra-agricola-en-herrera/) ([resumen](../summaries/20260221_prensacom_opinion-tierra-agricola-herrera.md))
 - **2026-02-22**: productores de Herrera piden retirar la cebolla importada de los comercios; su cosecha sigue almacenada [Crítica, 2026-02-22](https://www.critica.com.pa/nacional/productores-molestos-exigen-retirar-cebolla-importada-de-supermercados-504941) ([resumen](../summaries/20260222_critica_productores-cebolla-importada-acodeco.md)) (ver [Hortalizas](hortalizas.md))
+- **2026-05-27**: el ministro del MIDA señala a Azuero y el Arco Seco como las zonas más golpeadas por El Niño; se crea una comisión de alto nivel [Día a Día, 2026-05-27](https://www.diaadia.com.pa/el-pais/mulino-crea-comision-interinstitucional-para-proteger-al-agro-ante-posibles-efectos-del) ([resumen](../summaries/20260527_diaadia_comision-alto-nivel-el-nino.md))
 
 ## Retos
 

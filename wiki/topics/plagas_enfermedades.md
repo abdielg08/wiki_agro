@@ -2,8 +2,8 @@
 title: Plagas y Enfermedades en el Agro Panameño
 type: topic
 tags: [plagas, enfermedades, gusano-cogollero, sigatoka, fusarium, roya, influenza-aviar, mida, idiap, oirsa]
-last_updated: 2026-12-27
-article_count: 10
+last_updated: 2027-01-02
+article_count: 11
 sources:
   - "https://www.prensa.com/economia/gusano-cogollero-crisis-maiz-panama-2018"
   - "https://www.iica.int/es/prensa/noticias/panama-banana-fusarium-tr4-2022"
@@ -15,13 +15,14 @@ sources:
   - "https://www.midiario.com/nacionales/panama-liberara-moscas-esteriles-para-combatir-plaga-que-amenaza-cultivos-de-frutas-y-hortalizas/"
   - "https://www.panamaamerica.com.pa/economia/liberan-moscas-del-mediterraneo-esteriles-en-potrerillos-1280846"
   - "https://www.laestrella.com.pa/economia/panama-libera-moscas-esteriles-para-combatir-la-mosca-de-la-fruta-JJ25860955"
+  - "https://www.diaadia.com.pa/el-pais/capturan-241-murcielagos-hematofagos-en-colon-para-prevenir-la-rabia-790133"
 related: [topics/maiz.md, topics/platano_banano.md, topics/cambio_climatico.md, topics/avicultura.md, entities/mida.md, entities/idiap.md, topics/comercio_exterior.md, topics/frutas.md, entities/fao_panama.md]
 ---
 
 # Plagas y Enfermedades en el Agro Panameño
 
 ## Resumen
-El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitarias de creciente gravedad, en parte relacionadas con el cambio climático y la globalización del comercio. Las plagas emergentes representan riesgos económicos de cientos de millones de dólares y pueden transformar estructuralmente sectores enteros como el maicero y el bananero.
+El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitarias de creciente gravedad, en parte relacionadas con el cambio climático y la globalización del comercio.
 
 ## Hechos Clave
 
@@ -51,6 +52,9 @@ El sector agropecuario panameño enfrenta amenazas fitosanitarias y zoosanitaria
 - **Marzo 2022**: el MIDA emitió una alerta zoosanitaria ante el riesgo de entrada de Influenza Aviar de Alta Patogenicidad (IAAP), detectada en Canadá y Estados Unidos [La Prensa, 2022-03-24](https://www.prensa.com/sociedad/ministerio-de-desarrollo-agropecuario-emite-alerta-zoosanitaria-ante-riesgo-de-influenza-aviar/)
 - **2022**: Colombia reportó un brote de influenza aviar; el MIDA reforzó controles en la frontera panameño-colombiana como medida preventiva [La Prensa, 2022-10-22](https://www.prensa.com/economia/mida-refuerza-controles-por-brote-de-influenza-aviar-en-frontera-con-colombia/)
 - **2023**: la Dirección Nacional de Salud Animal del MIDA emitió medidas preventivas en Panamá Oeste, provincia de alta producción avícola, ante riesgo de gripe aviar [La Prensa, 2023-02-16](https://www.prensa.com/provincias/mida-adopta-medidas-de-prevencion-en-panama-oeste-ante-gripe-aviar/)
+
+### Rabia Selvática — Ganado
+- **2026-06-09**: el MIDA captura **241 murciélagos hematófagos** en 17 operativos en Colón [Día a Día, 2026-06-09](https://www.diaadia.com.pa/el-pais/capturan-241-murcielagos-hematofagos-en-colon-para-prevenir-la-rabia-790133) ([resumen](../summaries/20260609_diaadia_murcielagos-hematofagos-colon-rabia.md))
 
 ### Intercepciones en Importaciones (2026)
 - **Julio-septiembre de 2026**: Cuarentena Agropecuaria del MIDA registró **961 intercepciones** de insectos en productos importados, con el pico en septiembre [La Estrella de Panamá, 2026-10-16](https://www.laestrella.com.pa/economia/panama-intercepta-961-plagas-en-productos-importados-una-representa-un-riesgo-agricola-HE26554627) ([resumen](../summaries/20261016_laestrella_961-plagas-interceptadas-importaciones.md))

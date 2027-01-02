@@ -2,8 +2,8 @@
 title: Ganadería Bovina en Panamá
 type: topic
 tags: [ganaderia-bovina, hato-ganadero, panama-este, darien, azuero, sequia]
-last_updated: 2026-12-29
-article_count: 8
+last_updated: 2027-01-02
+article_count: 11
 sources:
   - "https://www.prensa.com/opinion/Horizonte-agropecuario_0_5380711932.html"
   - "https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y"
@@ -13,6 +13,9 @@ sources:
   - "https://www.critica.com.pa/nacional/ganaderos-del-oeste-exigen-fondos-de-emergencia-al-mida-515365"
   - "https://www.panamaamerica.com.pa/provincias/productores-de-cocle-implementan-bancos-forrajeros-ante-la-sequia-por-el-nino-1266149"
   - "https://www.laestrella.com.pa/economia/panama-impulsa-bancos-forrajeros-para-enfrentar-la-sequia-EK25498048"
+  - "https://www.midiario.com/nacionales/nuevo-plan-convierte-fincas-en-escuelas-para-modernizar-la-ganaderia-en-veraguas/"
+  - "https://www.diaadia.com.pa/el-pais/mulino-crea-comision-interinstitucional-para-proteger-al-agro-ante-posibles-efectos-del"
+  - "https://www.diaadia.com.pa/el-pais/capturan-241-murcielagos-hematofagos-en-colon-para-prevenir-la-rabia-790133"
 related: [entities/anagan.md, topics/cambio_climatico.md, topics/darien_comarca.md, topics/azuero.md, topics/precios_mercados.md, entities/ima.md]
 ---
 
@@ -34,6 +37,9 @@ La ganadería bovina panameña se concentra de forma importante en Panamá Este 
 - **2026-09-29**: el plan de emergencia del MIDA ante El Niño destina **$2.4 millones** a heno, henolaje, silo de maíz, melaza y alfalfa para **3,106 ganaderos**, más maquinaria y herramientas [Panamá América, 2026-09-29](https://www.panamaamerica.com.pa/sociedad/mida-activa-plan-de-emergencia-por-82-millones-para-auxiliar-productores-ante-el-nino-y) ([resumen](../summaries/20260929_panamaamerica_plan-emergencia-el-nino-8-2-millones.md))
 - **2026-03-13**: el MIDA firma un acuerdo con la **USLGE** (EE. UU.) para llevar genética bovina, ovina y caprina y reproducción asistida a pequeños productores [Crítica, 2026-03-13](https://www.critica.com.pa/nacional/panama-busca-genetica-gringa-para-levantar-la-ganaderia-chica-506041) ([resumen](../summaries/20260313_critica_genetica-ganado-uslge.md))
 - El Censo Agropecuario 2024 registra **1.4 millones** de vacunos, según la misma nota; la estimación de 2019 (1,650,000) procede de una columna de opinión, por lo que no son series comparables
+- **2026-05-27**: ante El Niño, el MIDA evalúa reservorios, medicinas y silos para el ganado, y advierte del riesgo de piroplasmosis por estrés calórico [Día a Día, 2026-05-27](https://www.diaadia.com.pa/el-pais/mulino-crea-comision-interinstitucional-para-proteger-al-agro-ante-posibles-efectos-del) ([resumen](../summaries/20260527_diaadia_comision-alto-nivel-el-nino.md))
+- **2026-06-09**: el MIDA captura **241 murciélagos hematófagos** en Colón para prevenir la rabia en el ganado [Día a Día, 2026-06-09](https://www.diaadia.com.pa/el-pais/capturan-241-murcielagos-hematofagos-en-colon-para-prevenir-la-rabia-790133) ([resumen](../summaries/20260609_diaadia_murcielagos-hematofagos-colon-rabia.md))
+- **2026-06-17**: plan de fincas-escuela para modernizar la ganadería en [Veraguas](veraguas.md) (solo título) [Mi Diario, 2026-06-17](https://www.midiario.com/nacionales/nuevo-plan-convierte-fincas-en-escuelas-para-modernizar-la-ganaderia-en-veraguas/) ([resumen](../summaries/20260617_midiario_fincas-escuelas-ganaderia-veraguas.md))
 
 ### Leche y Queso (2026)
 - **2026-10-15**: el IMA compra queso nacional a través de APROQUELPA con **B/. 1.5 millones** del MIDA, para evitar pérdidas de leche y caídas de precio [La Estrella de Panamá, 2026-10-15](https://www.laestrella.com.pa/panama/nacional/ima-aclara-que-compra-de-queso-nacional-no-utiliza-fondos-de-emergencia-por-sismo-ED26522789) ([resumen](../summaries/20261015_laestrella_ima-compra-queso-nacional.md))
